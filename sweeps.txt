@@ -194,3 +194,12 @@ mvco_gbdt_mimic @ mover/pipeline
 mvco_rocket_mimic @ mover/pipeline
 cox_bsahead_w8 @ mover/pipeline
 cox_bsahead_demobsa @ mover/pipeline
+# CO round 6 (2026-11-28): one change on the round-5 bests (MIMIC cox_bsahead_w8, MOVER mvco_gbdt_mimic)
+cox6_w4 @ mover/pipeline
+cox6_k64 @ mover/pipeline
+cox6_wd1e2 @ mover/pipeline
+cox6_seed1 @ mover/pipeline
+cox6_seed2 @ mover/pipeline
+mvco6_reg @ mover/pipeline
+mvco6_leaf2k @ mover/pipeline
+mvco6_sd @ mover/pipeline
