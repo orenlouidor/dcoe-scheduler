@@ -217,3 +217,10 @@ mover_pap_mcvp1hz_w60 @ mover/pipeline
 cox_trend @ mover/pipeline
 cox_ctx @ mover/pipeline
 cox_calib @ mover/pipeline
+# MOVER PAP (2026-11-28): joint training with ALL MIMIC / MIMIC CSRU only; head weight decay 0.3 / 1 / 10 / 30
+joint_all_pap_mcvp1hz @ mover/pipeline
+joint_csru_pap_mcvp1hz @ mover/pipeline
+mover_pap_mcvp1hz_wd0p3 @ mover/pipeline
+mover_pap_mcvp1hz_wd1 @ mover/pipeline
+mover_pap_mcvp1hz_wd10 @ mover/pipeline
+mover_pap_mcvp1hz_wd30 @ mover/pipeline
