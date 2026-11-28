@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-11-28 18:33:29 (Israel time)
+# DCOE sweeps -- status at 2026-11-28 18:38:35 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 91.2 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -961,27 +961,27 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | cox_bsahead_demobsa | f1 | mover/pipeline = d461c91 | tzag_elita | Failed | 11-27 12:55 |  |  |  | 619 / 155 / 155 | 11-28 00:47 training 388746 completed without a result; rerun; 11-28 00:47 trn 388746 completed without a result; rerun 4; 11-28 00:47 trn rerun 3 times already; marked Failed, job 388746 cancelled |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,sex,weight,height,bsa,bmi |  |  |  |  |  |  |  |  |  | 11-27 20:22 |  | Done |  | cpu | 11-28 00:28 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | cox_bsahead_demobsa | f3 | mover/pipeline = d461c91 | tzag_elita | Failed | 11-27 12:55 |  |  |  | 619 / 154 / 155 | 11-28 00:47 training 388747 completed without a result; rerun; 11-28 00:47 trn 388747 completed without a result; rerun 4; 11-28 00:47 trn rerun 3 times already; marked Failed, job 388747 cancelled |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,sex,weight,height,bsa,bmi |  |  |  |  |  |  |  |  |  | 11-27 20:27 |  | Done |  | cpu | 11-28 00:28 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | cox_bsahead_demobsa | f4 | mover/pipeline = d461c91 | tzag_elita | Failed | 11-27 12:55 |  |  |  | 620 / 155 / 154 | 11-28 00:47 training 388748 completed without a result; rerun; 11-28 00:47 trn 388748 completed without a result; rerun 4; 11-28 00:47 trn rerun 3 times already; marked Failed, job 388748 cancelled |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,sex,weight,height,bsa,bmi |  |  |  |  |  |  |  |  |  | 11-27 20:27 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_w4 | f0 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 | 11-28 18:18 |  | run_20261128_182949_cox6_w4_f0 | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:18 | 11-28 18:24 | 6m | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_w4 | f2 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 | 11-28 18:18 |  | run_20261128_182949_cox6_w4_f2 | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:18 | 11-28 18:25 | 7m | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_w4 | f1 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 | 11-28 18:25 |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | power-gpu | 1m |  |  | 11-28 18:25 | 11-28 18:29 | 3m | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_w4 | f3 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 | 11-28 18:25 |  |  | 619 / 154 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | power-gpu | 1m |  |  | 11-28 18:25 | 11-28 18:31 | 5m | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_w4 | f4 | mover/pipeline = 59acdf2 | tzag_elita | In Curation | 11-28 18:17 | 11-28 18:31 |  |  | 620 / 155 / 154 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:31 | (11-28 18:37) | 2m | (11-28 18:37) | train 400/620 (65%); validation 0/155; test 0/154 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_k64 | f0 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  | run_20261128_182949_cox6_k64_f0 | 619 / 155 / 155 | 11-28 18:27 trn 391004 completed without a result; rerun 1; 11-28 18:32 training 391014 completed without a result; rerun; 11-28 18:32 trn 391014 completed without a result; rerun 2 |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  |  | 11-28 18:18 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_k64 | f2 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  | run_20261128_182947_cox6_k64_f2 | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  |  | 11-28 18:23 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_k64 | f1 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | power-gpu | 1m |  |  |  | 11-28 18:29 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_k64 | f3 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  |  | 619 / 154 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | power-gpu | 1m |  |  |  | 11-28 18:29 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_k64 | f4 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  |  | 620 / 155 / 154 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | power-gpu | 1m |  |  |  | 11-28 18:29 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_wd1e2 | f0 | mover/pipeline = 59acdf2 | tzag_elita | In Curation | 11-28 18:17 | 11-28 18:33 |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:33 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_wd1e2 | f2 | mover/pipeline = 59acdf2 | tzag_elita | In Curation | 11-28 18:17 | 11-28 18:33 |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:33 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_wd1e2 | f1 | mover/pipeline = 59acdf2 | tzag_elita | Before Curation | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_wd1e2 | f3 | mover/pipeline = 59acdf2 | tzag_elita | Before Curation | 11-28 18:17 |  |  |  | 619 / 154 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_wd1e2 | f4 | mover/pipeline = 59acdf2 | tzag_elita | Before Curation | 11-28 18:17 |  |  |  | 620 / 155 / 154 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_seed1 | f0 | mover/pipeline = 59acdf2 |  | Before Curation | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  | submission on athena failed |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_seed1 | f2 | mover/pipeline = 59acdf2 |  | Before Curation | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  | submission on athena failed |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_seed1 | f1 | mover/pipeline = 59acdf2 |  | Before Curation | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_seed1 | f3 | mover/pipeline = 59acdf2 |  | Before Curation | 11-28 18:17 |  |  |  | 619 / 154 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_seed1 | f4 | mover/pipeline = 59acdf2 |  | Before Curation | 11-28 18:17 |  |  |  | 620 / 155 / 154 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| cox6_seed2 | f0 | mover/pipeline = 59acdf2 |  | Before Curation | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  | submission on athena failed |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_w4 | f0 | mover/pipeline = 59acdf2 | tzag_elita | In Training | 11-28 18:17 | 11-28 18:18 |  | run_20261128_183347_cox6_w4_f0 | 619 / 155 / 155 | 11-28 18:32 trn 391012 completed without a result; rerun 1; 11-28 18:37 training 391022 completed without a result; rerun; 11-28 18:37 trn 391022 completed without a result; rerun 2 |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:18 | 11-28 18:24 | 6m | Done |  | cpu | 11-28 18:38 |  | 0m |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_w4 | f2 | mover/pipeline = 59acdf2 | tzag_elita | In Training | 11-28 18:17 | 11-28 18:18 |  | run_20261128_183347_cox6_w4_f2 | 619 / 155 / 155 | 11-28 18:32 trn 391013 completed without a result; rerun 1; 11-28 18:37 training 391023 completed without a result; rerun; 11-28 18:37 trn 391023 completed without a result; rerun 2 |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:18 | 11-28 18:25 | 7m | Done |  | cpu | 11-28 18:38 |  | 0m |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_w4 | f1 | mover/pipeline = 59acdf2 | tzag_elita | In Training | 11-28 18:17 | 11-28 18:25 |  | run_20261128_183347_cox6_w4_f1 | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:25 | 11-28 18:29 | 3m | Done |  | cpu | 11-28 18:38 |  | 0m |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_w4 | f3 | mover/pipeline = 59acdf2 | tzag_elita | In Training | 11-28 18:17 | 11-28 18:25 |  | run_20261128_183346_cox6_w4_f3 | 619 / 154 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:25 | 11-28 18:31 | 5m | Done |  | cpu | 11-28 18:38 |  | 0m |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_w4 | f4 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 | 11-28 18:31 |  |  | 620 / 155 / 154 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | power-gpu | 1m |  |  | 11-28 18:31 | 11-28 18:34 | 3m | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_k64 | f0 | mover/pipeline = 59acdf2 | tzag_elita | In Training | 11-28 18:17 |  |  | run_20261128_183346_cox6_k64_f0 | 619 / 155 / 155 | 11-28 18:32 trn 391014 completed without a result; rerun 2; 11-28 18:37 training 391027 completed without a result; rerun; 11-28 18:37 trn 391027 completed without a result; rerun 3 |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  |  | 11-28 18:18 |  | Done |  | cpu | 11-28 18:38 |  | 0m |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_k64 | f2 | mover/pipeline = 59acdf2 | tzag_elita | In Training | 11-28 18:17 |  |  | run_20261128_183355_cox6_k64_f2 | 619 / 155 / 155 | 11-28 18:32 trn 391015 completed without a result; rerun 1; 11-28 18:37 training 391028 completed without a result; rerun; 11-28 18:37 trn 391028 completed without a result; rerun 2 |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  |  | 11-28 18:23 |  | Done |  | cpu | 11-28 18:38 |  | 0m |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_k64 | f1 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  | run_20261128_183355_cox6_k64_f1 | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  |  | 11-28 18:29 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_k64 | f3 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  | run_20261128_183355_cox6_k64_f3 | 619 / 154 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  |  | 11-28 18:29 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_k64 | f4 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  | run_20261128_183545_cox6_k64_f4 | 620 / 155 / 154 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  |  | 11-28 18:29 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_wd1e2 | f0 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | power-gpu | 1m |  |  |  | 11-28 18:33 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_wd1e2 | f2 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | power-gpu | 1m |  |  |  | 11-28 18:33 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_wd1e2 | f1 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | power-gpu | 1m |  |  |  | 11-28 18:33 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_wd1e2 | f3 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  |  | 619 / 154 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | power-gpu | 1m |  |  |  | 11-28 18:33 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_wd1e2 | f4 | mover/pipeline = 59acdf2 | tzag_elita | Before Training | 11-28 18:17 |  |  |  | 620 / 155 / 154 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | power-gpu | 1m |  |  |  | 11-28 18:33 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_seed1 | f0 | mover/pipeline = 59acdf2 | tzag_elita | In Curation | 11-28 18:17 | 11-28 18:38 |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:38 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_seed1 | f2 | mover/pipeline = 59acdf2 | tzag_elita | In Curation | 11-28 18:17 | 11-28 18:38 |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:38 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_seed1 | f1 | mover/pipeline = 59acdf2 | tzag_elita | Before Curation | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_seed1 | f3 | mover/pipeline = 59acdf2 | tzag_elita | Before Curation | 11-28 18:17 |  |  |  | 619 / 154 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_seed1 | f4 | mover/pipeline = 59acdf2 | tzag_elita | Before Curation | 11-28 18:17 |  |  |  | 620 / 155 / 154 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| cox6_seed2 | f0 | mover/pipeline = 59acdf2 | tzag_elita | In Curation | 11-28 18:17 | 11-28 18:38 |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  |  | 11-28 18:38 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | cox6_seed2 | f2 | mover/pipeline = 59acdf2 |  | Before Curation | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  | submission on athena failed |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | cox6_seed2 | f1 | mover/pipeline = 59acdf2 |  | Before Curation | 11-28 18:17 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | cox6_seed2 | f3 | mover/pipeline = 59acdf2 |  | Before Curation | 11-28 18:17 |  |  |  | 619 / 154 / 155 |  |  | rocket | abp,ecg | raw | abp,ecg |  |  |  |  |  | age,gender,weight,height |  |  |  |  |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1006,43 +1006,49 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 463/1024 | 561 | 58/64 | 6 | 0 | 0 |  |
+| athena | a100-public | 8 | 455/1024 | 569 | 56/64 | 8 | 0 | 0 |  |
 | athena | b200-shared | 2 | 184/256 | 72 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 184/256 | 72 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 489/1152 | 663 | 58/72 | 14 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 483/1152 | 669 | 56/72 | 16 | 0 | 0 |  |
 | athena | debug | 1 | 0/128 | 128 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-benisty | 1 | 0/128 | 128 | 0/8 | 8 | 0 | 0 |  |
-| athena | l40s-public | 1 | 26/128 | 102 | 0/8 | 8 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 26/256 | 230 | 0/16 | 16 | 0 | 0 |  |
+| athena | l40s-public | 1 | 28/128 | 100 | 0/8 | 8 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 28/256 | 228 | 0/16 | 16 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 128/256 | 48 | 12/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 128/256 | 48 | 12/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 2494/4960 | 2466 | 240/248 | 8 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 44/128 | 84 |  |  | 3 | 3 | Dependency x3 |
-| tzag_elita | power-gpu | 31 | 2494/4960 | 2466 | 240/248 | 8 | 0 | 9 | Priority x9 |
+| tzag_elita | compute-gpu | 31 | 2510/4960 | 2450 | 241/248 | 7 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 36/128 | 92 |  |  | 3 | 3 | Dependency x3 |
+| tzag_elita | power-gpu | 31 | 2510/4960 | 2450 | 241/248 | 7 | 7 | 8 | Priority x8 |
 | tzag_elita | sandbox | 1 | 86/160 | 74 | 8/8 | 0 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 390987 | cur_cox6_w4_f4 | cpu | spot_720 | RUNNING | 2m | cpu-node-02 | 7:57:38 | 8c 48G |
-| tzag_elita | 391032 | cur_cox6_wd1e2_f0 | cpu | spot_720 | RUNNING | 0m | cpu-node-02 | 8:00:00 | 8c 48G |
-| tzag_elita | 391033 | cur_cox6_wd1e2_f2 | cpu | spot_720 | RUNNING | 0m | cpu-node-02 | 8:00:00 | 8c 48G |
-| tzag_elita | 390531 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h18 | sandbox | 1:41:18 | 4c 32G |
-| tzag_elita | 391035 | cur_cox6_wd1e2_f3 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 391034 | cur_cox6_wd1e2_f1 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 391036 | cur_cox6_wd1e2_f4 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 391022 | dcoe_cox6_w4_f0 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 391024 | dcoe_cox6_w4_f1 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 391023 | dcoe_cox6_w4_f2 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 391026 | dcoe_cox6_w4_f3 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 391027 | dcoe_cox6_k64_f0 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 391028 | dcoe_cox6_k64_f2 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 391029 | dcoe_cox6_k64_f1 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 391031 | dcoe_cox6_k64_f4 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 391030 | dcoe_cox6_k64_f3 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 391058 | cur_cox6_seed1_f0 | cpu | spot_720 | RUNNING | 0m | cpu-node-02 | 7:59:58 | 8c 48G |
+| tzag_elita | 391059 | cur_cox6_seed1_f2 | cpu | spot_720 | RUNNING | 0m | cpu-node-02 | 7:59:58 | 8c 48G |
+| tzag_elita | 391063 | cur_cox6_seed2_f0 | cpu | spot_720 | RUNNING | 0m | cpu-node-02 | 8:00:00 | 8c 48G |
+| tzag_elita | 391042 | dcoe_cox6_w4_f0 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-15 | 7:59:55 | 12c 220000M |
+| tzag_elita | 391043 | dcoe_cox6_w4_f2 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-19 | 7:59:55 | 12c 220000M |
+| tzag_elita | 391044 | dcoe_cox6_w4_f1 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-28 | 7:59:55 | 12c 220000M |
+| tzag_elita | 391046 | dcoe_cox6_w4_f3 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-28 | 7:59:55 | 12c 220000M |
+| tzag_elita | 391047 | dcoe_cox6_w4_f4 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-31 | 7:59:55 | 12c 220000M |
+| tzag_elita | 391048 | dcoe_cox6_k64_f0 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-31 | 7:59:55 | 12c 220000M |
+| tzag_elita | 391049 | dcoe_cox6_k64_f2 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-31 | 7:59:55 | 12c 220000M |
+| tzag_elita | 390531 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h23 | sandbox | 1:36:12 | 4c 32G |
+| tzag_elita | 391061 | cur_cox6_seed1_f3 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 391060 | cur_cox6_seed1_f1 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 391062 | cur_cox6_seed1_f4 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 391050 | dcoe_cox6_k64_f1 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 391051 | dcoe_cox6_k64_f3 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 391052 | dcoe_cox6_k64_f4 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 391054 | dcoe_cox6_wd1e2_f2 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 391053 | dcoe_cox6_wd1e2_f0 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 391055 | dcoe_cox6_wd1e2_f1 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 391056 | dcoe_cox6_wd1e2_f3 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 391057 | dcoe_cox6_wd1e2_f4 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
 
 ## Failures
 
