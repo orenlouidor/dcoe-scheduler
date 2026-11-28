@@ -203,3 +203,17 @@ cox6_seed2 @ mover/pipeline
 mvco6_reg @ mover/pipeline
 mvco6_leaf2k @ mover/pipeline
 mvco6_sd @ mover/pipeline
+# Round 7 (2026-11-28): learning curves (MIMIC CO, MOVER PAP), MOVER PAP history 1/20/40/60 min, MIMIC CO new inputs + calibrated mode
+cox_lc25 @ mover/pipeline
+cox_lc50 @ mover/pipeline
+cox_lc75 @ mover/pipeline
+mvpap_lc25 @ mover/pipeline
+mvpap_lc50 @ mover/pipeline
+mvpap_lc75 @ mover/pipeline
+mover_pap_mcvp1hz_w1 @ mover/pipeline
+mover_pap_mcvp1hz_w20 @ mover/pipeline
+mover_pap_mcvp1hz_w40 @ mover/pipeline
+mover_pap_mcvp1hz_w60 @ mover/pipeline
+cox_trend @ mover/pipeline
+cox_ctx @ mover/pipeline
+cox_calib @ mover/pipeline
