@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-11-29 14:19:22 (Israel time)
+# DCOE sweeps -- status at 2026-11-29 14:23:55 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 93.8 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1108,21 +1108,21 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | debug | 1 | 8/128 | 120 | 1/8 | 7 | 0 | 0 |  |
 | athena | h200-dds | 1 | 54/128 | 74 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 54/128 | 74 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-benisty | 1 | 8/128 | 120 | 1/8 | 7 | 0 | 0 |  |
+| athena | l40s-benisty | 1 | 50/128 | 78 | 7/8 | 1 | 0 | 0 |  |
 | athena | l40s-public | 1 | 84/128 | 44 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 92/256 | 164 | 9/16 | 7 | 0 | 0 |  |
-| athena | rtx6k-shared | 2 | 83/256 | 173 | 16/16 | 0 | 0 | 0 |  |
-| athena | rtx6k-shocher | 2 | 83/256 | 173 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 2576/4960 | 2384 | 247/248 | 1 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 134/256 | 122 | 15/16 | 1 | 0 | 0 |  |
+| athena | rtx6k-shared | 2 | 75/256 | 181 | 16/16 | 0 | 0 | 0 |  |
+| athena | rtx6k-shocher | 2 | 75/256 | 181 | 16/16 | 0 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 2542/4960 | 2418 | 248/248 | 0 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 44/128 | 84 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 2576/4960 | 2384 | 247/248 | 1 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 2542/4960 | 2418 | 248/248 | 0 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 44/160 | 116 | 4/8 | 4 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 393856 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 1h59 | sandbox | 2:00:52 | 4c 32G |
+| tzag_elita | 393856 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h03 | sandbox | 1:56:19 | 4c 32G |
 
 ## Failures
 
