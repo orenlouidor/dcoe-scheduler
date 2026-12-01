@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-01 05:16:46 (Israel time)
+# DCOE sweeps -- status at 2026-12-01 05:21:50 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 93.8 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1104,18 +1104,18 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | a100-public | 8 | 596/1024 | 428 | 64/64 | 0 | 0 | 0 |  |
 | athena | b200-shared | 2 | 212/256 | 44 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 212/256 | 44 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 664/1152 | 488 | 72/72 | 0 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 666/1152 | 486 | 72/72 | 0 | 0 | 0 |  |
 | athena | debug | 1 | 0/128 | 128 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-benisty | 1 | 78/128 | 50 | 7/8 | 1 | 0 | 0 |  |
-| athena | l40s-public | 1 | 68/128 | 60 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 146/256 | 110 | 15/16 | 1 | 0 | 0 |  |
+| athena | l40s-benisty | 1 | 86/128 | 42 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-public | 1 | 70/128 | 58 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 156/256 | 100 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 134/256 | 122 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 134/256 | 122 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3432/4960 | 1528 | 242/248 | 6 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3508/4960 | 1452 | 244/248 | 4 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 10/128 | 118 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3432/4960 | 1528 | 242/248 | 6 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3508/4960 | 1452 | 244/248 | 4 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 36/160 | 124 | 4/8 | 4 | 0 | 0 |  |
 
 ## My jobs
