@@ -1,0 +1,38 @@
+{
+ "about": "Notes and tags per arm for results.html. tags: 'calibrated' or 'oracle' keep an arm out of 'best' (it uses a reference measurement); note: a line under its description; hide: true leaves it off the page.",
+ "arms": {
+  "cox_calib": {
+   "tags": [
+    "calibrated"
+   ],
+   "note": "Uses the patient's first Swan-Ganz reading as input: a calibrated monitor, not a Swan-free one."
+  },
+  "mover_ci_anc_first": {
+   "tags": [
+    "calibrated"
+   ]
+  },
+  "mover_ci_anc_feat": {
+   "tags": [
+    "calibrated"
+   ]
+  },
+  "mover_ci_gbdt_physio_anc": {
+   "tags": [
+    "calibrated"
+   ]
+  },
+  "cox6_seed1": {
+   "tags": [
+    "seed-replicate"
+   ],
+   "note": "cox_bsahead_w8 with another seed: the spread of these is seed noise."
+  },
+  "cox6_seed2": {
+   "tags": [
+    "seed-replicate"
+   ],
+   "note": "cox_bsahead_w8 with another seed: the spread of these is seed noise."
+  }
+ }
+}

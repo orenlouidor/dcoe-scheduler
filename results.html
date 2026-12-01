@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="600">
+<title>DCOE results</title>
+<!--
+  The results page of the DCOE scheduler (dcoe_sched/results.py writes the data, this file only reads it).
+  Same directory, same origin: results.json (the scheduler, every cycle), results_manual.json (results_now.sh, on
+  demand), dashboard.json (optional notes and tags per arm) and extras/index.json (optional extra tables, each
+  extras/<name>.json = {title, description, columns, rows}). Every file is optional; the page shows what it finds.
+-->
+<style>
+  :root { --bg:#fbfbfa; --panel:#ffffff; --fg:#1d232b; --muted:#5c6570; --line:#e2e4e7; --grid:#eceef0;
+          --ok:#2e7d4f; --bad:#c0392b; --tie:#8a929b; --warn:#b7791f; --none:#5a7fa8; --accent:#1f5f99; color-scheme: light; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14181d; --panel:#1b2026; --fg:#e4e7eb; --muted:#9aa3ad; --line:#2c333b;
+          --grid:#252b32; --ok:#5cbf86; --bad:#e8776a; --tie:#7c8590; --warn:#e0a650; --none:#86a9cf; --accent:#7fb2e5; color-scheme: dark; } }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 20px max(16px, env(safe-area-inset-left)) 40px max(16px, env(safe-area-inset-right)); display: flex; flex-direction: column; gap: 22px; }
+  h1 { margin: 0; font-size: 24px; font-weight: 600; }
+  h2 { margin: 0; font-size: 18px; font-weight: 600; }
+  h3 { margin: 0; font-size: 14px; font-weight: 600; }
+  a { color: var(--accent); }
+  .muted { color: var(--muted); font-size: 12px; }
+  .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; }
+  .src { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; color: var(--muted); }
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tab { border: 1px solid var(--line); background: var(--panel); color: var(--fg); border-radius: 999px; padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+  .tab[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+  .tab small { opacity: .7; margin-left: 4px; }
+  .group { display: flex; flex-direction: column; gap: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+  .tile { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; min-width: 0; }
+  .tile .k { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .tile .v { font-size: 22px; font-variant-numeric: tabular-nums; }
+  .tile .s { font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 13px; }
+  select, input[type=search] { font: inherit; font-size: 13px; padding: 4px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--fg); }
+  .chart { position: relative; width: 100%; }
+  .chart svg { display: block; width: 100%; }
+  .chart text { font-size: 12px; fill: var(--muted); font-family: inherit; }
+  .chart .lab { fill: var(--fg); }
+  .chart .lab.best { font-weight: 700; }
+  .tip { position: absolute; z-index: 3; pointer-events: none; max-width: 340px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 6px 20px rgba(0,0,0,.15); }
+  .tip b { font-size: 13px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted); }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+  .tw { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+  th, td { padding: 6px 9px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { background: var(--bg); color: var(--muted); font-weight: 600; white-space: nowrap; cursor: pointer; user-select: none; position: sticky; top: 0; }
+  th.sorted::after { content: " ▾"; } th.sorted.asc::after { content: " ▴"; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  td.arm { font-weight: 600; white-space: nowrap; }
+  td.desc { min-width: 260px; }
+  tr:last-child td { border-bottom: 0; }
+  .chip { display: inline-block; border: 1px solid currentColor; border-radius: 999px; padding: 0 7px; font-size: 11.5px; white-space: nowrap; }
+  .better { color: var(--ok); } .worse { color: var(--bad); } .tie { color: var(--tie); } .nocontrol { color: var(--none); } .calib { color: var(--warn); }
+  .tag { display: inline-block; font-size: 11px; color: var(--warn); border: 1px solid var(--warn); border-radius: 4px; padding: 0 4px; margin-left: 4px; }
+  details > summary { cursor: pointer; font-weight: 600; }
+  .empty { color: var(--muted); padding: 20px 0; }
+  .err { color: var(--bad); }
+  .partial td { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div>
+      <h1>DCOE results</h1>
+      <div class="muted">Per-patient error over every fold of an arm: each patient's mean absolute error, then the mean over patients. Lower is better. Arms are compared only within one dataset, paired on the same patients.</div>
+    </div>
+    <div class="src" id="sources"></div>
+  </div>
+  <div class="tabs" id="tabs" role="toolbar" aria-label="Task and dataset"></div>
+  <div id="groups"></div>
+  <section class="group" id="extras-wrap" hidden><h2>Other checks</h2><div id="extras"></div></section>
+  <details>
+    <summary>How to read this page</summary>
+    <ul class="muted" style="font-size:13px; line-height:1.55">
+      <li><b>Constant</b>: always predicting the run's training mean, scored on the same patients. Every model must beat it.</li>
+      <li><b>Δ vs control</b>: the arm's per-patient MAE minus its control's (the <code>control:</code> of its sweep spec), on the patients both have, with a 95% bootstrap interval over patients. Negative = better. <b>Better</b> or <b>worse</b> only when the interval excludes zero; for PAP a difference under 0.1 mmHg is within seed noise.</li>
+      <li><b>Partial</b>: an arm that has not finished every fold. It is a different patient population, not a smaller sample, so it is listed but never compared.</li>
+      <li><b>Best</b>: the lowest primary error (mPAP, CO, CI) among complete arms, leaving out arms tagged <i>calibrated</i> or <i>oracle</i> (they use a reference measurement) and <i>seed-replicate</i> (the same model with another seed).</li>
+      <li>Updated by the scheduler every cycle (results.json) and on demand by <code>scripts/exec/results_now.sh</code> (results_manual.json). Per arm and dataset the page keeps the complete, newer row.</li>
+    </ul>
+  </details>
+</div>
+<div class="tip" id="tip" hidden></div>
+<script>
+(function () {
+  'use strict';
+  const TASK_ORDER = ['PAP', 'CO', 'CI', 'SV'];
+  const SRC_ORDER = ['MOVER', 'MIMIC', 'APCONet', 'other'];
+  const UNIT = { mpap: 'mmHg', dpap: 'mmHg', spap: 'mmHg', co: 'L/min', sv: 'mL', ci: 'L/min/m²' };
+  const NOT_BEST = new Set(['calibrated', 'oracle', 'per-patient-output', 'diagnostic', 'seed-replicate']);
+  const el = (tag, attrs, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v === undefined || v === null || v === false) continue;
+      if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v; else n.setAttribute(k, v === true ? '' : v);
+    }
+    for (const k of kids.flat()) if (k !== null && k !== undefined) n.append(k instanceof Node ? k : document.createTextNode(String(k)));
+    return n;
+  };
+  const dec = (c) => (c === 'sv' || c.endsWith('pap') ? 2 : 3);
+  const fmt = (v, c) => (v === null || v === undefined ? '—' : (+v).toFixed(dec(c)));
+  const sgn = (v, c) => (v === null || v === undefined ? '' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(dec(c)));
+  const ci = (t, c) => (t ? `${sgn(t[0], c)} [${sgn(t[1], c)}, ${sgn(t[2], c)}]` : '—');
+  const label = (c) => ({ mpap: 'mPAP', dpap: 'dPAP', spap: 'sPAP' }[c] || c.toUpperCase());
+  const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
+
+  async function get(name) {
+    try { const r = await fetch(name + '?t=' + Date.now(), { cache: 'no-store' }); return r.ok ? await r.json() : null; }
+    catch (e) { return null; }
+  }
+
+  function merge(docs, notes) {
+    const by = new Map();
+    for (const d of docs) {
+      if (!d || !Array.isArray(d.rows)) continue;
+      for (const r0 of d.rows) {
+        const r = Object.assign({}, r0, { _gen: d.generated || '', _from: d.generator || '' });
+        const k = r.arm + '|' + r.source, o = by.get(k);
+        const rank = (x) => (x.status === 'complete' ? 1 : 0);
+        if (!o || rank(r) > rank(o) || (rank(r) === rank(o) && r._gen > o._gen)) by.set(k, r);
+      }
+    }
+    const arms = (notes && notes.arms) || {};
+    const rows = [...by.values()].filter((r) => !(arms[r.arm] || {}).hide);
+    for (const r of rows) {
+      const a = arms[r.arm] || {};
+      r.tags = [...new Set([...(r.tags || []), ...(a.tags || [])])];
+      if (a.note) r.note = a.note;
+      if (a.description) r.description = a.description;
+    }
+    const best = new Map();
+    for (const r of rows) {
+      const m = (r.metrics || {})[r.primary] || {};
+      if (r.status !== 'complete' || m.mae == null || r.tags.some((t) => NOT_BEST.has(t))) continue;
+      const k = r.task + '|' + r.source;
+      if (!best.has(k) || m.mae < best.get(k).metrics[r.primary].mae) best.set(k, r);
+    }
+    for (const r of rows) r.best = best.get(r.task + '|' + r.source) === r;
+    return rows;
+  }
+
+  function groupsOf(rows) {
+    const g = new Map();
+    for (const r of rows) { const k = r.task + ' · ' + r.source; if (!g.has(k)) g.set(k, []); g.get(k).push(r); }
+    const ord = (k) => { const [t, s] = k.split(' · '); const a = TASK_ORDER.indexOf(t), b = SRC_ORDER.indexOf(s); return (a < 0 ? 9 : a) * 10 + (b < 0 ? 9 : b); };
+    return [...g.entries()].sort((a, b) => ord(a[0]) - ord(b[0]) || a[0].localeCompare(b[0]));
+  }
+
+  function verdictChip(r) {
+    if (r.status !== 'complete') return el('span', { class: 'chip tie', text: `partial ${r.folds_done}/${r.folds_expected}` });
+    if (!r.verdict) return el('span', { class: 'chip nocontrol', text: r.control ? (r.control_status === 'partial' ? 'control partial' : 'no control run') : 'no control' });
+    return el('span', { class: 'chip ' + r.verdict, text: r.verdict });
+  }
+  const colorOf = (r) => (r.tags.includes('calibrated') ? 'var(--warn)' : r.verdict === 'better' ? 'var(--ok)' : r.verdict === 'worse' ? 'var(--bad)' : r.verdict === 'tie' ? 'var(--tie)' : 'var(--none)');
+
+  // ---- chart: one row per complete arm, a line from the constant to the arm's error ---- //
+  function chart(box, rows, comp) {
+    const tip = document.getElementById('tip');
+    const data = rows.filter((r) => r.status === 'complete' && r.metrics[comp] && r.metrics[comp].mae != null)
+      .sort((a, b) => a.metrics[comp].mae - b.metrics[comp].mae);
+    box.replaceChildren();
+    if (!data.length) { box.append(el('div', { class: 'empty', text: 'No complete arm has this component yet.' })); return; }
+    const consts = data.map((r) => r.metrics[comp].const).filter((v) => v != null).sort((a, b) => a - b);
+    const cst = consts.length ? consts[Math.floor(consts.length / 2)] : null;
+    const W = Math.max(320, box.clientWidth || 800), rowH = 22, top = cst != null ? 24 : 6, bottom = 24;
+    const H = top + data.length * rowH + bottom;
+    const NS = 'http://www.w3.org/2000/svg';
+    const s = (tag, a) => { const n = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(a || {})) n.setAttribute(k, v); return n; };
+    const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H, role: 'img',
+      'aria-label': `${label(comp)} error per arm, lowest first: ${data[0].arm} ${fmt(data[0].metrics[comp].mae, comp)}` });
+    box.append(svg);
+    const probe = s('text', { class: 'lab' }); svg.append(probe);
+    let lw = 0; for (const r of data) { probe.textContent = r.arm; lw = Math.max(lw, probe.getComputedTextLength()); }
+    probe.remove();
+    const left = Math.min(W * 0.45, lw + 14), right = 56;
+    const vals = data.map((r) => r.metrics[comp].mae).concat(cst != null ? [cst] : []);
+    let lo = Math.min(...vals), hi = Math.max(...vals); const pad = (hi - lo) * 0.06 || hi * 0.02 || 0.1; lo -= pad; hi += pad;
+    const x = (v) => left + (v - lo) / (hi - lo) * (W - left - right);
+    const y = (i) => top + i * rowH + rowH / 2;
+    const step = (() => { const raw = (hi - lo) / Math.max(2, Math.floor((W - left - right) / 90)); const p = Math.pow(10, Math.floor(Math.log10(raw))); return [1, 2, 2.5, 5, 10].map((m) => m * p).find((m) => m >= raw); })();
+    for (let t = Math.ceil(lo / step) * step; t <= hi; t += step) {
+      svg.append(s('line', { x1: x(t), x2: x(t), y1: top - 4, y2: H - bottom, stroke: 'var(--grid)' }));
+      const tx = s('text', { x: x(t), y: H - 7, 'text-anchor': 'middle' }); tx.textContent = +t.toFixed(4); svg.append(tx);
+    }
+    if (cst != null) {
+      svg.append(s('line', { x1: x(cst), x2: x(cst), y1: top - 8, y2: H - bottom, stroke: 'var(--muted)', 'stroke-dasharray': '4 3', 'stroke-width': 1.3 }));
+      const tx = s('text', { x: x(cst), y: 12, 'text-anchor': 'end', dx: 4 }); tx.textContent = 'constant ' + fmt(cst, comp); svg.append(tx);
+    }
+    data.forEach((r, i) => {
+      const m = r.metrics[comp], g = s('g');
+      const t = s('text', { x: left - 8, y: y(i), dy: '0.35em', 'text-anchor': 'end', class: 'lab' + (r.best ? ' best' : '') }); t.textContent = r.arm; g.append(t);
+      if (cst != null) g.append(s('line', { x1: x(cst), x2: x(m.mae), y1: y(i), y2: y(i), stroke: 'var(--line)', 'stroke-width': 1.5 }));
+      g.append(s('circle', { cx: x(m.mae), cy: y(i), r: r.best ? 6 : 4.5, fill: colorOf(r) }));
+      const v = s('text', { x: W - 4, y: y(i), dy: '0.35em', 'text-anchor': 'end' }); v.textContent = fmt(m.mae, comp); g.append(v);
+      const hit = s('rect', { x: 0, y: y(i) - rowH / 2, width: W, height: rowH, fill: 'transparent' });
+      hit.addEventListener('pointerenter', () => {
+        tip.replaceChildren(el('b', { text: r.arm }), el('div', { text: `${label(comp)} ${fmt(m.mae, comp)} ${UNIT[comp] || ''} · constant ${fmt(m.const, comp)} · ${r.n_patients} patients` }),
+          r.description ? el('div', { class: 'muted', text: r.description }) : null,
+          m.vs_control ? el('div', { text: `vs ${r.control}: ${ci(m.vs_control, comp)}` }) : null,
+          r.note ? el('div', { class: 'muted', text: r.note }) : null);
+        tip.hidden = false;
+        const b = box.getBoundingClientRect(), tw = tip.offsetWidth;
+        tip.style.left = Math.max(8, Math.min(window.scrollX + b.left + x(m.mae) - tw / 2, window.scrollX + document.documentElement.clientWidth - tw - 8)) + 'px';
+        tip.style.top = (window.scrollY + b.top + y(i) + rowH / 2 + 4) + 'px';
+      });
+      hit.addEventListener('pointerleave', () => { tip.hidden = true; });
+      g.append(hit); svg.append(g);
+    });
+  }
+
+  // ---- table ---- //
+  function table(rows, comps, sortState, redraw) {
+    const p = rows[0].primary;
+    const cols = [
+      { k: 'arm', t: 'Arm', v: (r) => r.arm },
+      { k: 'desc', t: 'What it tests', v: (r) => r.description || '' },
+      { k: 'folds', t: 'Folds', n: true, v: (r) => r.folds_done },
+      { k: 'pat', t: 'Patients', n: true, v: (r) => r.n_patients },
+      ...comps.map((c) => ({ k: 'm_' + c, t: label(c), n: true, v: (r) => (r.metrics[c] || {}).mae })),
+      { k: 'const', t: 'Constant ' + label(p), n: true, v: (r) => (r.metrics[p] || {}).const },
+      { k: 'vsc', t: `Δ ${label(p)} vs control [95%]`, n: true, v: (r) => ((r.metrics[p] || {}).vs_control || [null])[0] },
+      { k: 'verdict', t: 'Verdict', v: (r) => (r.status !== 'complete' ? 'zz' : r.verdict || 'z') },
+      { k: 'control', t: 'Control', v: (r) => r.control || '' },
+      { k: 'vsk', t: `Δ vs constant`, n: true, v: (r) => ((r.metrics[p] || {}).vs_const || [null])[0] },
+      { k: 'model', t: 'Model', v: (r) => (r.module || '').replace(/^models\//, '').replace(/\.py$/, '') + (r.signals ? ' · ' + [].concat(r.signals).join('+') : '') },
+      { k: 'fin', t: 'Finished', v: (r) => r.finished || '' },
+    ];
+    const col = cols.find((c) => c.k === sortState.k) || cols[4];
+    const sorted = rows.slice().sort((a, b) => {
+      const va = col.v(a), vb = col.v(b);
+      if (va == null && vb == null) return 0; if (va == null) return 1; if (vb == null) return -1;
+      const d = typeof va === 'number' ? va - vb : String(va).localeCompare(String(vb));
+      return sortState.asc ? d : -d;
+    });
+    const thead = el('thead', {}, el('tr', {}, cols.map((c) => {
+      const th = el('th', { class: (c.k === col.k ? 'sorted' + (sortState.asc ? ' asc' : '') : '') + (c.n ? ' n' : ''), text: c.t, scope: 'col', tabindex: 0 });
+      const go = () => { sortState.asc = sortState.k === c.k ? !sortState.asc : true; sortState.k = c.k; redraw(); };
+      th.addEventListener('click', go); th.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
+      return th;
+    })));
+    const tbody = el('tbody', {}, sorted.map((r) => {
+      const m = r.metrics[p] || {};
+      return el('tr', { class: r.status !== 'complete' ? 'partial' : null },
+        el('td', { class: 'arm' }, r.arm, r.best ? el('span', { class: 'chip better', style: 'margin-left:6px', text: 'best' }) : null, ...r.tags.map((t) => el('span', { class: 'tag', text: t }))),
+        el('td', { class: 'desc' }, r.description || '', r.note ? el('div', { class: 'muted', text: r.note }) : null),
+        el('td', { class: 'n', text: `${r.folds_done}/${r.folds_expected}` }),
+        el('td', { class: 'n', text: r.n_patients }),
+        ...comps.map((c) => el('td', { class: 'n', text: fmt((r.metrics[c] || {}).mae, c) })),
+        el('td', { class: 'n', text: fmt(m.const, p) }),
+        el('td', { class: 'n', text: m.vs_control ? ci(m.vs_control, p) : '—' }),
+        el('td', {}, verdictChip(r)),
+        el('td', { text: r.control || '—' }),
+        el('td', { class: 'n', text: m.vs_const ? ci(m.vs_const, p) : '—' }),
+        el('td', { text: cols[cols.length - 2].v(r) || '—' }),
+        el('td', { class: 'n', text: (r.finished || '').replace('T', ' ').slice(0, 16) || '—' }));
+    }));
+    return el('div', { class: 'tw' }, el('table', {}, thead, tbody));
+  }
+
+  function groupView(name, rows) {
+    const sec = el('section', { class: 'group', id: 'g-' + name.replace(/\W+/g, '-') });
+    const comps = rows[0].comps, p = rows[0].primary;
+    const done = rows.filter((r) => r.status === 'complete');
+    const best = rows.find((r) => r.best);
+    const consts = done.map((r) => (r.metrics[p] || {}).const).filter((v) => v != null).sort((a, b) => a - b);
+    const better = done.filter((r) => r.verdict === 'better').length, worse = done.filter((r) => r.verdict === 'worse').length;
+    sec.append(el('h2', { text: name }));
+    sec.append(el('div', { class: 'tiles' },
+      el('div', { class: 'tile' }, el('div', { class: 'k', text: 'Best ' + label(p) }), el('div', { class: 'v', text: best ? fmt(best.metrics[p].mae, p) : '—' }),
+        el('div', { class: 's', text: best ? `${best.arm} · ${UNIT[p] || ''}` : 'no complete arm yet' })),
+      el('div', { class: 'tile' }, el('div', { class: 'k', text: 'Constant (median)' }), el('div', { class: 'v', text: consts.length ? fmt(consts[Math.floor(consts.length / 2)], p) : '—' }),
+        el('div', { class: 's', text: 'the training mean on each arm\'s patients' })),
+      el('div', { class: 'tile' }, el('div', { class: 'k', text: 'Arms' }), el('div', { class: 'v', text: `${done.length}` }),
+        el('div', { class: 's', text: `complete · ${rows.length - done.length} partial` })),
+      el('div', { class: 'tile' }, el('div', { class: 'k', text: 'Against their control' }), el('div', { class: 'v' }, el('span', { class: 'better', text: better }), ' / ', el('span', { class: 'worse', text: worse })),
+        el('div', { class: 's', text: 'better / worse; the rest tie or have no control' }))));
+    const key = 'dcoe-res-comp-' + name, sortState = { k: 'm_' + p, asc: true };
+    let comp = store(key) && comps.includes(store(key)) ? store(key) : p, q = '';
+    const sel = el('select', { 'aria-label': 'Component' }, comps.map((c) => el('option', { value: c, text: label(c) })));
+    sel.value = comp;
+    const search = el('input', { type: 'search', placeholder: 'Filter arms', 'aria-label': 'Filter arms' });
+    sec.append(el('div', { class: 'controls' }, el('label', {}, 'Chart ', sel), search,
+      el('div', { class: 'legend' }, el('span', {}, el('i', { style: 'background:var(--ok)' }), 'better than its control'), el('span', {}, el('i', { style: 'background:var(--tie)' }), 'tie'),
+        el('span', {}, el('i', { style: 'background:var(--bad)' }), 'worse'), el('span', {}, el('i', { style: 'background:var(--none)' }), 'no control'),
+        el('span', {}, el('i', { style: 'background:var(--warn)' }), 'calibrated'))));
+    const box = el('div', { class: 'chart' }), tw = el('div');
+    sec.append(box, tw);
+    const redraw = () => {
+      const f = q.toLowerCase(), vis = rows.filter((r) => !f || (r.arm + ' ' + (r.description || '') + ' ' + (r.control || '')).toLowerCase().includes(f));
+      chart(box, vis, comp);
+      tw.replaceChildren(vis.length ? table(vis, comps, sortState, redraw) : el('div', { class: 'empty', text: 'No arm matches the filter.' }));
+    };
+    sel.addEventListener('change', () => { comp = sel.value; store(key, comp); redraw(); });
+    search.addEventListener('input', () => { q = search.value; redraw(); });
+    sec._redraw = redraw;
+    return sec;
+  }
+
+  function extrasView(items) {
+    const out = [];
+    for (const x of items) {
+      if (!x || !Array.isArray(x.columns) || !Array.isArray(x.rows)) continue;
+      out.push(el('div', { style: 'display:flex;flex-direction:column;gap:8px;margin-top:8px' },
+        el('h3', { text: x.title || 'Untitled check' }), x.description ? el('div', { class: 'muted', text: x.description }) : null,
+        el('div', { class: 'tw' }, el('table', {}, el('thead', {}, el('tr', {}, x.columns.map((c) => el('th', { text: c })))),
+          el('tbody', {}, x.rows.map((r) => el('tr', {}, (Array.isArray(r) ? r : x.columns.map((c) => r[c])).map((v) =>
+            el('td', { class: typeof v === 'number' ? 'n' : null, text: v == null ? '—' : typeof v === 'number' ? +v.toFixed(4) : v })))))))));
+    }
+    return out;
+  }
+
+  async function main() {
+    const [auto, manual, notes, xi] = await Promise.all([get('results.json'), get('results_manual.json'), get('dashboard.json'), get('extras/index.json')]);
+    const src = document.getElementById('sources');
+    src.append(...[el('span', {}, 'Scheduler: ', auto ? (auto.generated || '').replace('T', ' ').slice(0, 16) : 'not yet'),
+      el('span', {}, 'Manual: ', manual ? (manual.generated || '').replace('T', ' ').slice(0, 16) : 'never'),
+      auto && auto.pending_folds ? el('span', { text: `${auto.pending_folds} folds still being read` }) : null,
+      el('a', { href: './', text: 'Sweep status' })].filter(Boolean));
+    const rows = merge([auto, manual], notes);
+    const host = document.getElementById('groups'), tabs = document.getElementById('tabs');
+    if (!rows.length) { host.append(el('div', { class: 'empty', text: 'No results yet: the scheduler writes results.json after its next cycle, or run scripts/exec/results_now.sh.' })); return; }
+    const groups = groupsOf(rows);
+    const views = groups.map(([name, rs]) => groupView(name, rs));
+    const want = (location.hash || '').slice(1) || store('dcoe-res-tab') || 'g-' + groups[0][0].replace(/\W+/g, '-');
+    const show = (id) => {
+      for (const v of views) v.hidden = id !== 'all' && v.id !== id;
+      for (const b of tabs.children) b.setAttribute('aria-pressed', String(b.dataset.id === id));
+      store('dcoe-res-tab', id);
+      for (const v of views) if (!v.hidden) v._redraw();
+    };
+    groups.forEach(([name, rs], i) => {
+      const b = el('button', { class: 'tab', type: 'button', 'data-id': views[i].id }, name, el('small', { text: rs.filter((r) => r.status === 'complete').length }));
+      b.addEventListener('click', () => { history.replaceState(null, '', '#' + views[i].id); show(views[i].id); });
+      tabs.append(b);
+    });
+    const all = el('button', { class: 'tab', type: 'button', 'data-id': 'all', text: 'All' });
+    all.addEventListener('click', () => { history.replaceState(null, '', '#all'); show('all'); });
+    tabs.append(all);
+    host.append(...views);
+    show(views.some((v) => v.id === want) || want === 'all' ? want : views[0].id);
+    let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { for (const v of views) if (!v.hidden) v._redraw(); }, 150); });
+    if (xi && Array.isArray(xi.files) && xi.files.length) {
+      const items = await Promise.all(xi.files.map((f) => get('extras/' + f)));
+      const ex = extrasView(items);
+      if (ex.length) { document.getElementById('extras').append(...ex); document.getElementById('extras-wrap').hidden = false; }
+    }
+  }
+  main().catch((e) => { document.getElementById('groups').append(el('div', { class: 'err', text: 'The page failed: ' + e.message })); });
+})();
+</script>
+</body>
+</html>

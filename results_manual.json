@@ -1,0 +1,6250 @@
+{
+ "version": 1,
+ "generator": "manual",
+ "generated": "2026-12-01T12:05:17+02:00",
+ "pending_folds": 0,
+ "rows": [
+  {
+   "arm": "mover_pap_ref",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, THE REFERENCE: ECG + ABP waveforms + 30 min mCVP (EMR) and HR at 1 Hz; MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T18:32:10",
+   "n_patients": 146,
+   "n_windows": 90525,
+   "metrics": {
+    "mpap": {
+     "mae": 5.1622,
+     "r": 0.684,
+     "const": 6.9742,
+     "vs_const": [
+      -1.8121,
+      -2.3322,
+      -1.3248
+     ]
+    },
+    "dpap": {
+     "mae": 3.9541,
+     "r": 0.746,
+     "const": 5.7879,
+     "vs_const": [
+      -1.8338,
+      -2.2869,
+      -1.4344
+     ]
+    },
+    "spap": {
+     "mae": 7.4446,
+     "r": 0.596,
+     "const": 8.9529,
+     "vs_const": [
+      -1.5083,
+      -2.1695,
+      -0.8732
+     ]
+    }
+   },
+   "verdict": null
+  },
+  {
+   "arm": "mover_pap_ecg_mcvp",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, ECG waveform + 30 min mCVP (EMR) and HR at 1 Hz: the MIMIC wd3 inputs with ECG as the only waveform; MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T18:36:50",
+   "n_patients": 152,
+   "n_windows": 110759,
+   "metrics": {
+    "mpap": {
+     "mae": 4.9589,
+     "r": 0.717,
+     "const": 6.9538,
+     "vs_const": [
+      -1.9949,
+      -2.4409,
+      -1.5446
+     ],
+     "vs_control": [
+      -0.2037,
+      -0.3667,
+      -0.0542,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 3.8781,
+     "r": 0.755,
+     "const": 5.7814,
+     "vs_const": [
+      -1.9033,
+      -2.3373,
+      -1.4942
+     ],
+     "vs_control": [
+      -0.0888,
+      -0.2113,
+      0.0292,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 7.1602,
+     "r": 0.633,
+     "const": 8.9164,
+     "vs_const": [
+      -1.7562,
+      -2.3261,
+      -1.1976
+     ],
+     "vs_control": [
+      -0.2715,
+      -0.4629,
+      -0.0891,
+      146
+     ]
+    }
+   },
+   "verdict": "better"
+  },
+  {
+   "arm": "mover_pap_ecgabp",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, ECG + ABP waveforms, no 1 Hz branch; MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T18:44:26",
+   "n_patients": 154,
+   "n_windows": 116932,
+   "metrics": {
+    "mpap": {
+     "mae": 6.7326,
+     "r": 0.317,
+     "const": 7.0045,
+     "vs_const": [
+      -0.2719,
+      -0.4629,
+      -0.0961
+     ],
+     "vs_control": [
+      1.5257,
+      1.0402,
+      1.985,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 5.6604,
+     "r": 0.381,
+     "const": 5.9052,
+     "vs_const": [
+      -0.2448,
+      -0.4283,
+      -0.0718
+     ],
+     "vs_control": [
+      1.6186,
+      1.2122,
+      2.0138,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 9.0564,
+     "r": 0.172,
+     "const": 9.1655,
+     "vs_const": [
+      -0.1092,
+      -0.2843,
+      0.0573
+     ],
+     "vs_control": [
+      1.4534,
+      0.8562,
+      2.0532,
+      146
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_ecg",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, ECG waveform only (the MOVER mini runs' input, on the wd3 recipe); MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T18:44:59",
+   "n_patients": 160,
+   "n_windows": 145226,
+   "metrics": {
+    "mpap": {
+     "mae": 6.9275,
+     "r": 0.197,
+     "const": 7.0476,
+     "vs_const": [
+      -0.1201,
+      -0.2658,
+      0.0073
+     ],
+     "vs_control": [
+      1.6177,
+      1.1009,
+      2.1203,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 5.8131,
+     "r": 0.269,
+     "const": 5.9542,
+     "vs_const": [
+      -0.1411,
+      -0.2613,
+      -0.0219
+     ],
+     "vs_control": [
+      1.692,
+      1.2834,
+      2.1114,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 9.2138,
+     "r": 0.088,
+     "const": 9.1757,
+     "vs_const": [
+      0.0381,
+      -0.1188,
+      0.1861
+     ],
+     "vs_control": [
+      1.5249,
+      0.9353,
+      2.146,
+      146
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_abp_mcvp",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, ABP waveform + 30 min mCVP (EMR) and HR at 1 Hz, no ECG; MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T18:54:13",
+   "n_patients": 146,
+   "n_windows": 103131,
+   "metrics": {
+    "mpap": {
+     "mae": 5.1947,
+     "r": 0.684,
+     "const": 7.0805,
+     "vs_const": [
+      -1.8858,
+      -2.3906,
+      -1.3747
+     ],
+     "vs_control": [
+      0.0325,
+      -0.083,
+      0.1419,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 4.016,
+     "r": 0.736,
+     "const": 5.8718,
+     "vs_const": [
+      -1.8558,
+      -2.3179,
+      -1.3915
+     ],
+     "vs_control": [
+      0.0619,
+      -0.0426,
+      0.1667,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 7.3848,
+     "r": 0.614,
+     "const": 9.0651,
+     "vs_const": [
+      -1.6804,
+      -2.3224,
+      -1.0611
+     ],
+     "vs_control": [
+      -0.0598,
+      -0.2029,
+      0.0827,
+      146
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, no waveform: 30 min of mCVP (EMR) and HR at 1 Hz only -- how far the CVP alone goes; MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T18:55:07",
+   "n_patients": 189,
+   "n_windows": 206156,
+   "metrics": {
+    "mpap": {
+     "mae": 4.8665,
+     "r": 0.715,
+     "const": 6.8197,
+     "vs_const": [
+      -1.9532,
+      -2.3602,
+      -1.5445
+     ],
+     "vs_control": [
+      -0.2836,
+      -0.5142,
+      -0.0749,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 3.7792,
+     "r": 0.764,
+     "const": 5.647,
+     "vs_const": [
+      -1.8678,
+      -2.2435,
+      -1.5011
+     ],
+     "vs_control": [
+      -0.0941,
+      -0.2405,
+      0.0471,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 7.1301,
+     "r": 0.62,
+     "const": 8.8287,
+     "vs_const": [
+      -1.6986,
+      -2.2282,
+      -1.1909
+     ],
+     "vs_control": [
+      -0.3953,
+      -0.715,
+      -0.1147,
+      146
+     ]
+    }
+   },
+   "verdict": "better"
+  },
+  {
+   "arm": "mover_pap_ref_mcvp60",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference with 60 min of mCVP and HR instead of 30 (MIMIC's _60min arm); MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T19:10:20",
+   "n_patients": 141,
+   "n_windows": 73914,
+   "metrics": {
+    "mpap": {
+     "mae": 5.1314,
+     "r": 0.626,
+     "const": 6.6671,
+     "vs_const": [
+      -1.5356,
+      -2.0767,
+      -1.0384
+     ],
+     "vs_control": [
+      0.0472,
+      -0.163,
+      0.2766,
+      141
+     ]
+    },
+    "dpap": {
+     "mae": 4.0044,
+     "r": 0.687,
+     "const": 5.6046,
+     "vs_const": [
+      -1.6002,
+      -2.0056,
+      -1.1757
+     ],
+     "vs_control": [
+      0.0657,
+      -0.1032,
+      0.2443,
+      141
+     ]
+    },
+    "spap": {
+     "mae": 7.3331,
+     "r": 0.515,
+     "const": 8.5709,
+     "vs_const": [
+      -1.2377,
+      -1.8602,
+      -0.6232
+     ],
+     "vs_control": [
+      -0.023,
+      -0.2823,
+      0.2333,
+      141
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_ref_abp1hz",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference + 30 min of the ABP beat values at 1 Hz (MAP, SBP, DBP, SV, PPV; optional, presence flags); MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "ppv"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T19:21:21",
+   "n_patients": 146,
+   "n_windows": 90525,
+   "metrics": {
+    "mpap": {
+     "mae": 5.1482,
+     "r": 0.686,
+     "const": 6.9742,
+     "vs_const": [
+      -1.826,
+      -2.3152,
+      -1.333
+     ],
+     "vs_control": [
+      -0.014,
+      -0.1371,
+      0.11,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 3.9972,
+     "r": 0.742,
+     "const": 5.7879,
+     "vs_const": [
+      -1.7907,
+      -2.2291,
+      -1.3811
+     ],
+     "vs_control": [
+      0.0431,
+      -0.0359,
+      0.1235,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 7.3204,
+     "r": 0.615,
+     "const": 8.9529,
+     "vs_const": [
+      -1.6324,
+      -2.2872,
+      -0.9924
+     ],
+     "vs_control": [
+      -0.1241,
+      -0.2764,
+      0.0215,
+      146
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_ref_all",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference + every MOVER extra: ABP 1 Hz values, the EMR vitals and ventilation (optional, presence flags), the drugs/airway context and the operation's conditions; MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "ppv",
+    "spo2",
+    "temp",
+    "peep",
+    "etco2",
+    "fio2",
+    "tv",
+    "pip"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T19:30:09",
+   "n_patients": 146,
+   "n_windows": 90525,
+   "metrics": {
+    "mpap": {
+     "mae": 4.9439,
+     "r": 0.714,
+     "const": 6.9742,
+     "vs_const": [
+      -2.0304,
+      -2.5171,
+      -1.554
+     ],
+     "vs_control": [
+      -0.2183,
+      -0.4279,
+      -0.0013,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 3.9041,
+     "r": 0.741,
+     "const": 5.7879,
+     "vs_const": [
+      -1.8838,
+      -2.3057,
+      -1.4654
+     ],
+     "vs_control": [
+      -0.05,
+      -0.1991,
+      0.0966,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 7.2363,
+     "r": 0.651,
+     "const": 8.9529,
+     "vs_const": [
+      -1.7166,
+      -2.4063,
+      -1.0813
+     ],
+     "vs_control": [
+      -0.2083,
+      -0.4901,
+      0.071,
+      146
+     ]
+    }
+   },
+   "verdict": "better"
+  },
+  {
+   "arm": "mover_pap_ref_label1min",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference with ONE sample per EMR minute: label frame 60 s, stride 60 s (each EMR value counts once; a frame straddling two EMR minutes takes their median, the frames are not aligned to the minute grid); MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T19:29:32",
+   "n_patients": 138,
+   "n_windows": 17267,
+   "metrics": {
+    "mpap": {
+     "mae": 4.9651,
+     "r": 0.69,
+     "const": 6.817,
+     "vs_const": [
+      -1.8519,
+      -2.3935,
+      -1.3325
+     ],
+     "vs_control": [
+      -0.0807,
+      -0.1884,
+      0.0249,
+      138
+     ]
+    },
+    "dpap": {
+     "mae": 3.897,
+     "r": 0.734,
+     "const": 5.6717,
+     "vs_const": [
+      -1.7747,
+      -2.2242,
+      -1.3466
+     ],
+     "vs_control": [
+      -0.0074,
+      -0.0952,
+      0.0819,
+      138
+     ]
+    },
+    "spap": {
+     "mae": 7.2108,
+     "r": 0.593,
+     "const": 8.7898,
+     "vs_const": [
+      -1.579,
+      -2.2051,
+      -0.9349
+     ],
+     "vs_control": [
+      -0.1127,
+      -0.2292,
+      0.0007,
+      138
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_m_rocketridge",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference input, ROCKET features with the closed-form ridge head (one penalty per component chosen on validation; MIMIC's ridgecv); MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket_ridge.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T19:34:10",
+   "n_patients": 146,
+   "n_windows": 90525,
+   "metrics": {
+    "mpap": {
+     "mae": 5.7626,
+     "r": 0.654,
+     "const": 6.9742,
+     "vs_const": [
+      -1.2116,
+      -1.8235,
+      -0.6318
+     ],
+     "vs_control": [
+      0.6004,
+      0.3176,
+      0.8889,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 4.4413,
+     "r": 0.713,
+     "const": 5.7879,
+     "vs_const": [
+      -1.3466,
+      -1.8725,
+      -0.8606
+     ],
+     "vs_control": [
+      0.4872,
+      0.2958,
+      0.6869,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 8.681,
+     "r": 0.54,
+     "const": 8.9529,
+     "vs_const": [
+      -0.2719,
+      -1.0327,
+      0.5054
+     ],
+     "vs_control": [
+      1.2364,
+      0.7929,
+      1.6672,
+      146
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_m_gbdt",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference input, the same 13 statistics -> gradient-boosted trees (HistGradientBoosting per component); MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T19:34:46",
+   "n_patients": 146,
+   "n_windows": 90525,
+   "metrics": {
+    "mpap": {
+     "mae": 5.6309,
+     "r": 0.643,
+     "const": 6.9742,
+     "vs_const": [
+      -1.3434,
+      -1.8496,
+      -0.8638
+     ],
+     "vs_control": [
+      0.4687,
+      0.2594,
+      0.6699,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 4.3008,
+     "r": 0.724,
+     "const": 5.7879,
+     "vs_const": [
+      -1.4871,
+      -1.9364,
+      -1.0564
+     ],
+     "vs_control": [
+      0.3467,
+      0.1469,
+      0.544,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 8.2863,
+     "r": 0.515,
+     "const": 8.9529,
+     "vs_const": [
+      -0.6666,
+      -1.2591,
+      -0.0601
+     ],
+     "vs_control": [
+      0.8417,
+      0.5469,
+      1.1629,
+      146
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_m_minirocket",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference input, MiniRocket (84 fixed kernels, PPV) with a linear head; MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/minirocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T20:58:50",
+   "n_patients": 146,
+   "n_windows": 90525,
+   "metrics": {
+    "mpap": {
+     "mae": 5.6234,
+     "r": 0.641,
+     "const": 6.9742,
+     "vs_const": [
+      -1.3509,
+      -1.8355,
+      -0.8601
+     ],
+     "vs_control": [
+      0.4612,
+      0.145,
+      0.7714,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 4.2522,
+     "r": 0.731,
+     "const": 5.7879,
+     "vs_const": [
+      -1.5358,
+      -2.0032,
+      -1.0926
+     ],
+     "vs_control": [
+      0.298,
+      0.0873,
+      0.5046,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 8.5214,
+     "r": 0.503,
+     "const": 8.9529,
+     "vs_const": [
+      -0.4315,
+      -1.1485,
+      0.2706
+     ],
+     "vs_control": [
+      1.0768,
+      0.6383,
+      1.5602,
+      146
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_m_featnet",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference input, 13 hand statistics per signal -> MLP; MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/featnet.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T19:56:17",
+   "n_patients": 146,
+   "n_windows": 90525,
+   "metrics": {
+    "mpap": {
+     "mae": 5.8441,
+     "r": 0.618,
+     "const": 6.9742,
+     "vs_const": [
+      -1.1301,
+      -1.6331,
+      -0.6477
+     ],
+     "vs_control": [
+      0.682,
+      0.4057,
+      0.9803,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 4.4673,
+     "r": 0.682,
+     "const": 5.7879,
+     "vs_const": [
+      -1.3206,
+      -1.7395,
+      -0.9277
+     ],
+     "vs_control": [
+      0.5132,
+      0.2832,
+      0.7476,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 8.3512,
+     "r": 0.545,
+     "const": 8.9529,
+     "vs_const": [
+      -0.6017,
+      -1.2392,
+      0.0074
+     ],
+     "vs_control": [
+      0.9066,
+      0.5229,
+      1.2734,
+      146
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_m_resnet",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference input, ResNet-1D (learned convolutions, one stem per signal); MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/resnet1d.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T20:28:38",
+   "n_patients": 146,
+   "n_windows": 90525,
+   "metrics": {
+    "mpap": {
+     "mae": 5.5712,
+     "r": 0.595,
+     "const": 6.9742,
+     "vs_const": [
+      -1.403,
+      -1.9499,
+      -0.8616
+     ],
+     "vs_control": [
+      0.4091,
+      0.0477,
+      0.764,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 4.232,
+     "r": 0.692,
+     "const": 5.7879,
+     "vs_const": [
+      -1.5559,
+      -1.9774,
+      -1.1298
+     ],
+     "vs_control": [
+      0.2779,
+      0.044,
+      0.5136,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 8.2626,
+     "r": 0.471,
+     "const": 8.9529,
+     "vs_const": [
+      -0.6903,
+      -1.3969,
+      -0.0035
+     ],
+     "vs_control": [
+      0.818,
+      0.3095,
+      1.3906,
+      146
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_m_transformer",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference input, the multi-signal Transformer (a conv stem and attention per signal); MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/transformer_ms.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T21:12:20",
+   "n_patients": 146,
+   "n_windows": 90525,
+   "metrics": {
+    "mpap": {
+     "mae": 5.8024,
+     "r": 0.555,
+     "const": 6.9742,
+     "vs_const": [
+      -1.1719,
+      -1.6413,
+      -0.6998
+     ],
+     "vs_control": [
+      0.6402,
+      0.3007,
+      0.9981,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 4.4006,
+     "r": 0.668,
+     "const": 5.7879,
+     "vs_const": [
+      -1.3873,
+      -1.7937,
+      -0.9848
+     ],
+     "vs_control": [
+      0.4465,
+      0.1774,
+      0.7046,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 8.5956,
+     "r": 0.402,
+     "const": 8.9529,
+     "vs_const": [
+      -0.3572,
+      -1.0001,
+      0.3059
+     ],
+     "vs_control": [
+      1.1511,
+      0.6459,
+      1.6654,
+      146
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_m_gru",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference input, a bidirectional GRU behind a conv stem; MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rnn1d.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T20:43:22",
+   "n_patients": 146,
+   "n_windows": 90525,
+   "metrics": {
+    "mpap": {
+     "mae": 5.472,
+     "r": 0.631,
+     "const": 6.9742,
+     "vs_const": [
+      -1.5022,
+      -1.9953,
+      -1.0253
+     ],
+     "vs_control": [
+      0.3098,
+      0.0348,
+      0.5995,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 4.1115,
+     "r": 0.725,
+     "const": 5.7879,
+     "vs_const": [
+      -1.6764,
+      -2.0941,
+      -1.2538
+     ],
+     "vs_control": [
+      0.1574,
+      -0.0379,
+      0.3833,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 8.0983,
+     "r": 0.503,
+     "const": 8.9529,
+     "vs_const": [
+      -0.8546,
+      -1.4749,
+      -0.2535
+     ],
+     "vs_control": [
+      0.6537,
+      0.2545,
+      1.0636,
+      146
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_m_inception",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, the reference input, InceptionTime (kernels 9/19/39 in parallel); MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/inception1d.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T21:05:51",
+   "n_patients": 146,
+   "n_windows": 90525,
+   "metrics": {
+    "mpap": {
+     "mae": 5.5145,
+     "r": 0.629,
+     "const": 6.9742,
+     "vs_const": [
+      -1.4598,
+      -1.9848,
+      -0.9392
+     ],
+     "vs_control": [
+      0.3523,
+      0.0748,
+      0.6443,
+      146
+     ]
+    },
+    "dpap": {
+     "mae": 4.1591,
+     "r": 0.718,
+     "const": 5.7879,
+     "vs_const": [
+      -1.6288,
+      -2.1024,
+      -1.1819
+     ],
+     "vs_control": [
+      0.205,
+      0.0065,
+      0.4061,
+      146
+     ]
+    },
+    "spap": {
+     "mae": 8.2288,
+     "r": 0.499,
+     "const": 8.9529,
+     "vs_const": [
+      -0.724,
+      -1.3835,
+      -0.0416
+     ],
+     "vs_control": [
+      0.7843,
+      0.3295,
+      1.2486,
+      146
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_m_tabular1hz",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_ref",
+   "description": "MOVER SIS PAP, no waveform: the 30 one-minute medians of mCVP, HR, MAP, SBP, DBP -> gradient-boosted trees; MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/tabular.py",
+   "signals": [
+    "mcvp",
+    "hr",
+    "map",
+    "sbp",
+    "dbp"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T20:30:24",
+   "n_patients": 68,
+   "n_windows": 24897,
+   "metrics": {
+    "mpap": {
+     "mae": 5.485,
+     "r": 0.541,
+     "const": 6.3044,
+     "vs_const": [
+      -0.8193,
+      -1.5535,
+      -0.0463
+     ],
+     "vs_control": [
+      0.9473,
+      0.4857,
+      1.4153,
+      68
+     ]
+    },
+    "dpap": {
+     "mae": 4.1902,
+     "r": 0.651,
+     "const": 5.35,
+     "vs_const": [
+      -1.1598,
+      -1.866,
+      -0.4013
+     ],
+     "vs_control": [
+      0.5631,
+      0.2071,
+      0.9185,
+      68
+     ]
+    },
+    "spap": {
+     "mae": 8.3662,
+     "r": 0.393,
+     "const": 8.4921,
+     "vs_const": [
+      -0.1259,
+      -1.2717,
+      1.0739
+     ],
+     "vs_control": [
+      1.5552,
+      0.9414,
+      2.1998,
+      68
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz_w5",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER SIS PAP, no waveform: 5 min of mCVP (EMR) and HR at 1 Hz (mcvp1hz with 5 min instead of 30); MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-20T10:38:00",
+   "n_patients": 191,
+   "n_windows": 236475,
+   "metrics": {
+    "mpap": {
+     "mae": 5.0004,
+     "r": 0.681,
+     "const": 6.8572,
+     "vs_const": [
+      -1.8569,
+      -2.2884,
+      -1.431
+     ],
+     "vs_control": [
+      0.1008,
+      0.0119,
+      0.1933,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8442,
+     "r": 0.739,
+     "const": 5.6754,
+     "vs_const": [
+      -1.8312,
+      -2.2039,
+      -1.5008
+     ],
+     "vs_control": [
+      0.0372,
+      -0.0452,
+      0.1214,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.2585,
+     "r": 0.591,
+     "const": 8.902,
+     "vs_const": [
+      -1.6435,
+      -2.1512,
+      -1.1074
+     ],
+     "vs_control": [
+      0.0787,
+      -0.034,
+      0.1996,
+      189
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz_w10",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER SIS PAP, no waveform: 10 min of mCVP (EMR) and HR at 1 Hz (mcvp1hz with 10 min instead of 30); MOVERcv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-20T10:48:45",
+   "n_patients": 190,
+   "n_windows": 230085,
+   "metrics": {
+    "mpap": {
+     "mae": 4.951,
+     "r": 0.691,
+     "const": 6.8812,
+     "vs_const": [
+      -1.9302,
+      -2.3706,
+      -1.4692
+     ],
+     "vs_control": [
+      0.0359,
+      -0.044,
+      0.1249,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8298,
+     "r": 0.746,
+     "const": 5.6857,
+     "vs_const": [
+      -1.8559,
+      -2.2673,
+      -1.476
+     ],
+     "vs_control": [
+      0.0172,
+      -0.0555,
+      0.0966,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.2122,
+     "r": 0.601,
+     "const": 8.937,
+     "vs_const": [
+      -1.7248,
+      -2.245,
+      -1.1965
+     ],
+     "vs_control": [
+      0.0136,
+      -0.095,
+      0.1298,
+      189
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz_grad",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER SIS PAP, mcvp1hz with the GRADIENT label [dpap, spap, mpap] - mCVP (labels.subtract); fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-26T07:31:38",
+   "n_patients": 189,
+   "n_windows": 199093,
+   "metrics": {
+    "mpap": {
+     "mae": 4.8521,
+     "r": 0.27,
+     "const": 4.9148,
+     "vs_const": [
+      -0.0627,
+      -0.19,
+      0.0683
+     ],
+     "vs_control": [
+      -0.0145,
+      -0.0898,
+      0.0743,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.7317,
+     "r": 0.325,
+     "const": 3.7776,
+     "vs_const": [
+      -0.0459,
+      -0.1423,
+      0.0514
+     ],
+     "vs_control": [
+      -0.0475,
+      -0.1206,
+      0.028,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.1148,
+     "r": 0.22,
+     "const": 7.1829,
+     "vs_const": [
+      -0.0681,
+      -0.2362,
+      0.1064
+     ],
+     "vs_control": [
+      -0.0153,
+      -0.1029,
+      0.0757,
+      189
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvpap_lc25",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER PAP learning curve: mover_pap_mcvp1hz on 25 % of the train patients",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:16:24",
+   "n_patients": 189,
+   "n_windows": 206156,
+   "metrics": {
+    "mpap": {
+     "mae": 4.9654,
+     "r": 0.7,
+     "const": 6.8652,
+     "vs_const": [
+      -1.8999,
+      -2.3361,
+      -1.4635
+     ],
+     "vs_control": [
+      0.0988,
+      -0.0124,
+      0.2047,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.9231,
+     "r": 0.747,
+     "const": 5.7022,
+     "vs_const": [
+      -1.7791,
+      -2.1678,
+      -1.4128
+     ],
+     "vs_control": [
+      0.1439,
+      0.0544,
+      0.2417,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.2195,
+     "r": 0.605,
+     "const": 8.8476,
+     "vs_const": [
+      -1.6281,
+      -2.1939,
+      -1.1073
+     ],
+     "vs_control": [
+      0.0894,
+      -0.0367,
+      0.2183,
+      189
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvpap_lc50",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER PAP learning curve: mover_pap_mcvp1hz on 50 % of the train patients",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:19:52",
+   "n_patients": 189,
+   "n_windows": 206156,
+   "metrics": {
+    "mpap": {
+     "mae": 4.8439,
+     "r": 0.711,
+     "const": 6.8053,
+     "vs_const": [
+      -1.9614,
+      -2.4128,
+      -1.5271
+     ],
+     "vs_control": [
+      -0.0227,
+      -0.0983,
+      0.0539,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8106,
+     "r": 0.751,
+     "const": 5.6633,
+     "vs_const": [
+      -1.8527,
+      -2.2513,
+      -1.483
+     ],
+     "vs_control": [
+      0.0314,
+      -0.0367,
+      0.0981,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.0707,
+     "r": 0.621,
+     "const": 8.7774,
+     "vs_const": [
+      -1.7067,
+      -2.2398,
+      -1.201
+     ],
+     "vs_control": [
+      -0.0594,
+      -0.1562,
+      0.0402,
+      189
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvpap_lc75",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER PAP learning curve: mover_pap_mcvp1hz on 75 % of the train patients",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:21:54",
+   "n_patients": 189,
+   "n_windows": 206156,
+   "metrics": {
+    "mpap": {
+     "mae": 4.8856,
+     "r": 0.712,
+     "const": 6.8212,
+     "vs_const": [
+      -1.9356,
+      -2.3546,
+      -1.501
+     ],
+     "vs_control": [
+      0.019,
+      -0.0193,
+      0.0572,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8102,
+     "r": 0.763,
+     "const": 5.659,
+     "vs_const": [
+      -1.8488,
+      -2.2129,
+      -1.5126
+     ],
+     "vs_control": [
+      0.031,
+      -0.0057,
+      0.069,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.1145,
+     "r": 0.62,
+     "const": 8.8395,
+     "vs_const": [
+      -1.7251,
+      -2.2192,
+      -1.2022
+     ],
+     "vs_control": [
+      -0.0156,
+      -0.067,
+      0.0385,
+      189
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz_w1",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER SIS PAP, no waveform: 1 min of mCVP (EMR) and HR at 1 Hz (mcvp1hz with 1 min instead of 30); MOVERcv5",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:23:25",
+   "n_patients": 192,
+   "n_windows": 242108,
+   "metrics": {
+    "mpap": {
+     "mae": 4.9329,
+     "r": 0.689,
+     "const": 6.8381,
+     "vs_const": [
+      -1.9052,
+      -2.3082,
+      -1.4963
+     ],
+     "vs_control": [
+      0.0626,
+      -0.0368,
+      0.1637,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8283,
+     "r": 0.743,
+     "const": 5.687,
+     "vs_const": [
+      -1.8587,
+      -2.2436,
+      -1.5107
+     ],
+     "vs_control": [
+      0.0158,
+      -0.0739,
+      0.1146,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.3026,
+     "r": 0.581,
+     "const": 8.9432,
+     "vs_const": [
+      -1.6406,
+      -2.0983,
+      -1.1877
+     ],
+     "vs_control": [
+      0.0907,
+      -0.0397,
+      0.2346,
+      189
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz_w20",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER SIS PAP, no waveform: 20 min of mCVP (EMR) and HR at 1 Hz (mcvp1hz with 20 min instead of 30); MOVERcv5",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:24:48",
+   "n_patients": 189,
+   "n_windows": 218003,
+   "metrics": {
+    "mpap": {
+     "mae": 4.9146,
+     "r": 0.708,
+     "const": 6.8148,
+     "vs_const": [
+      -1.9002,
+      -2.3391,
+      -1.4537
+     ],
+     "vs_control": [
+      0.048,
+      -0.009,
+      0.1051,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8076,
+     "r": 0.759,
+     "const": 5.6301,
+     "vs_const": [
+      -1.8225,
+      -2.2171,
+      -1.4714
+     ],
+     "vs_control": [
+      0.0284,
+      -0.0273,
+      0.0847,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.1857,
+     "r": 0.618,
+     "const": 8.8505,
+     "vs_const": [
+      -1.6648,
+      -2.1996,
+      -1.1413
+     ],
+     "vs_control": [
+      0.0556,
+      -0.027,
+      0.1336,
+      189
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz_w40",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER SIS PAP, no waveform: 40 min of mCVP (EMR) and HR at 1 Hz (mcvp1hz with 40 min instead of 30); MOVERcv5",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:26:13",
+   "n_patients": 188,
+   "n_windows": 192766,
+   "metrics": {
+    "mpap": {
+     "mae": 4.8537,
+     "r": 0.707,
+     "const": 6.7244,
+     "vs_const": [
+      -1.8707,
+      -2.3011,
+      -1.4772
+     ],
+     "vs_control": [
+      -0.0106,
+      -0.1078,
+      0.0714,
+      188
+     ]
+    },
+    "dpap": {
+     "mae": 3.8106,
+     "r": 0.75,
+     "const": 5.5937,
+     "vs_const": [
+      -1.7831,
+      -2.1582,
+      -1.4174
+     ],
+     "vs_control": [
+      0.0396,
+      -0.0418,
+      0.1206,
+      188
+     ]
+    },
+    "spap": {
+     "mae": 7.1269,
+     "r": 0.609,
+     "const": 8.7088,
+     "vs_const": [
+      -1.5819,
+      -2.0669,
+      -1.0342
+     ],
+     "vs_control": [
+      -0.0161,
+      -0.119,
+      0.066,
+      188
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz_w60",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER SIS PAP, no waveform: 60 min of mCVP (EMR) and HR at 1 Hz (mcvp1hz with 60 min instead of 30); MOVERcv5",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:29:15",
+   "n_patients": 184,
+   "n_windows": 165791,
+   "metrics": {
+    "mpap": {
+     "mae": 4.8792,
+     "r": 0.695,
+     "const": 6.6514,
+     "vs_const": [
+      -1.7723,
+      -2.2032,
+      -1.3716
+     ],
+     "vs_control": [
+      0.0528,
+      -0.0841,
+      0.1794,
+      184
+     ]
+    },
+    "dpap": {
+     "mae": 3.8426,
+     "r": 0.734,
+     "const": 5.5711,
+     "vs_const": [
+      -1.7285,
+      -2.0791,
+      -1.3562
+     ],
+     "vs_control": [
+      0.0901,
+      -0.0224,
+      0.2132,
+      184
+     ]
+    },
+    "spap": {
+     "mae": 7.1358,
+     "r": 0.594,
+     "const": 8.6476,
+     "vs_const": [
+      -1.5118,
+      -2.0225,
+      -1.0295
+     ],
+     "vs_control": [
+      0.0276,
+      -0.1486,
+      0.1838,
+      184
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz_wd0p3",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER SIS PAP, no waveform: mcvp1hz with head weight decay 0.3 (instead of 3.0); MOVERcv5",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:32:23",
+   "n_patients": 189,
+   "n_windows": 206156,
+   "metrics": {
+    "mpap": {
+     "mae": 4.9365,
+     "r": 0.722,
+     "const": 6.8197,
+     "vs_const": [
+      -1.8832,
+      -2.3087,
+      -1.469
+     ],
+     "vs_control": [
+      0.0699,
+      0.0043,
+      0.1365,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8492,
+     "r": 0.768,
+     "const": 5.647,
+     "vs_const": [
+      -1.7977,
+      -2.17,
+      -1.4281
+     ],
+     "vs_control": [
+      0.07,
+      0.017,
+      0.1294,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.1989,
+     "r": 0.632,
+     "const": 8.8287,
+     "vs_const": [
+      -1.6298,
+      -2.1866,
+      -1.1049
+     ],
+     "vs_control": [
+      0.0688,
+      -0.006,
+      0.1433,
+      189
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz_wd1",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER SIS PAP, no waveform: mcvp1hz with head weight decay 1.0 (instead of 3.0); MOVERcv5",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:34:03",
+   "n_patients": 189,
+   "n_windows": 206156,
+   "metrics": {
+    "mpap": {
+     "mae": 4.9023,
+     "r": 0.719,
+     "const": 6.8197,
+     "vs_const": [
+      -1.9174,
+      -2.3581,
+      -1.4764
+     ],
+     "vs_control": [
+      0.0357,
+      -0.0007,
+      0.0743,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8128,
+     "r": 0.766,
+     "const": 5.647,
+     "vs_const": [
+      -1.8342,
+      -2.2353,
+      -1.462
+     ],
+     "vs_control": [
+      0.0336,
+      -0.0021,
+      0.0714,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.1609,
+     "r": 0.626,
+     "const": 8.8287,
+     "vs_const": [
+      -1.6678,
+      -2.2115,
+      -1.1479
+     ],
+     "vs_control": [
+      0.0308,
+      -0.0096,
+      0.0757,
+      189
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz_wd10",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER SIS PAP, no waveform: mcvp1hz with head weight decay 10.0 (instead of 3.0); MOVERcv5",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:35:07",
+   "n_patients": 189,
+   "n_windows": 206156,
+   "metrics": {
+    "mpap": {
+     "mae": 4.8934,
+     "r": 0.706,
+     "const": 6.8197,
+     "vs_const": [
+      -1.9263,
+      -2.3599,
+      -1.5105
+     ],
+     "vs_control": [
+      0.0269,
+      -0.0155,
+      0.0702,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8129,
+     "r": 0.753,
+     "const": 5.647,
+     "vs_const": [
+      -1.8341,
+      -2.2278,
+      -1.4865
+     ],
+     "vs_control": [
+      0.0337,
+      -0.0059,
+      0.0745,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.1552,
+     "r": 0.613,
+     "const": 8.8287,
+     "vs_const": [
+      -1.6735,
+      -2.1549,
+      -1.1952
+     ],
+     "vs_control": [
+      0.0251,
+      -0.0218,
+      0.0718,
+      189
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_pap_mcvp1hz_wd30",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "MOVER SIS PAP, no waveform: mcvp1hz with head weight decay 30.0 (instead of 3.0); MOVERcv5",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:35:39",
+   "n_patients": 189,
+   "n_windows": 206156,
+   "metrics": {
+    "mpap": {
+     "mae": 4.9439,
+     "r": 0.708,
+     "const": 6.8197,
+     "vs_const": [
+      -1.8758,
+      -2.2818,
+      -1.4715
+     ],
+     "vs_control": [
+      0.0774,
+      -0.0085,
+      0.1665,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8603,
+     "r": 0.753,
+     "const": 5.647,
+     "vs_const": [
+      -1.7867,
+      -2.1451,
+      -1.4369
+     ],
+     "vs_control": [
+      0.0811,
+      0.0114,
+      0.148,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.2392,
+     "r": 0.612,
+     "const": 8.8287,
+     "vs_const": [
+      -1.5895,
+      -2.0127,
+      -1.1785
+     ],
+     "vs_control": [
+      0.1091,
+      -0.0095,
+      0.2253,
+      189
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_ci_ref",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index, THE REFERENCE: ABP + ECG waveforms + 30 min of the ABP beat rate and MAP at 1 Hz; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T21:10:29",
+   "n_patients": 97,
+   "n_windows": 52725,
+   "metrics": {
+    "ci": {
+     "mae": 0.6976,
+     "r": 0.155,
+     "const": 0.6249,
+     "vs_const": [
+      0.0727,
+      0.011,
+      0.1381
+     ]
+    }
+   },
+   "verdict": null
+  },
+  {
+   "arm": "mover_ci_abp",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index, ABP waveform only (+ the ABP 1 Hz values): what a pulse-contour device reads; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T21:14:12",
+   "n_patients": 98,
+   "n_windows": 64113,
+   "metrics": {
+    "ci": {
+     "mae": 0.6442,
+     "r": 0.226,
+     "const": 0.611,
+     "vs_const": [
+      0.0332,
+      -0.0232,
+      0.0959
+     ],
+     "vs_control": [
+      -0.0531,
+      -0.1035,
+      -0.0061,
+      97
+     ]
+    }
+   },
+   "verdict": "better"
+  },
+  {
+   "arm": "mover_ci_ref_pleth",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index, the reference + the PLETH waveform (optional, a presence flag); MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map",
+    "ppg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T21:20:27",
+   "n_patients": 97,
+   "n_windows": 52725,
+   "metrics": {
+    "ci": {
+     "mae": 0.6971,
+     "r": 0.142,
+     "const": 0.6249,
+     "vs_const": [
+      0.0721,
+      0.0112,
+      0.1359
+     ],
+     "vs_control": [
+      -0.0005,
+      -0.013,
+      0.0138,
+      97
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_ci_ref_cond",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index, the reference + twelve EPIC conditions (the operation's text and the ICD-10 codes); MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T21:37:49",
+   "n_patients": 97,
+   "n_windows": 52725,
+   "metrics": {
+    "ci": {
+     "mae": 0.7255,
+     "r": 0.142,
+     "const": 0.6249,
+     "vs_const": [
+      0.1006,
+      0.0286,
+      0.177
+     ],
+     "vs_control": [
+      0.028,
+      -0.0091,
+      0.0719,
+      97
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_ci_m_rocketridge",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index, the reference input, ROCKET features + the closed-form ridge head (penalty chosen on validation); MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket_ridge.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T21:20:21",
+   "n_patients": 97,
+   "n_windows": 52725,
+   "metrics": {
+    "ci": {
+     "mae": 0.8414,
+     "r": 0.066,
+     "const": 0.6249,
+     "vs_const": [
+      0.2165,
+      0.1023,
+      0.3614
+     ],
+     "vs_control": [
+      0.1438,
+      0.0643,
+      0.2575,
+      97
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mover_ci_m_gbdt",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index, the reference input, 13 statistics per signal -> gradient-boosted trees; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T21:25:02",
+   "n_patients": 97,
+   "n_windows": 52725,
+   "metrics": {
+    "ci": {
+     "mae": 0.6342,
+     "r": 0.284,
+     "const": 0.6249,
+     "vs_const": [
+      0.0092,
+      -0.0373,
+      0.0572
+     ],
+     "vs_control": [
+      -0.0634,
+      -0.1174,
+      -0.0098,
+      97
+     ]
+    }
+   },
+   "verdict": "better"
+  },
+  {
+   "arm": "mover_ci_m_minirocket",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index, the reference input, MiniRocket + a linear head; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/minirocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-19T00:29:18",
+   "n_patients": 97,
+   "n_windows": 52725,
+   "metrics": {
+    "ci": {
+     "mae": 0.6854,
+     "r": 0.223,
+     "const": 0.6249,
+     "vs_const": [
+      0.0605,
+      -0.0055,
+      0.129
+     ],
+     "vs_control": [
+      -0.0122,
+      -0.0837,
+      0.056,
+      97
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_ci_m_resnet",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index, the reference input, ResNet-1D; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/resnet1d.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T22:13:36",
+   "n_patients": 97,
+   "n_windows": 52725,
+   "metrics": {
+    "ci": {
+     "mae": 0.6682,
+     "r": 0.131,
+     "const": 0.6249,
+     "vs_const": [
+      0.0432,
+      -0.0111,
+      0.0986
+     ],
+     "vs_control": [
+      -0.0294,
+      -0.0926,
+      0.0261,
+      97
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_ci_m_transformer",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index, the reference input, the multi-signal Transformer; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/transformer_ms.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-18T23:55:36",
+   "n_patients": 97,
+   "n_windows": 52725,
+   "metrics": {
+    "ci": {
+     "mae": 0.72,
+     "r": 0.168,
+     "const": 0.6249,
+     "vs_const": [
+      0.0951,
+      0.0223,
+      0.1676
+     ],
+     "vs_control": [
+      0.0224,
+      -0.0549,
+      0.0931,
+      97
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_ci_m_demographics_drop",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index, THE FLOOR: demographics only (age, sex, weight, height), no waveform read by the model; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/demographics_only.py",
+   "signals": null,
+   "cluster": "local",
+   "finished": "2026-11-19T09:06:35",
+   "n_patients": 95,
+   "n_windows": 51590,
+   "metrics": {
+    "ci": {
+     "mae": 0.6391,
+     "r": 0.123,
+     "const": 0.6189,
+     "vs_const": [
+      0.0203,
+      -0.0351,
+      0.0822
+     ],
+     "vs_control": [
+      -0.0598,
+      -0.1443,
+      0.0233,
+      95
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_ci_ref_demo_drop",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index, the reference + age, sex, weight, height (CI is indexed to body size); MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-19T09:18:14",
+   "n_patients": 95,
+   "n_windows": 51590,
+   "metrics": {
+    "ci": {
+     "mae": 0.7008,
+     "r": 0.083,
+     "const": 0.6189,
+     "vs_const": [
+      0.0819,
+      0.0229,
+      0.1484
+     ],
+     "vs_control": [
+      0.0019,
+      -0.0194,
+      0.0243,
+      95
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_ci_mimic_co_drop",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC cardiac index with the MIMIC CO recipe (rocket abp+ecg d1/int + demographics, 128 kernels, wd 1e-3, 16 s window); MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-19T10:12:03",
+   "n_patients": 96,
+   "n_windows": 66574,
+   "metrics": {
+    "ci": {
+     "mae": 0.662,
+     "r": 0.226,
+     "const": 0.6148,
+     "vs_const": [
+      0.0471,
+      0.0001,
+      0.0919
+     ],
+     "vs_control": [
+      -0.0412,
+      -0.1002,
+      0.0089,
+      95
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_ci_anc_first",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_anc_ctl",
+   "description": "MOVER EPIC CI, the reference predicting the CHANGE in CI since the first 10 min (target_baseline: anchor_first); fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-26T08:15:12",
+   "n_patients": 93,
+   "n_windows": 49090,
+   "metrics": {
+    "ci": {
+     "mae": 0.7251,
+     "r": 0.038,
+     "const": 0.587,
+     "vs_const": [
+      0.1381,
+      0.0893,
+      0.1915
+     ],
+     "vs_control": [
+      0.0411,
+      -0.0591,
+      0.139,
+      93
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_ci_gbdt_physio",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_m_gbdt",
+   "description": "MOVER EPIC CI, GBDT on a FloTrac-like input: ABP + the 1 Hz ABP beat values (hr_abp, map, sbp, dbp, sv, dpmax) + age, sex, weight, height; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-25T15:08:53",
+   "n_patients": 96,
+   "n_windows": 62910,
+   "metrics": {
+    "ci": {
+     "mae": 0.5809,
+     "r": 0.311,
+     "const": 0.6051,
+     "vs_const": [
+      -0.0242,
+      -0.06,
+      0.011
+     ],
+     "vs_control": [
+      -0.0502,
+      -0.0969,
+      -0.0067,
+      95
+     ]
+    }
+   },
+   "verdict": "better"
+  },
+  {
+   "arm": "mover_ci_anc_ctl",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_ref",
+   "description": "MOVER EPIC CI, the reference with its first 10 min per patient withheld (head-start control); fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-26T07:51:34",
+   "n_patients": 93,
+   "n_windows": 49090,
+   "metrics": {
+    "ci": {
+     "mae": 0.6839,
+     "r": 0.126,
+     "const": 0.6226,
+     "vs_const": [
+      0.0614,
+      0.0007,
+      0.1278
+     ],
+     "vs_control": [
+      0.0036,
+      -0.0176,
+      0.0278,
+      93
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_ci_anc_feat",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_anc_ctl",
+   "description": "MOVER EPIC CI, the reference + the first 10 min of true CI as an INPUT (anchor_as_feature); fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg",
+    "hr_abp",
+    "map"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-26T08:08:57",
+   "n_patients": 93,
+   "n_windows": 49090,
+   "metrics": {
+    "ci": {
+     "mae": 0.6229,
+     "r": 0.364,
+     "const": 0.6226,
+     "vs_const": [
+      0.0003,
+      -0.0685,
+      0.07
+     ],
+     "vs_control": [
+      -0.0611,
+      -0.0911,
+      -0.0302,
+      93
+     ]
+    }
+   },
+   "verdict": "better"
+  },
+  {
+   "arm": "mover_ci_gbdt_physio_anc",
+   "source": "MOVER",
+   "task": "CI",
+   "comps": [
+    "ci"
+   ],
+   "primary": "ci",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_ci",
+   "control": "mover_ci_gbdt_physio",
+   "description": "MOVER EPIC CI, GBDT FloTrac-like input + the first 10 min of true CI as an input (calibrated): ABP + the 1 Hz ABP beat values (hr_abp, map, sbp, dbp, sv, dpmax) + age, sex, weight, height; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-26T07:59:55",
+   "n_patients": 93,
+   "n_windows": 58569,
+   "metrics": {
+    "ci": {
+     "mae": 0.5538,
+     "r": 0.41,
+     "const": 0.6018,
+     "vs_const": [
+      -0.048,
+      -0.1068,
+      0.0098
+     ],
+     "vs_control": [
+      -0.0225,
+      -0.0722,
+      0.0303,
+      93
+     ]
+    }
+   },
+   "verdict": "tie",
+   "best": true
+  },
+  {
+   "arm": "mover_co_demo",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_demo",
+   "description": "MOVER cardiac output (EPIC CI x BSA): THE FLOOR: demographics only (age, sex, weight, height); what body size alone predicts; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/demographics_only.py",
+   "signals": null,
+   "cluster": "local",
+   "finished": "2026-11-26T12:23:52",
+   "n_patients": 95,
+   "n_windows": 51590,
+   "metrics": {
+    "co": {
+     "mae": 1.2278,
+     "r": 0.263,
+     "const": 1.273,
+     "vs_const": [
+      -0.0452,
+      -0.1611,
+      0.0717
+     ]
+    }
+   },
+   "verdict": null
+  },
+  {
+   "arm": "mover_co_mimic_co",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_demo",
+   "description": "MOVER cardiac output (EPIC CI x BSA): the MIMIC CO recipe verbatim (rocket abp+ecg d1/int + demographics, 128 kernels, 16 s window), trained on MOVER CO; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-26T13:13:48",
+   "n_patients": 96,
+   "n_windows": 66574,
+   "metrics": {
+    "co": {
+     "mae": 1.2071,
+     "r": 0.481,
+     "const": 1.2713,
+     "vs_const": [
+      -0.0642,
+      -0.1709,
+      0.0401
+     ],
+     "vs_control": [
+      -0.0239,
+      -0.1775,
+      0.116,
+      95
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mover_co_gbdt_physio",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_demo",
+   "description": "MOVER cardiac output (EPIC CI x BSA): the FloTrac-like GBDT (ABP statistics + the 1 Hz beat values + age, sex, weight, height), the best CI arm; MOVERcicv5 fold 0; validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-26T14:44:38",
+   "n_patients": 96,
+   "n_windows": 62910,
+   "metrics": {
+    "co": {
+     "mae": 1.1118,
+     "r": 0.475,
+     "const": 1.2485,
+     "vs_const": [
+      -0.1367,
+      -0.2186,
+      -0.0574
+     ],
+     "vs_control": [
+      -0.1128,
+      -0.232,
+      -0.0004,
+      95
+     ]
+    }
+   },
+   "verdict": "better"
+  },
+  {
+   "arm": "mvco_bsahead",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_mimic_co",
+   "description": "MOVER CO (CI x BSA) round 4: the MIMIC CO recipe with rocket output_scale: bsa (output = head x BSA)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T08:49:41",
+   "n_patients": 96,
+   "n_windows": 66574,
+   "metrics": {
+    "co": {
+     "mae": 1.2398,
+     "r": 0.426,
+     "const": 1.2713,
+     "vs_const": [
+      -0.0316,
+      -0.1406,
+      0.0767
+     ],
+     "vs_control": [
+      0.0327,
+      -0.0044,
+      0.0693,
+      96
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvco_gbdt_cond",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_gbdt_physio",
+   "description": "MOVER CO (CI x BSA) round 4: + the 12 EPIC diagnosis conditions (heart failure, cardiomyopathy, valves, AF, ...)",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T08:49:21",
+   "n_patients": 96,
+   "n_windows": 62910,
+   "metrics": {
+    "co": {
+     "mae": 1.1266,
+     "r": 0.435,
+     "const": 1.2485,
+     "vs_const": [
+      -0.1219,
+      -0.2,
+      -0.0439
+     ],
+     "vs_control": [
+      0.0147,
+      -0.0178,
+      0.0487,
+      96
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvco_gbdt_pleth",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_gbdt_physio",
+   "description": "MOVER CO (CI x BSA) round 4: + the PLETH waveform and its 1 Hz pulse rate (both optional; the PVI is empty in EPIC, like PPV)",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax",
+    "ppg",
+    "hr_pleth"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T08:51:28",
+   "n_patients": 96,
+   "n_windows": 62910,
+   "metrics": {
+    "co": {
+     "mae": 1.1053,
+     "r": 0.518,
+     "const": 1.2485,
+     "vs_const": [
+      -0.1432,
+      -0.2371,
+      -0.0494
+     ],
+     "vs_control": [
+      -0.0066,
+      -0.0537,
+      0.042,
+      96
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvco_gbdt_abp20",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_gbdt_physio",
+   "description": "MOVER CO (CI x BSA) round 4: 20 s of ABP waveform instead of 60 (ending with the label frame)",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T08:52:16",
+   "n_patients": 97,
+   "n_windows": 70856,
+   "metrics": {
+    "co": {
+     "mae": 1.1536,
+     "r": 0.438,
+     "const": 1.2559,
+     "vs_const": [
+      -0.1024,
+      -0.1831,
+      -0.0225
+     ],
+     "vs_control": [
+      0.0289,
+      -0.0043,
+      0.0624,
+      96
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvco_gbdt_abp180",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_gbdt_physio",
+   "description": "MOVER CO (CI x BSA) round 4: 180 s of ABP waveform instead of 60 (ending with the label frame)",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T09:00:13",
+   "n_patients": 93,
+   "n_windows": 47366,
+   "metrics": {
+    "co": {
+     "mae": 1.1223,
+     "r": 0.456,
+     "const": 1.2566,
+     "vs_const": [
+      -0.1344,
+      -0.2177,
+      -0.0545
+     ],
+     "vs_control": [
+      0.0098,
+      -0.0247,
+      0.0445,
+      93
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvco_gbdt_h5",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_gbdt_physio",
+   "description": "MOVER CO (CI x BSA) round 4: 5 min of the 1 Hz beat values instead of 30 (summary frame 300 s)",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T09:01:08",
+   "n_patients": 96,
+   "n_windows": 63381,
+   "metrics": {
+    "co": {
+     "mae": 1.1762,
+     "r": 0.439,
+     "const": 1.251,
+     "vs_const": [
+      -0.0748,
+      -0.1696,
+      0.0174
+     ],
+     "vs_control": [
+      0.0644,
+      0.0032,
+      0.1257,
+      96
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mvco_gbdt_h60",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_gbdt_physio",
+   "description": "MOVER CO (CI x BSA) round 4: 60 min of the 1 Hz beat values instead of 30 (summary frame 3,600 s)",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T09:04:27",
+   "n_patients": 96,
+   "n_windows": 61643,
+   "metrics": {
+    "co": {
+     "mae": 1.1774,
+     "r": 0.399,
+     "const": 1.2473,
+     "vs_const": [
+      -0.0699,
+      -0.1657,
+      0.0312
+     ],
+     "vs_control": [
+      0.0656,
+      0.001,
+      0.1321,
+      96
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mvco_gbdt_label5m",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_gbdt_physio",
+   "description": "MOVER CO (CI x BSA) round 4: the label is the median over 5 min (stride 60 s) instead of 30 s; waveform and 1 Hz history centred on it",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T09:04:30",
+   "n_patients": 90,
+   "n_windows": 10546,
+   "metrics": {
+    "co": {
+     "mae": 1.0516,
+     "r": 0.522,
+     "const": 1.2031,
+     "vs_const": [
+      -0.1514,
+      -0.2382,
+      -0.0673
+     ],
+     "vs_control": [
+      -0.0168,
+      -0.0456,
+      0.0115,
+      90
+     ]
+    }
+   },
+   "verdict": "tie",
+   "best": true
+  },
+  {
+   "arm": "mvco_gbdt_more",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_gbdt_physio",
+   "description": "MOVER CO (CI x BSA) round 4: no cap on windows per patient (2,000 before) and min 5 windows per patient (20)",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T09:05:55",
+   "n_patients": 97,
+   "n_windows": 62921,
+   "metrics": {
+    "co": {
+     "mae": 1.1245,
+     "r": 0.452,
+     "const": 1.2494,
+     "vs_const": [
+      -0.1249,
+      -0.2126,
+      -0.0422
+     ],
+     "vs_control": [
+      0.0023,
+      -0.0226,
+      0.0268,
+      96
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvco_gbdt_mimic",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_gbdt_physio",
+   "description": "MOVER CO round 5: gbdt_physio + the MIMIC CO model prediction per window as an input feature; MOVERcicv5",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T16:09:44",
+   "n_patients": 96,
+   "n_windows": 62910,
+   "metrics": {
+    "co": {
+     "mae": 1.0971,
+     "r": 0.501,
+     "const": 1.2485,
+     "vs_const": [
+      -0.1514,
+      -0.2344,
+      -0.0727
+     ],
+     "vs_control": [
+      -0.0147,
+      -0.0405,
+      0.0106,
+      96
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvco_rocket_mimic",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mover_co_mimic_co",
+   "description": "MOVER CO round 5: the MIMIC CO recipe trained on MOVER + the MIMIC CO model prediction per window as an input feature; MOVERcicv5",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T17:24:10",
+   "n_patients": 96,
+   "n_windows": 66574,
+   "metrics": {
+    "co": {
+     "mae": 1.2176,
+     "r": 0.466,
+     "const": 1.2713,
+     "vs_const": [
+      -0.0537,
+      -0.1688,
+      0.0555
+     ],
+     "vs_control": [
+      0.0105,
+      0.0031,
+      0.02,
+      96
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "mvco6_reg",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mvco_gbdt_mimic",
+   "description": "MOVER CO round 6: mvco_gbdt_mimic with a regularized GBDT (leaf 500, 15 leaves, lr 0.05, l2 1)",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T02:51:30",
+   "n_patients": 96,
+   "n_windows": 62910,
+   "metrics": {
+    "co": {
+     "mae": 1.0791,
+     "r": 0.543,
+     "const": 1.2485,
+     "vs_const": [
+      -0.1694,
+      -0.2542,
+      -0.0898
+     ],
+     "vs_control": [
+      -0.018,
+      -0.0559,
+      0.0227,
+      96
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvco6_leaf2k",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mvco_gbdt_mimic",
+   "description": "MOVER CO round 6: mvco_gbdt_mimic with min_samples_leaf 2000",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T03:33:18",
+   "n_patients": 96,
+   "n_windows": 62910,
+   "metrics": {
+    "co": {
+     "mae": 1.0879,
+     "r": 0.539,
+     "const": 1.2485,
+     "vs_const": [
+      -0.1606,
+      -0.2502,
+      -0.0713
+     ],
+     "vs_control": [
+      -0.0092,
+      -0.0589,
+      0.0368,
+      96
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mvco6_sd",
+   "source": "MOVER",
+   "task": "CO",
+   "comps": [
+    "co"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "mover_co",
+   "control": "mvco_gbdt_mimic",
+   "description": "MOVER CO round 6: mvco_gbdt_mimic plus the MIMIC models spread (mimic_co_sd)",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "hr_abp",
+    "map",
+    "sbp",
+    "dbp",
+    "sv",
+    "dpmax"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:35:20",
+   "n_patients": 96,
+   "n_windows": 62910,
+   "metrics": {
+    "co": {
+     "mae": 1.1118,
+     "r": 0.471,
+     "const": 1.2485,
+     "vs_const": [
+      -0.1367,
+      -0.2244,
+      -0.0565
+     ],
+     "vs_control": [
+      0.0147,
+      0.0027,
+      0.0278,
+      96
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "cox_bsahead",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 4: rocket output_scale: bsa -- the output is (head) x the patient's BSA",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-26T18:19:27",
+   "n_patients": 554,
+   "n_windows": 5580,
+   "metrics": {
+    "co": {
+     "mae": 1.0255,
+     "r": 0.723,
+     "const": 1.3534,
+     "vs_const": [
+      -0.3279,
+      -0.4009,
+      -0.2568
+     ],
+     "vs_control": [
+      0.0005,
+      -0.0141,
+      0.0159,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.7216,
+     "r": 0.695,
+     "const": 16.16,
+     "vs_const": [
+      -4.4384,
+      -5.1496,
+      -3.7422
+     ],
+     "vs_control": [
+      -0.5881,
+      -0.8982,
+      -0.2943,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_demo_bsa",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 4: demo_features [age, sex, weight, height, bsa, bmi] (BSA and BMI handed to the linear head)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T07:39:08",
+   "n_patients": 554,
+   "n_windows": 5580,
+   "metrics": {
+    "co": {
+     "mae": 1.0245,
+     "r": 0.723,
+     "const": 1.3534,
+     "vs_const": [
+      -0.3289,
+      -0.3927,
+      -0.261
+     ],
+     "vs_control": [
+      -0.0005,
+      -0.0054,
+      0.0048,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.9623,
+     "r": 0.698,
+     "const": 16.16,
+     "vs_const": [
+      -4.1977,
+      -4.7766,
+      -3.6152
+     ],
+     "vs_control": [
+      -0.3473,
+      -0.4789,
+      -0.2174,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_gbdt",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 4: gradient-boosted trees (models/gbdt.py) on the 13 window statistics of abp, ecg and their derived channels + age, sex, weight, height, BSA",
+   "tags": [],
+   "module": "models/gbdt.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T08:08:06",
+   "n_patients": 554,
+   "n_windows": 5580,
+   "metrics": {
+    "co": {
+     "mae": 1.0705,
+     "r": 0.635,
+     "const": 1.3534,
+     "vs_const": [
+      -0.2829,
+      -0.3472,
+      -0.2183
+     ],
+     "vs_control": [
+      0.0455,
+      0.005,
+      0.0858,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 12.8509,
+     "r": 0.624,
+     "const": 16.16,
+     "vs_const": [
+      -3.3091,
+      -4.0811,
+      -2.538
+     ],
+     "vs_control": [
+      0.5412,
+      0.0059,
+      1.0732,
+      554
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "cox_w8",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 4: the window 1,000 readings (8 s) instead of 2,000 (16 s)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T08:38:47",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 1.0177,
+     "r": 0.732,
+     "const": 1.3527,
+     "vs_const": [
+      -0.335,
+      -0.407,
+      -0.2684
+     ],
+     "vs_control": [
+      -0.0073,
+      -0.0292,
+      0.0133,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 12.2423,
+     "r": 0.682,
+     "const": 16.1341,
+     "vs_const": [
+      -3.8918,
+      -4.4612,
+      -3.3261
+     ],
+     "vs_control": [
+      -0.0673,
+      -0.224,
+      0.0844,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_w32",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 4: the window 4,000 readings (32 s) instead of 2,000 (16 s)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T08:57:37",
+   "n_patients": 552,
+   "n_windows": 5477,
+   "metrics": {
+    "co": {
+     "mae": 1.0176,
+     "r": 0.719,
+     "const": 1.3492,
+     "vs_const": [
+      -0.3316,
+      -0.393,
+      -0.2702
+     ],
+     "vs_control": [
+      -0.0073,
+      -0.0306,
+      0.0171,
+      552
+     ]
+    },
+    "sv": {
+     "mae": 12.5184,
+     "r": 0.659,
+     "const": 16.1413,
+     "vs_const": [
+      -3.6229,
+      -4.1627,
+      -3.1169
+     ],
+     "vs_control": [
+      0.2209,
+      0.0489,
+      0.3845,
+      552
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_w60",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 4: the window 7,500 readings (60 s) instead of 2,000 (16 s)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T08:59:55",
+   "n_patients": 550,
+   "n_windows": 5297,
+   "metrics": {
+    "co": {
+     "mae": 1.0453,
+     "r": 0.656,
+     "const": 1.3478,
+     "vs_const": [
+      -0.3025,
+      -0.3785,
+      -0.2233
+     ],
+     "vs_control": [
+      0.0261,
+      -0.0135,
+      0.0835,
+      550
+     ]
+    },
+    "sv": {
+     "mae": 12.3168,
+     "r": 0.67,
+     "const": 16.1025,
+     "vs_const": [
+      -3.7857,
+      -4.3542,
+      -3.2129
+     ],
+     "vs_control": [
+      0.0772,
+      -0.1513,
+      0.3295,
+      550
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_abp_cohort",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 4: curate ABP ONLY (signal_data.include [abp]): a patient needs a valid ABP window, not a joint ABP+ECG one; model on abp",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T08:59:30",
+   "n_patients": 563,
+   "n_windows": 5739,
+   "metrics": {
+    "co": {
+     "mae": 1.0408,
+     "r": 0.584,
+     "const": 1.3555,
+     "vs_const": [
+      -0.3147,
+      -0.3919,
+      -0.2279
+     ],
+     "vs_control": [
+      0.0103,
+      -0.039,
+      0.0746,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 12.2382,
+     "r": 0.666,
+     "const": 16.1708,
+     "vs_const": [
+      -3.9326,
+      -4.4521,
+      -3.4217
+     ],
+     "vs_control": [
+      -0.1159,
+      -0.3813,
+      0.1508,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_loose",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 4: LOOSER cleaning: abp range min 10 (was 20), flatline min pulse pressure 5 / std 1 (10 / 2), window_span tolerance 0.3 (0.1)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T09:00:53",
+   "n_patients": 557,
+   "n_windows": 5647,
+   "metrics": {
+    "co": {
+     "mae": 1.0389,
+     "r": 0.718,
+     "const": 1.3626,
+     "vs_const": [
+      -0.3238,
+      -0.3914,
+      -0.2601
+     ],
+     "vs_control": [
+      0.0079,
+      -0.0026,
+      0.0182,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 12.5137,
+     "r": 0.664,
+     "const": 16.3697,
+     "vs_const": [
+      -3.856,
+      -4.4039,
+      -3.2948
+     ],
+     "vs_control": [
+      0.0122,
+      -0.0634,
+      0.0889,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_k512",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 4: 512 kernels per signal instead of 128",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T23:08:57",
+   "n_patients": 554,
+   "n_windows": 5580,
+   "metrics": {
+    "co": {
+     "mae": 1.0359,
+     "r": 0.745,
+     "const": 1.3534,
+     "vs_const": [
+      -0.3175,
+      -0.384,
+      -0.2558
+     ],
+     "vs_control": [
+      0.0109,
+      -0.0185,
+      0.0391,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 12.7683,
+     "r": 0.648,
+     "const": 16.16,
+     "vs_const": [
+      -3.3917,
+      -3.9757,
+      -2.8218
+     ],
+     "vs_control": [
+      0.4586,
+      0.2508,
+      0.6621,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_strict",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 4: STRICTER cleaning: abp range 30..250 (20..300), flatline min pulse pressure 20 / std 5 (10 / 2), window_span tolerance 0.02 (0.1)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-27T23:07:23",
+   "n_patients": 547,
+   "n_windows": 5207,
+   "metrics": {
+    "co": {
+     "mae": 1.0271,
+     "r": 0.721,
+     "const": 1.34,
+     "vs_const": [
+      -0.3129,
+      -0.3808,
+      -0.248
+     ],
+     "vs_control": [
+      0.0085,
+      -0.0061,
+      0.0229,
+      547
+     ]
+    },
+    "sv": {
+     "mae": 12.1785,
+     "r": 0.69,
+     "const": 16.0714,
+     "vs_const": [
+      -3.8928,
+      -4.499,
+      -3.3232
+     ],
+     "vs_control": [
+      -0.0583,
+      -0.1785,
+      0.0665,
+      547
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_bsahead_w8",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 5: rocket output_scale bsa AND the window 1,000 readings (8 s)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-28T00:12:12",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 1.0145,
+     "r": 0.726,
+     "const": 1.3527,
+     "vs_const": [
+      -0.3382,
+      -0.4076,
+      -0.273
+     ],
+     "vs_control": [
+      -0.0105,
+      -0.0359,
+      0.0125,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.658,
+     "r": 0.7,
+     "const": 16.1341,
+     "vs_const": [
+      -4.4762,
+      -5.2035,
+      -3.77
+     ],
+     "vs_control": [
+      -0.6517,
+      -0.9656,
+      -0.3395,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_bsahead_demobsa",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "co_repro2_abp_ecg",
+   "description": "MIMIC CO round 5: rocket output_scale bsa AND demo_features [age, sex, weight, height, bsa, bmi]",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-28T00:31:21",
+   "n_patients": 554,
+   "n_windows": 5580,
+   "metrics": {
+    "co": {
+     "mae": 1.0201,
+     "r": 0.721,
+     "const": 1.3534,
+     "vs_const": [
+      -0.3333,
+      -0.3995,
+      -0.263
+     ],
+     "vs_control": [
+      -0.0049,
+      -0.0198,
+      0.0107,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.8172,
+     "r": 0.686,
+     "const": 16.16,
+     "vs_const": [
+      -4.3428,
+      -5.0657,
+      -3.6326
+     ],
+     "vs_control": [
+      -0.4925,
+      -0.786,
+      -0.1963,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox6_k64",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "cox_bsahead_w8",
+   "description": "MIMIC CO round 6: cox_bsahead_w8 with 64 kernels per signal",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-28T20:21:00",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 1.011,
+     "r": 0.718,
+     "const": 1.3527,
+     "vs_const": [
+      -0.3417,
+      -0.4058,
+      -0.2791
+     ],
+     "vs_control": [
+      -0.0035,
+      -0.0294,
+      0.0242,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.8152,
+     "r": 0.69,
+     "const": 16.1341,
+     "vs_const": [
+      -4.3189,
+      -5.0015,
+      -3.6501
+     ],
+     "vs_control": [
+      0.1572,
+      -0.0317,
+      0.3516,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox6_w4",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "cox_bsahead_w8",
+   "description": "MIMIC CO round 6: cox_bsahead_w8 with a 500-reading (4 s) window",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-28T20:19:09",
+   "n_patients": 555,
+   "n_windows": 5624,
+   "metrics": {
+    "co": {
+     "mae": 1.0438,
+     "r": 0.729,
+     "const": 1.3625,
+     "vs_const": [
+      -0.3187,
+      -0.3873,
+      -0.2492
+     ],
+     "vs_control": [
+      0.0255,
+      0.0,
+      0.0515,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 12.0266,
+     "r": 0.69,
+     "const": 16.3444,
+     "vs_const": [
+      -4.3178,
+      -5.039,
+      -3.599
+     ],
+     "vs_control": [
+      0.2279,
+      0.0621,
+      0.3984,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox6_wd1e2",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "cox_bsahead_w8",
+   "description": "MIMIC CO round 6: cox_bsahead_w8 with weight_decay 1e-2",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T00:34:48",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 1.0135,
+     "r": 0.726,
+     "const": 1.3527,
+     "vs_const": [
+      -0.3392,
+      -0.4088,
+      -0.2691
+     ],
+     "vs_control": [
+      -0.001,
+      -0.0087,
+      0.0068,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.8362,
+     "r": 0.697,
+     "const": 16.1341,
+     "vs_const": [
+      -4.298,
+      -4.9969,
+      -3.6098
+     ],
+     "vs_control": [
+      0.1782,
+      0.0635,
+      0.2927,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox6_seed1",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "cox_bsahead_w8",
+   "description": "MIMIC CO round 6: cox_bsahead_w8 with kernel_seed 1 (ensemble member)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T00:29:46",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 1.0072,
+     "r": 0.737,
+     "const": 1.3527,
+     "vs_const": [
+      -0.3455,
+      -0.4141,
+      -0.2782
+     ],
+     "vs_control": [
+      -0.0073,
+      -0.0341,
+      0.022,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.5893,
+     "r": 0.707,
+     "const": 16.1341,
+     "vs_const": [
+      -4.5449,
+      -5.2237,
+      -3.8629
+     ],
+     "vs_control": [
+      -0.0687,
+      -0.2367,
+      0.0924,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox6_seed2",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "cox_bsahead_w8",
+   "description": "MIMIC CO round 6: cox_bsahead_w8 with kernel_seed 2 (ensemble member)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T01:09:25",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 1.0347,
+     "r": 0.72,
+     "const": 1.3527,
+     "vs_const": [
+      -0.318,
+      -0.391,
+      -0.242
+     ],
+     "vs_control": [
+      0.0202,
+      -0.0079,
+      0.0475,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.5935,
+     "r": 0.709,
+     "const": 16.1341,
+     "vs_const": [
+      -4.5406,
+      -5.2481,
+      -3.8644
+     ],
+     "vs_control": [
+      -0.0645,
+      -0.2276,
+      0.1026,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_lc25",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "cox_bsahead_w8",
+   "description": "MIMIC CO learning curve: cox_bsahead_w8 on 25 % of the train patients",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:37:50",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 1.0907,
+     "r": 0.643,
+     "const": 1.3615,
+     "vs_const": [
+      -0.2708,
+      -0.3335,
+      -0.2067
+     ],
+     "vs_control": [
+      0.0762,
+      0.0394,
+      0.1131,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 13.3892,
+     "r": 0.566,
+     "const": 16.2425,
+     "vs_const": [
+      -2.8534,
+      -3.4388,
+      -2.2555
+     ],
+     "vs_control": [
+      1.7312,
+      1.3558,
+      2.0995,
+      554
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "cox_lc50",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "cox_bsahead_w8",
+   "description": "MIMIC CO learning curve: cox_bsahead_w8 on 50 % of the train patients",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:50:28",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 1.0397,
+     "r": 0.723,
+     "const": 1.3534,
+     "vs_const": [
+      -0.3137,
+      -0.3831,
+      -0.2468
+     ],
+     "vs_control": [
+      0.0252,
+      -0.0005,
+      0.0521,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 12.3005,
+     "r": 0.651,
+     "const": 16.1293,
+     "vs_const": [
+      -3.8288,
+      -4.4768,
+      -3.1565
+     ],
+     "vs_control": [
+      0.6426,
+      0.4166,
+      0.862,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_lc75",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "cox_bsahead_w8",
+   "description": "MIMIC CO learning curve: cox_bsahead_w8 on 75 % of the train patients",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:51:59",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 1.0196,
+     "r": 0.723,
+     "const": 1.3521,
+     "vs_const": [
+      -0.3324,
+      -0.4003,
+      -0.2611
+     ],
+     "vs_control": [
+      0.0051,
+      -0.0124,
+      0.0244,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.9439,
+     "r": 0.684,
+     "const": 16.1182,
+     "vs_const": [
+      -4.1743,
+      -4.8531,
+      -3.4589
+     ],
+     "vs_control": [
+      0.286,
+      0.1419,
+      0.421,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_trend",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "cox_bsahead_w8",
+   "description": "MIMIC CO round 7: cox_bsahead_w8 + 30 min monitor trends (HR, MAP, SBP, DBP, SpO2, CVP)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:59:36",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 1.0077,
+     "r": 0.739,
+     "const": 1.3527,
+     "vs_const": [
+      -0.345,
+      -0.4168,
+      -0.2751
+     ],
+     "vs_control": [
+      -0.0068,
+      -0.0191,
+      0.0054,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.5425,
+     "r": 0.708,
+     "const": 16.1341,
+     "vs_const": [
+      -4.5916,
+      -5.2894,
+      -3.8744
+     ],
+     "vs_control": [
+      -0.1154,
+      -0.1885,
+      -0.042,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_ctx",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "cox_bsahead_w8",
+   "description": "MIMIC CO round 7: cox_bsahead_w8 + 30 min monitor trends + drug / rhythm / ventilation context",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T05:02:53",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 1.0212,
+     "r": 0.721,
+     "const": 1.3527,
+     "vs_const": [
+      -0.3315,
+      -0.4029,
+      -0.2589
+     ],
+     "vs_control": [
+      0.0067,
+      -0.0128,
+      0.0283,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.5458,
+     "r": 0.706,
+     "const": 16.1341,
+     "vs_const": [
+      -4.5883,
+      -5.2642,
+      -3.8661
+     ],
+     "vs_control": [
+      -0.1121,
+      -0.2644,
+      0.0661,
+      554
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "cox_calib",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_x",
+   "control": "cox_bsahead_w8",
+   "description": "MIMIC CO round 7: cox_bsahead_w8 + the patient first measurement as input (calibrated mode)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T05:03:51",
+   "n_patients": 554,
+   "n_windows": 5605,
+   "metrics": {
+    "co": {
+     "mae": 0.9413,
+     "r": 0.777,
+     "const": 1.3527,
+     "vs_const": [
+      -0.4114,
+      -0.4815,
+      -0.3399
+     ],
+     "vs_control": [
+      -0.0732,
+      -0.0963,
+      -0.0505,
+      554
+     ]
+    },
+    "sv": {
+     "mae": 11.1649,
+     "r": 0.749,
+     "const": 16.1341,
+     "vs_const": [
+      -4.9693,
+      -5.6816,
+      -4.2612
+     ],
+     "vs_control": [
+      -0.4931,
+      -0.6599,
+      -0.3342,
+      554
+     ]
+    }
+   },
+   "verdict": "better",
+   "best": true
+  },
+  {
+   "arm": "joint_pap_mcvp1hz",
+   "source": "MIMIC",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "joint_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "joint_pap_mcvp1hz: mCVP + HR at 1 Hz (30 min), no waveform; JOINTcv5 fold 0 (MIMIC CSRU/CCU + MOVER); validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-20T11:26:03",
+   "n_patients": 362,
+   "n_windows": 638624,
+   "metrics": {
+    "mpap": {
+     "mae": 4.6417,
+     "r": 0.538,
+     "const": 6.1796,
+     "vs_const": [
+      -1.5379,
+      -1.8341,
+      -1.2495
+     ]
+    },
+    "dpap": {
+     "mae": 3.3249,
+     "r": 0.654,
+     "const": 4.9027,
+     "vs_const": [
+      -1.5778,
+      -1.8269,
+      -1.3264
+     ]
+    },
+    "spap": {
+     "mae": 8.0948,
+     "r": 0.414,
+     "const": 9.5035,
+     "vs_const": [
+      -1.4087,
+      -1.7658,
+      -1.0527
+     ]
+    }
+   },
+   "verdict": null,
+   "control_status": "missing"
+  },
+  {
+   "arm": "joint_pap_mcvp1hz",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "joint_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "joint_pap_mcvp1hz: mCVP + HR at 1 Hz (30 min), no waveform; JOINTcv5 fold 0 (MIMIC CSRU/CCU + MOVER); validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-20T11:26:03",
+   "n_patients": 189,
+   "n_windows": 206156,
+   "metrics": {
+    "mpap": {
+     "mae": 4.9409,
+     "r": 0.714,
+     "const": 6.7221,
+     "vs_const": [
+      -1.7812,
+      -2.2382,
+      -1.3126
+     ],
+     "vs_control": [
+      0.0743,
+      -0.0153,
+      0.1592,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8187,
+     "r": 0.767,
+     "const": 5.582,
+     "vs_const": [
+      -1.7633,
+      -2.167,
+      -1.3807
+     ],
+     "vs_control": [
+      0.0395,
+      -0.0374,
+      0.1189,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.5015,
+     "r": 0.615,
+     "const": 8.8814,
+     "vs_const": [
+      -1.3799,
+      -1.8988,
+      -0.8432
+     ],
+     "vs_control": [
+      0.3714,
+      0.2011,
+      0.5523,
+      189
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "mimiccc_pap_mcvp1hz",
+   "source": "MIMIC",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "joint_pap",
+   "control": "joint_pap_mcvp1hz",
+   "description": "mimiccc_pap_mcvp1hz: mCVP + HR at 1 Hz (30 min), no waveform; MIMICcccv5 fold 0 (MIMIC CSRU/CCU); validation = next hold, test = own hold",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-20T11:36:39",
+   "n_patients": 362,
+   "n_windows": 638624,
+   "metrics": {
+    "mpap": {
+     "mae": 4.6743,
+     "r": 0.538,
+     "const": 6.1529,
+     "vs_const": [
+      -1.4786,
+      -1.7488,
+      -1.1989
+     ],
+     "vs_control": [
+      0.0326,
+      -0.0355,
+      0.0982,
+      362
+     ]
+    },
+    "dpap": {
+     "mae": 3.3589,
+     "r": 0.653,
+     "const": 4.8891,
+     "vs_const": [
+      -1.5302,
+      -1.7626,
+      -1.3017
+     ],
+     "vs_control": [
+      0.034,
+      -0.0202,
+      0.0896,
+      362
+     ]
+    },
+    "spap": {
+     "mae": 8.1883,
+     "r": 0.424,
+     "const": 9.5472,
+     "vs_const": [
+      -1.3589,
+      -1.6981,
+      -1.0309
+     ],
+     "vs_control": [
+      0.0935,
+      -0.0125,
+      0.1936,
+      362
+     ]
+    }
+   },
+   "verdict": "tie"
+  },
+  {
+   "arm": "joint_all_pap_mcvp1hz",
+   "source": "MIMIC",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "joint_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "joint_all_pap_mcvp1hz: mCVP + HR at 1 Hz (30 min), no waveform; MOVER + ALL MIMIC PAP patients",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:43:38",
+   "n_patients": 445,
+   "n_windows": 789976,
+   "metrics": {
+    "mpap": {
+     "mae": 4.7151,
+     "r": 0.552,
+     "const": 6.2759,
+     "vs_const": [
+      -1.5608,
+      -1.8127,
+      -1.2946
+     ]
+    },
+    "dpap": {
+     "mae": 3.3321,
+     "r": 0.676,
+     "const": 4.9856,
+     "vs_const": [
+      -1.6535,
+      -1.8595,
+      -1.4422
+     ]
+    },
+    "spap": {
+     "mae": 8.1458,
+     "r": 0.425,
+     "const": 9.5741,
+     "vs_const": [
+      -1.4282,
+      -1.7546,
+      -1.1047
+     ]
+    }
+   },
+   "verdict": null,
+   "control_status": "missing"
+  },
+  {
+   "arm": "joint_all_pap_mcvp1hz",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "joint_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "joint_all_pap_mcvp1hz: mCVP + HR at 1 Hz (30 min), no waveform; MOVER + ALL MIMIC PAP patients",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:43:38",
+   "n_patients": 189,
+   "n_windows": 206156,
+   "metrics": {
+    "mpap": {
+     "mae": 4.9797,
+     "r": 0.703,
+     "const": 6.716,
+     "vs_const": [
+      -1.7364,
+      -2.1825,
+      -1.3021
+     ],
+     "vs_control": [
+      0.1131,
+      0.0099,
+      0.2215,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.8257,
+     "r": 0.758,
+     "const": 5.578,
+     "vs_const": [
+      -1.7523,
+      -2.1328,
+      -1.389
+     ],
+     "vs_control": [
+      0.0465,
+      -0.0273,
+      0.1269,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.4643,
+     "r": 0.615,
+     "const": 8.8507,
+     "vs_const": [
+      -1.3865,
+      -1.9005,
+      -0.88
+     ],
+     "vs_control": [
+      0.3342,
+      0.1525,
+      0.5072,
+      189
+     ]
+    }
+   },
+   "verdict": "worse"
+  },
+  {
+   "arm": "joint_csru_pap_mcvp1hz",
+   "source": "MIMIC",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "joint_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "joint_csru_pap_mcvp1hz: mCVP + HR at 1 Hz (30 min), no waveform; MOVER + MIMIC CSRU patients",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:38:46",
+   "n_patients": 273,
+   "n_windows": 483800,
+   "metrics": {
+    "mpap": {
+     "mae": 3.7268,
+     "r": 0.651,
+     "const": 5.6195,
+     "vs_const": [
+      -1.8927,
+      -2.1887,
+      -1.6225
+     ]
+    },
+    "dpap": {
+     "mae": 2.7761,
+     "r": 0.726,
+     "const": 4.5949,
+     "vs_const": [
+      -1.8188,
+      -2.045,
+      -1.5896
+     ]
+    },
+    "spap": {
+     "mae": 6.5944,
+     "r": 0.546,
+     "const": 8.4078,
+     "vs_const": [
+      -1.8134,
+      -2.1888,
+      -1.4403
+     ]
+    }
+   },
+   "verdict": null,
+   "control_status": "missing",
+   "best": true
+  },
+  {
+   "arm": "joint_csru_pap_mcvp1hz",
+   "source": "MOVER",
+   "task": "PAP",
+   "comps": [
+    "mpap",
+    "dpap",
+    "spap"
+   ],
+   "primary": "mpap",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "joint_pap",
+   "control": "mover_pap_mcvp1hz",
+   "description": "joint_csru_pap_mcvp1hz: mCVP + HR at 1 Hz (30 min), no waveform; MOVER + MIMIC CSRU patients",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "mcvp",
+    "hr"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:38:46",
+   "n_patients": 189,
+   "n_windows": 206156,
+   "metrics": {
+    "mpap": {
+     "mae": 4.8158,
+     "r": 0.712,
+     "const": 6.6965,
+     "vs_const": [
+      -1.8808,
+      -2.3524,
+      -1.4214
+     ],
+     "vs_control": [
+      -0.0508,
+      -0.1138,
+      0.0117,
+      189
+     ]
+    },
+    "dpap": {
+     "mae": 3.7828,
+     "r": 0.756,
+     "const": 5.5657,
+     "vs_const": [
+      -1.7829,
+      -2.1915,
+      -1.4093
+     ],
+     "vs_control": [
+      0.0036,
+      -0.0496,
+      0.0615,
+      189
+     ]
+    },
+    "spap": {
+     "mae": 7.1929,
+     "r": 0.623,
+     "const": 8.6988,
+     "vs_const": [
+      -1.5059,
+      -2.0249,
+      -1.0018
+     ],
+     "vs_control": [
+      0.0628,
+      -0.0333,
+      0.1584,
+      189
+     ]
+    }
+   },
+   "verdict": "tie",
+   "best": true
+  },
+  {
+   "arm": "apco_rocket",
+   "source": "APCONet",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "apconet",
+   "control": "apco_demo",
+   "description": "APCONet: rocket ABP + d1 + integral, BSA head (the MIMIC CO recipe without ECG)",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-29T04:11:04",
+   "n_patients": 404,
+   "n_windows": 459772,
+   "metrics": {
+    "co": {
+     "mae": 1.0914,
+     "r": 0.844,
+     "const": 1.8991,
+     "vs_const": [
+      -0.8077,
+      -0.9122,
+      -0.7009
+     ],
+     "vs_control": [
+      -0.5885,
+      -0.7026,
+      -0.4687,
+      404
+     ]
+    },
+    "sv": {
+     "mae": 14.7376,
+     "r": 0.775,
+     "const": 21.7582,
+     "vs_const": [
+      -7.0207,
+      -8.2276,
+      -5.8684
+     ],
+     "vs_control": [
+      -5.1433,
+      -6.1974,
+      -4.0959,
+      404
+     ]
+    }
+   },
+   "verdict": "better",
+   "best": true
+  },
+  {
+   "arm": "apco_demo",
+   "source": "APCONet",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "apconet",
+   "control": "apco_demo",
+   "description": "APCONet: demographics only (age, sex, weight, height)",
+   "tags": [],
+   "module": "models/demographics_only.py",
+   "signals": null,
+   "cluster": "local",
+   "finished": "2026-11-29T04:25:24",
+   "n_patients": 404,
+   "n_windows": 459772,
+   "metrics": {
+    "co": {
+     "mae": 1.6799,
+     "r": 0.417,
+     "const": 1.8991,
+     "vs_const": [
+      -0.2192,
+      -0.3419,
+      -0.0989
+     ]
+    },
+    "sv": {
+     "mae": 19.8808,
+     "r": 0.431,
+     "const": 21.7582,
+     "vs_const": [
+      -1.8774,
+      -3.0274,
+      -0.7191
+     ]
+    }
+   },
+   "verdict": null
+  },
+  {
+   "arm": "co_repro2_abp_ecg",
+   "source": "MIMIC",
+   "task": "CO",
+   "comps": [
+    "co",
+    "sv"
+   ],
+   "primary": "co",
+   "status": "complete",
+   "folds_done": 5,
+   "folds_expected": 5,
+   "study": "cardiac_output_repro",
+   "control": null,
+   "description": "Reproduction of cardiac_output co_abp_ecg (2026-07-31): CO/SV, 5-fold CV over the CO cohort",
+   "tags": [],
+   "module": "models/rocket.py",
+   "signals": [
+    "abp",
+    "ecg"
+   ],
+   "cluster": "local",
+   "finished": "2026-11-26T07:53:15",
+   "n_patients": 554,
+   "n_windows": 5580,
+   "metrics": {
+    "co": {
+     "mae": 1.025,
+     "r": 0.72,
+     "const": 1.3534,
+     "vs_const": [
+      -0.3284,
+      -0.396,
+      -0.2612
+     ]
+    },
+    "sv": {
+     "mae": 12.3097,
+     "r": 0.678,
+     "const": 16.16,
+     "vs_const": [
+      -3.8503,
+      -4.3821,
+      -3.3216
+     ]
+    }
+   },
+   "verdict": null
+  }
+ ]
+}
