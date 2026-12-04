@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-05 00:12:35 (Israel time)
+# DCOE sweeps -- status at 2026-12-05 00:17:39 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 93.8 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1101,22 +1101,22 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 356/1024 | 668 | 58/64 | 6 | 0 | 0 |  |
-| athena | b200-shared | 2 | 136/256 | 120 | 16/16 | 0 | 0 | 0 |  |
-| athena | b200-sharir | 2 | 136/256 | 120 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 435/1152 | 717 | 66/72 | 6 | 0 | 0 |  |
+| athena | a100-public | 8 | 372/1024 | 652 | 62/64 | 2 | 0 | 0 |  |
+| athena | b200-shared | 2 | 128/256 | 128 | 16/16 | 0 | 0 | 0 |  |
+| athena | b200-sharir | 2 | 128/256 | 128 | 16/16 | 0 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 451/1152 | 701 | 70/72 | 2 | 0 | 0 |  |
 | athena | debug | 1 | 0/128 | 128 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 66/128 | 62 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 66/128 | 62 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-benisty | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-public | 1 | 79/128 | 49 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-shared | 2 | 143/256 | 113 | 16/16 | 0 | 0 | 0 |  |
-| athena | rtx6k-shared | 2 | 151/256 | 105 | 16/16 | 0 | 0 | 0 |  |
-| athena | rtx6k-shocher | 2 | 151/256 | 105 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 2668/4960 | 2292 | 216/248 | 32 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 80/128 | 48 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 2668/4960 | 2292 | 216/248 | 32 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 20/160 | 140 | 2/8 | 6 | 0 | 0 |  |
+| athena | rtx6k-shared | 2 | 146/256 | 110 | 16/16 | 0 | 0 | 0 |  |
+| athena | rtx6k-shocher | 2 | 146/256 | 110 | 16/16 | 0 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 2684/4960 | 2276 | 218/248 | 30 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 82/128 | 46 |  |  | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 2684/4960 | 2276 | 218/248 | 30 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 28/160 | 132 | 3/8 | 5 | 0 | 0 |  |
 
 ## My jobs
 
