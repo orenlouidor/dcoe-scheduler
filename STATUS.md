@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-05 14:11:25 (Israel time)
+# DCOE sweeps -- status at 2026-12-05 14:16:29 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 93.8 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1105,18 +1105,18 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | b200-shared | 2 | 128/256 | 128 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 128/256 | 128 | 16/16 | 0 | 0 | 0 |  |
 | athena | cpu-amd | 9 | 433/1152 | 719 | 72/72 | 0 | 0 | 0 |  |
-| athena | debug | 1 | 8/128 | 120 | 1/8 | 7 | 0 | 0 |  |
+| athena | debug | 1 | 0/128 | 128 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-benisty | 1 | 30/128 | 98 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-public | 1 | 89/128 | 39 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-shared | 2 | 119/256 | 137 | 16/16 | 0 | 0 | 0 |  |
-| athena | rtx6k-shared | 2 | 136/256 | 120 | 16/16 | 0 | 0 | 0 |  |
-| athena | rtx6k-shocher | 2 | 136/256 | 120 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 2550/4960 | 2410 | 233/248 | 15 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 70/128 | 58 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 2550/4960 | 2410 | 233/248 | 15 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 48/160 | 112 | 3/8 | 5 | 0 | 0 |  |
+| athena | rtx6k-shared | 2 | 124/256 | 132 | 15/16 | 1 | 0 | 0 |  |
+| athena | rtx6k-shocher | 2 | 124/256 | 132 | 15/16 | 1 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 2614/4960 | 2346 | 237/248 | 11 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 78/128 | 50 |  |  | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 2614/4960 | 2346 | 237/248 | 11 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 56/160 | 104 | 4/8 | 4 | 0 | 0 |  |
 
 ## My jobs
 
