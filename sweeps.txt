@@ -224,3 +224,15 @@ mover_pap_mcvp1hz_wd0p3 @ mover/pipeline
 mover_pap_mcvp1hz_wd1 @ mover/pipeline
 mover_pap_mcvp1hz_wd10 @ mover/pipeline
 mover_pap_mcvp1hz_wd30 @ mover/pipeline
+# Era 33 (2026-12-07, Snir): every run on the marks. Arms whose data exists now; the MIMIC CO (mimic_co_*) and CO joint /
+# transfer arms follow once Augmented/v3co is built. No calibration, no source flag. Data on IUCC only.
+mover_co_bp_demo @ mover/pipeline            # MOVER CO, verified patients only (bypass, 64): the demographics floor
+mover_co_bp_gbdt_physio @ mover/pipeline     # idem: the best MOVER CO arm (GBDT)
+mover_co_bp_mimic_co @ mover/pipeline        # idem: the MIMIC CO recipe (ROCKET ABP + ECG)
+mimicv3cc_pap_mcvp1hz @ mover/pipeline       # MIMIC CSRU+CCU PAP on the v3 marks (the joint arms' MIMIC-side control)
+jointv3_pap_cc @ mover/pipeline              # joint MIMIC CSRU+CCU + MOVER PAP, MIMIC on the v3 marks
+jointv3_pap_csru @ mover/pipeline            # joint MIMIC CSRU + MOVER PAP
+jointv3_pap_all @ mover/pipeline             # joint MIMIC all ICUs + MOVER PAP
+xfer_pap_mimic2mover @ mover/pipeline        # PAP transfer: trained on MIMIC, tested on MOVER
+xfer_pap_mover2mimic @ mover/pipeline        # PAP transfer: trained on MOVER, tested on MIMIC
+mover_pap_mcvp1hz_strict @ mover/pipeline    # MOVER PAP with MIMIC's strict 1 Hz window (0 % instead of 20 % faults filled)
