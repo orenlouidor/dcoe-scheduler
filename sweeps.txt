@@ -236,3 +236,32 @@ jointv3_pap_all @ mover/pipeline             # joint MIMIC all ICUs + MOVER PAP
 xfer_pap_mimic2mover @ mover/pipeline        # PAP transfer: trained on MIMIC, tested on MOVER
 xfer_pap_mover2mimic @ mover/pipeline        # PAP transfer: trained on MOVER, tested on MIMIC
 mover_pap_mcvp1hz_strict @ mover/pipeline    # MOVER PAP with MIMIC's strict 1 Hz window (0 % instead of 20 % faults filled)
+# Era 33 (2026-12-07 night, Snir): MIMIC CO on the AUGMENTED data (Augmented/v3co: the 774 CO patients built and marked as
+# PAP is, stays taken on ABP; thermodilution injected as the label), every cardiac_output_x arm translated (no calibration),
+# then the MIMIC+MOVER CO joint and transfer arms (Joint/co_mimic_mover_v2). Smoke-curated 2026-12-07. Data on IUCC only.
+mimic_co_repro @ mover/pipeline          # the raw-path reference recipe (16 s ABP + ECG)
+mimic_co_ref @ mover/pipeline            # THE REFERENCE: output x BSA, 8 s window (was cox_bsahead_w8)
+mimic_co_demo_only @ mover/pipeline      # demographics alone (the floor)
+mimic_co_trend @ mover/pipeline          # + 30 min of the monitor's 1 Hz HR, MAP, SBP, DBP, SpO2, mCVP (was cox_trend)
+mimic_co_ctx @ mover/pipeline            # + trends + the bedside context layer (was cox_ctx)
+mimic_co_w8 @ mover/pipeline
+mimic_co_w32 @ mover/pipeline
+mimic_co_w60 @ mover/pipeline
+mimic_co_bsahead @ mover/pipeline
+mimic_co_demo_bsa @ mover/pipeline
+mimic_co_bsahead_demobsa @ mover/pipeline
+mimic_co_k512 @ mover/pipeline
+mimic_co_abp_only @ mover/pipeline
+mimic_co_gbdt @ mover/pipeline
+mimic_co_k64 @ mover/pipeline
+mimic_co_seed1 @ mover/pipeline
+mimic_co_seed2 @ mover/pipeline
+mimic_co_w4 @ mover/pipeline
+mimic_co_wd1e2 @ mover/pipeline
+mimic_co_lc25 @ mover/pipeline
+mimic_co_lc50 @ mover/pipeline
+mimic_co_lc75 @ mover/pipeline
+joint_co_ref @ mover/pipeline            # MIMIC CO + MOVER CO (verified) together
+moverco_ref @ mover/pipeline             # MOVER CO (verified) alone, same recipe and data (the joint's MOVER-side control)
+xfer_co_mimic2mover @ mover/pipeline     # CO transfer: trained on MIMIC, tested on MOVER
+xfer_co_mover2mimic @ mover/pipeline     # CO transfer: trained on MOVER, tested on MIMIC
