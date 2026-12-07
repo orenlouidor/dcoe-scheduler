@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-08 01:38:50 (Israel time)
+# DCOE sweeps -- status at 2026-12-08 01:43:36 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 94.8 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1130,25 +1130,25 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | jointv3_pap_all | f2 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 | 12-07 23:00 |  |  | 828 / 266 / 256 |  |  | rocket | mcvp,hr | mimic_all_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-07 23:00 | 12-07 23:10 | 10m | Done |  | cpu | 12-08 00:43 |  |  |  |  | sandbox |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | jointv3_pap_all | f1 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 | 12-07 23:10 |  |  | 837 / 256 / 257 |  |  | rocket | mcvp,hr | mimic_all_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-07 23:10 | 12-07 23:16 | 6m | Done |  | cpu | 12-08 00:43 |  |  |  |  | sandbox |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | jointv3_pap_all | f3 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 | 12-08 00:38 |  |  | 822 / 261 / 266 |  |  | rocket | mcvp,hr | mimic_all_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-08 00:38 | 12-08 00:45 | 7m | Done |  | cpu | 12-08 00:49 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| jointv3_pap_all | f4 | mover/pipeline = b1558d6 | tzag_elita | In Training | 12-07 21:37 | 12-08 01:24 |  | run_20261208_013644_jointv3_pap_all_f4 | 818 / 271 / 261 |  |  | rocket | mcvp,hr | mimic_all_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-08 01:24 | 12-08 01:30 | 6m | Done |  | cpu | 12-08 01:36 | (12-08 01:48) | 2m | (12-08 01:48) |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| jointv3_pap_all | f4 | mover/pipeline = b1558d6 | tzag_elita | In Training | 12-07 21:37 | 12-08 01:24 |  | run_20261208_013644_jointv3_pap_all_f4 | 818 / 271 / 261 |  |  | rocket | mcvp,hr | mimic_all_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-08 01:24 | 12-08 01:30 | 6m | Done |  | cpu | 12-08 01:36 | (12-08 01:55) | 7m | (12-08 01:55) | 5 | power-gpu |  | 3.52 | 4.79 | 8.04 |  | 2.46 | 3.26 | 6.31 |  |  |  |  |  |
 | xfer_pap_mimic2mover | f0 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 540 / 185 / 39 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-07 23:04 |  | Done |  | cpu | 12-08 00:44 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_pap_mimic2mover | f2 | mover/pipeline = b1558d6 | tzag_elita | In Training | 12-07 21:37 |  |  | run_20261208_013045_xfer_pap_mimic2mover_f2 | 566 / 177 / 39 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-08 01:26 |  | Done |  | cpu | 12-08 01:30 | (12-08 01:47) | 8m | (12-08 01:47) | 13 | power-gpu |  | 3.45 | 4.88 | 8.60 |  | 9.74 | 14.17 | 20.76 |  |  |  |  |  |
-| xfer_pap_mimic2mover | f1 | mover/pipeline = b1558d6 | tzag_elita | In Training | 12-07 21:37 | 12-08 01:26 |  |  | 558 / 178 / 39 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-08 01:26 | 12-08 01:27 | 0m | Done |  | cpu | 12-08 01:38 |  | 0m |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_pap_mimic2mover | f3 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 559 / 185 / 39 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 5m | (12-09 13:19) | Priority |  | 12-08 01:28 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_pap_mimic2mover | f4 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 540 / 196 / 38 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 5m | (12-09 15:00) | Priority |  | 12-08 01:29 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_pap_mover2mimic | f0 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 39 / 196 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 5m | (12-09 16:00) | Priority |  | 12-08 01:30 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_pap_mover2mimic | f2 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 39 / 178 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 5m | (12-09 16:00) | Priority |  | 12-08 01:31 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_pap_mover2mimic | f1 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 39 / 185 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 1m |  |  |  | 12-08 01:34 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_pap_mover2mimic | f3 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 38 / 177 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 1m |  |  |  | 12-08 01:34 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_pap_mover2mimic | f4 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 156 / 39 / 185 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 1m |  |  |  | 12-08 01:34 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_pap_mcvp1hz_strict | f0 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 39 / 39 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 1m |  |  |  | 12-08 01:35 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_pap_mcvp1hz_strict | f2 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 39 / 39 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 1m |  |  |  | 12-08 01:35 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_pap_mcvp1hz_strict | f1 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 155 / 39 / 39 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | cpu | 5m | (12-08 22:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_pap_mcvp1hz_strict | f3 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 155 / 38 / 39 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_pap_mcvp1hz_strict | f4 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 156 / 39 / 38 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_repro | f0 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_repro | f2 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_repro | f1 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| xfer_pap_mimic2mover | f2 | mover/pipeline = b1558d6 | tzag_elita | Done | 12-07 21:37 |  |  | run_20261208_013045_xfer_pap_mimic2mover_f2 | 566 / 177 / 39 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-08 01:26 |  | Done |  | cpu | 12-08 01:30 |  |  | Done |  | power-gpu | 228 | 3.45 | 4.88 | 8.60 | 62 | 9.74 | 14.17 | 20.76 | 39 | 4.17 | 6.79 | 12.83 |  |
+| xfer_pap_mimic2mover | f1 | mover/pipeline = b1558d6 | tzag_elita | In Training | 12-07 21:37 | 12-08 01:26 |  | run_20261208_013846_xfer_pap_mimic2mover_f1 | 558 / 178 / 39 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-08 01:26 | 12-08 01:27 | 0m | Done |  | cpu | 12-08 01:38 | (12-08 01:53) | 5m | (12-08 01:53) | 8 | power-gpu |  | 3.39 | 4.72 | 8.56 |  | 2.72 | 4.24 | 7.68 |  |  |  |  |  |
+| xfer_pap_mimic2mover | f3 | mover/pipeline = b1558d6 | tzag_elita | In Training | 12-07 21:37 |  |  | run_20261208_014044_xfer_pap_mimic2mover_f3 | 559 / 185 / 39 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-08 01:28 |  | Done |  | cpu | 12-08 01:40 | (12-08 01:55) | 3m | (12-08 01:55) | 2 | power-gpu |  | 3.32 | 4.77 | 8.73 |  | 1.58 | 1.32 | 2.26 |  |  |  |  |  |
+| xfer_pap_mimic2mover | f4 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 540 / 196 / 38 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 10m | (12-09 13:00) | Priority |  | 12-08 01:29 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| xfer_pap_mover2mimic | f0 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 39 / 196 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 10m | (12-09 13:19) | Priority |  | 12-08 01:30 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| xfer_pap_mover2mimic | f2 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 39 / 178 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 10m | (12-09 15:00) | Priority |  | 12-08 01:31 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| xfer_pap_mover2mimic | f1 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 39 / 185 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 5m | (12-09 16:00) | Priority |  | 12-08 01:34 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| xfer_pap_mover2mimic | f3 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 38 / 177 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 5m | (12-09 16:00) | Priority |  | 12-08 01:34 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| xfer_pap_mover2mimic | f4 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 156 / 39 / 185 |  |  | rocket | mcvp,hr | mimic_cc_v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 5m | (12-09 16:00) | Priority |  | 12-08 01:34 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_pap_mcvp1hz_strict | f0 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 39 / 39 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 5m | (12-09 17:00) | Priority |  | 12-08 01:35 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_pap_mcvp1hz_strict | f2 | mover/pipeline = b1558d6 | tzag_elita | Before Training | 12-07 21:37 |  |  |  | 155 / 39 / 39 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | power-gpu | 5m | (12-09 18:00) | Priority |  | 12-08 01:35 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_pap_mcvp1hz_strict | f1 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 155 / 39 / 39 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | cpu | 10m | (12-08 22:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_pap_mcvp1hz_strict | f3 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 155 / 38 / 39 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | cpu | 5m | (12-09 00:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_pap_mcvp1hz_strict | f4 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 156 / 39 / 38 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | cpu | 5m |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_repro | f0 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 4m | (12-09 06:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_repro | f2 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 4m | (12-09 08:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_repro | f1 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 4m |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mimic_co_repro | f3 | mover/pipeline = dd49c2e |  | Before Curation | 12-07 23:46 |  |  |  | 619 / 154 / 155 |  |  | rocket | abp,ecg | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mimic_co_repro | f4 | mover/pipeline = dd49c2e |  | Before Curation | 12-07 23:46 |  |  |  | 620 / 155 / 154 |  |  | rocket | abp,ecg | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mimic_co_ref | f0 | mover/pipeline = dd49c2e |  | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg | v3co | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1282,8 +1282,8 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
 | athena | a100-public | 8 | 467/1024 | 557 | 64/64 | 0 | 0 | 0 |  |
-| athena | b200-shared | 2 | 182/256 | 74 | 14/16 | 0 | 0 | 0 |  |
-| athena | b200-sharir | 2 | 182/256 | 74 | 14/16 | 0 | 0 | 0 |  |
+| athena | b200-shared | 2 | 189/256 | 67 | 14/16 | 2 | 0 | 0 |  |
+| athena | b200-sharir | 2 | 189/256 | 67 | 14/16 | 2 | 0 | 0 |  |
 | athena | cpu-amd | 9 | 546/1152 | 606 | 72/72 | 0 | 0 | 0 |  |
 | athena | debug | 1 | 16/128 | 112 | 2/8 | 6 | 0 | 0 |  |
 | athena | h200-dds | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
@@ -1293,32 +1293,32 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 156/256 | 100 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 115/256 | 141 | 15/16 | 1 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 115/256 | 141 | 15/16 | 1 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 2418/4960 | 2542 | 247/248 | 1 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 2406/4960 | 2554 | 246/248 | 2 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 106/128 | 22 |  |  | 0 | 6 | Dependency x2, Priority x4 |
-| tzag_elita | power-gpu | 31 | 2418/4960 | 2542 | 247/248 | 1 | 2 | 9 | Priority x9 |
-| tzag_elita | sandbox | 1 | 0/160 | 160 | 0/8 | 8 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 2406/4960 | 2554 | 246/248 | 2 | 3 | 8 | Priority x8 |
+| tzag_elita | sandbox | 1 | 8/160 | 152 | 1/8 | 7 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 430168 | dcoe_jointv3_pap_all_f4 | power-gpu | spot_720 | RUNNING | 2m | gpu-node-24 | 7:57:39 | 12c 220000M |
-| tzag_elita | 430169 | dcoe_xfer_pap_mimic2mover_f1 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-24 | 7:59:39 | 12c 220000M |
-| tzag_elita | 430179 | cur_mover_pap_mcvp1hz_strict_f1 | cpu | spot_720 | PENDING | 5m | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 430191 | cur_mover_pap_mcvp1hz_strict_f3 | cpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 430192 | cur_mover_pap_mcvp1hz_strict_f4 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 430194 | cur_mimic_co_repro_f2 | cpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 430193 | cur_mimic_co_repro_f0 | cpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 430195 | cur_mimic_co_repro_f1 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 430170 | dcoe_xfer_pap_mimic2mover_f3 | power-gpu | spot_720 | PENDING | 5m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 430171 | dcoe_xfer_pap_mimic2mover_f4 | power-gpu | spot_720 | PENDING | 5m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 430173 | dcoe_xfer_pap_mover2mimic_f2 | power-gpu | spot_720 | PENDING | 5m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 430172 | dcoe_xfer_pap_mover2mimic_f0 | power-gpu | spot_720 | PENDING | 5m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 430186 | dcoe_xfer_pap_mover2mimic_f1 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 430187 | dcoe_xfer_pap_mover2mimic_f3 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 430188 | dcoe_xfer_pap_mover2mimic_f4 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 430190 | dcoe_mover_pap_mcvp1hz_strict_f2 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
-| tzag_elita | 430189 | dcoe_mover_pap_mcvp1hz_strict_f0 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 430168 | dcoe_jointv3_pap_all_f4 | power-gpu | spot_720 | RUNNING | 7m | gpu-node-24 | 7:52:53 | 12c 220000M |
+| tzag_elita | 430170 | dcoe_xfer_pap_mimic2mover_f3 | power-gpu | spot_720 | RUNNING | 3m | gpu-node-24 | 7:56:53 | 12c 220000M |
+| tzag_elita | 430169 | dcoe_xfer_pap_mimic2mover_f1 | power-gpu | spot_720 | RUNNING | 5m | gpu-node-24 | 7:54:53 | 12c 220000M |
+| tzag_elita | 430179 | cur_mover_pap_mcvp1hz_strict_f1 | cpu | spot_720 | PENDING | 10m | Priority | 8:00:00 | 8c 48G |
+| tzag_elita | 430191 | cur_mover_pap_mcvp1hz_strict_f3 | cpu | spot_720 | PENDING | 5m | Priority | 8:00:00 | 8c 48G |
+| tzag_elita | 430192 | cur_mover_pap_mcvp1hz_strict_f4 | cpu | spot_720 | PENDING | 5m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 430194 | cur_mimic_co_repro_f2 | cpu | spot_720 | PENDING | 4m | Priority | 8:00:00 | 8c 48G |
+| tzag_elita | 430193 | cur_mimic_co_repro_f0 | cpu | spot_720 | PENDING | 4m | Priority | 8:00:00 | 8c 48G |
+| tzag_elita | 430195 | cur_mimic_co_repro_f1 | cpu | spot_720 | PENDING | 4m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 430171 | dcoe_xfer_pap_mimic2mover_f4 | power-gpu | spot_720 | PENDING | 10m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 430173 | dcoe_xfer_pap_mover2mimic_f2 | power-gpu | spot_720 | PENDING | 10m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 430172 | dcoe_xfer_pap_mover2mimic_f0 | power-gpu | spot_720 | PENDING | 10m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 430186 | dcoe_xfer_pap_mover2mimic_f1 | power-gpu | spot_720 | PENDING | 5m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 430187 | dcoe_xfer_pap_mover2mimic_f3 | power-gpu | spot_720 | PENDING | 5m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 430188 | dcoe_xfer_pap_mover2mimic_f4 | power-gpu | spot_720 | PENDING | 5m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 430190 | dcoe_mover_pap_mcvp1hz_strict_f2 | power-gpu | spot_720 | PENDING | 5m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 430189 | dcoe_mover_pap_mcvp1hz_strict_f0 | power-gpu | spot_720 | PENDING | 5m | Priority | 8:00:00 | 12c 220000M |
 
 ## Failures
 
