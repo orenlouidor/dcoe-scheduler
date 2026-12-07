@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-07 21:40:39 (Israel time)
+# DCOE sweeps -- status at 2026-12-07 21:43:59 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 93.8 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1096,12 +1096,12 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | mover_pap_mcvp1hz_wd30 | f1 | mover/pipeline = 12e2b08 | tzag_elita | Before Training | 11-28 22:46 |  |  |  | 155 / 39 / 39 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 11-28 23:23 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_pap_mcvp1hz_wd30 | f3 | mover/pipeline = 12e2b08 | tzag_elita | Before Training | 11-28 22:46 |  |  |  | 155 / 38 / 39 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 11-28 23:27 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_pap_mcvp1hz_wd30 | f4 | mover/pipeline = 12e2b08 | tzag_elita | Before Training | 11-28 22:46 |  |  |  | 156 / 39 / 38 |  |  | rocket | mcvp,hr | v2 |  | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 11-28 23:28 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_demo | f0 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 52 / 9 / 12 |  |  | demographics_only |  | v1 | ecg,abp | 60 | -30 | hr_abp,map | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 3m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_demo | f2 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 50 / 16 / 14 |  |  | demographics_only |  | v1 | ecg,abp | 60 | -30 | hr_abp,map | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 3m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_demo | f1 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 55 / 14 / 9 |  |  | demographics_only |  | v1 | ecg,abp | 60 | -30 | hr_abp,map | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 3m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_demo | f3 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 48 / 13 / 16 |  |  | demographics_only |  | v1 | ecg,abp | 60 | -30 | hr_abp,map | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 3m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_demo | f4 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 51 / 12 / 13 |  |  | demographics_only |  | v1 | ecg,abp | 60 | -30 | hr_abp,map | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 3m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_gbdt_physio | f0 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 52 / 9 / 12 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v1 | abp | 60 | -30 | hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median | cpu | 3m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_demo | f0 | mover/pipeline = b1558d6 | tzag_elita | In Curation | 12-07 21:37 | 12-07 21:43 |  |  | 52 / 9 / 12 |  |  | demographics_only |  | v1 | ecg,abp | 60 | -30 | hr_abp,map | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  |  | 12-07 21:43 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_demo | f2 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 50 / 16 / 14 |  |  | demographics_only |  | v1 | ecg,abp | 60 | -30 | hr_abp,map | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 4m | (12-08 01:37) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_demo | f1 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 55 / 14 / 9 |  |  | demographics_only |  | v1 | ecg,abp | 60 | -30 | hr_abp,map | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 4m |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_demo | f3 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 48 / 13 / 16 |  |  | demographics_only |  | v1 | ecg,abp | 60 | -30 | hr_abp,map | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 4m |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_demo | f4 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 51 / 12 / 13 |  |  | demographics_only |  | v1 | ecg,abp | 60 | -30 | hr_abp,map | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 4m |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_gbdt_physio | f0 | mover/pipeline = b1558d6 | tzag_elita | Before Curation | 12-07 21:37 |  |  |  | 52 / 9 / 12 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v1 | abp | 60 | -30 | hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median | cpu | 4m | (12-08 09:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_co_bp_gbdt_physio | f2 | mover/pipeline = b1558d6 |  | Before Curation | 12-07 21:37 |  |  |  | 50 / 16 / 14 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v1 | abp | 60 | -30 | hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_co_bp_gbdt_physio | f1 | mover/pipeline = b1558d6 |  | Before Curation | 12-07 21:37 |  |  |  | 55 / 14 / 9 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v1 | abp | 60 | -30 | hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_co_bp_gbdt_physio | f3 | mover/pipeline = b1558d6 |  | Before Curation | 12-07 21:37 |  |  |  | 48 / 13 / 16 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v1 | abp | 60 | -30 | hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1151,33 +1151,33 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 468/1024 | 556 | 64/64 | 0 | 0 | 0 |  |
+| athena | a100-public | 8 | 467/1024 | 557 | 64/64 | 0 | 0 | 0 |  |
 | athena | b200-shared | 2 | 165/256 | 91 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 165/256 | 91 | 16/16 | 0 | 0 | 0 |  |
 | athena | cpu-amd | 9 | 541/1152 | 611 | 72/72 | 0 | 0 | 0 |  |
 | athena | debug | 1 | 8/128 | 120 | 1/8 | 7 | 0 | 0 |  |
 | athena | h200-dds | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-benisty | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-public | 1 | 73/128 | 55 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 137/256 | 119 | 16/16 | 0 | 0 | 0 |  |
+| athena | l40s-benisty | 1 | 56/128 | 72 | 7/8 | 1 | 0 | 0 |  |
+| athena | l40s-public | 1 | 74/128 | 54 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 130/256 | 126 | 15/16 | 1 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 151/256 | 105 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 151/256 | 105 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 2752/4960 | 2208 | 230/248 | 18 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 118/128 | 10 |  |  | 0 | 6 | Dependency x3, Priority x2, Resources x1 |
-| tzag_elita | power-gpu | 31 | 2752/4960 | 2208 | 230/248 | 18 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 2832/4960 | 2128 | 235/248 | 13 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 118/128 | 10 |  |  | 1 | 5 | Dependency x3, Priority x1, Resources x1 |
+| tzag_elita | power-gpu | 31 | 2832/4960 | 2128 | 235/248 | 13 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 36/160 | 124 | 2/8 | 6 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 429591 | cur_mover_co_bp_demo_f2 | cpu | spot_720 | PENDING | 1m | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 429590 | cur_mover_co_bp_demo_f0 | cpu | spot_720 | PENDING | 1m | Resources | 8:00:00 | 8c 48G |
-| tzag_elita | 429593 | cur_mover_co_bp_demo_f3 | cpu | spot_720 | PENDING | 1m | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 429592 | cur_mover_co_bp_demo_f1 | cpu | spot_720 | PENDING | 1m | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 429594 | cur_mover_co_bp_demo_f4 | cpu | spot_720 | PENDING | 1m | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 429595 | cur_mover_co_bp_gbdt_physio_f0 | cpu | spot_720 | PENDING | 1m | Priority | 8:00:00 | 8c 48G |
+| tzag_elita | 429590 | cur_mover_co_bp_demo_f0 | cpu | spot_720 | RUNNING | 0m | cpu-node-02 | 7:59:57 | 8c 48G |
+| tzag_elita | 429591 | cur_mover_co_bp_demo_f2 | cpu | spot_720 | PENDING | 4m | Resources | 8:00:00 | 8c 48G |
+| tzag_elita | 429593 | cur_mover_co_bp_demo_f3 | cpu | spot_720 | PENDING | 4m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 429592 | cur_mover_co_bp_demo_f1 | cpu | spot_720 | PENDING | 4m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 429594 | cur_mover_co_bp_demo_f4 | cpu | spot_720 | PENDING | 4m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 429595 | cur_mover_co_bp_gbdt_physio_f0 | cpu | spot_720 | PENDING | 4m | Priority | 8:00:00 | 8c 48G |
 
 ## Failures
 
