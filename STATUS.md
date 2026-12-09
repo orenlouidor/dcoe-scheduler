@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-09 21:04:33 (Israel time)
+# DCOE sweeps -- status at 2026-12-09 21:11:23 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 95.7 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1153,15 +1153,15 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | mimic_co_repro | f4 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 | 12-09 19:31 |  |  | 620 / 155 / 154 | 12-09 20:51 training 433944 completed without a result; rerun; 12-09 20:51 trn 433944 completed without a result; rerun 4; 12-09 20:51 trn rerun 3 times already; marked Failed, job 433944 cancelled |  | rocket | abp,ecg | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  | 12-09 19:31 | 12-09 19:31 | 0m | Done |  | cpu | 12-09 20:44 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mimic_co_ref | f0 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 |  |  |  | 619 / 155 / 155 | 12-09 20:46 training 433945 completed without a result; rerun; 12-09 20:46 trn 433945 completed without a result; rerun 4; 12-09 20:46 trn rerun 3 times already; marked Failed, job 433945 cancelled |  | rocket | abp,ecg | v3co | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-09 19:32 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mimic_co_ref | f2 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 |  |  |  | 619 / 155 / 155 | 12-09 20:56 training 433953 completed without a result; rerun; 12-09 20:56 trn 433953 completed without a result; rerun 4; 12-09 20:56 trn rerun 3 times already; marked Failed, job 433953 cancelled |  | rocket | abp,ecg | v3co | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-09 19:33 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_ref | f1 | mover/pipeline = dd49c2e | tzag_elita | Before Training | 12-07 23:46 |  |  | run_20261209_205649_mimic_co_ref_f1 | 619 / 155 / 155 | 12-09 21:01 training 433954 completed without a result; rerun; 12-09 21:01 trn 433954 completed without a result; rerun 4; 12-09 21:01 trn rerun 3 times already; marked Failed, job 433954 cancelled |  | rocket | abp,ecg | v3co | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-09 19:34 |  | Done |  | cpu | 12-09 20:56 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_ref | f3 | mover/pipeline = dd49c2e | tzag_elita | Before Training | 12-07 23:46 |  |  | run_20261209_205846_mimic_co_ref_f3 | 619 / 154 / 155 | 12-09 21:01 training 433955 completed without a result; rerun; 12-09 21:01 trn 433955 completed without a result; rerun 4; 12-09 21:01 trn rerun 3 times already; marked Failed, job 433955 cancelled |  | rocket | abp,ecg | v3co | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-09 19:35 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_ref | f4 | mover/pipeline = dd49c2e | tzag_elita | Before Training | 12-07 23:46 | 12-09 19:36 |  |  | 620 / 155 / 154 | 12-09 20:41 trn 433922 completed without a result; rerun 2; 12-09 20:46 training 433947 completed without a result; rerun; 12-09 20:46 trn 433947 completed without a result; rerun 3 |  | rocket | abp,ecg | v3co | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | power-gpu | 15m | (12-09 21:27) | Priority | 12-09 19:36 | 12-09 19:36 | 0m | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_demo_only | f0 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | demographics_only |  | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h26 | (12-10 02:10) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_demo_only | f2 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | demographics_only |  | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h26 | (12-10 11:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_demo_only | f1 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | demographics_only |  | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h26 |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_demo_only | f3 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 154 / 155 |  |  | demographics_only |  | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h26 |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_demo_only | f4 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 620 / 155 / 154 |  |  | demographics_only |  | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h26 |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_trend | f0 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h21 | (12-10 19:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_ref | f1 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 |  |  |  | 619 / 155 / 155 | 12-09 21:01 training 433954 completed without a result; rerun; 12-09 21:01 trn 433954 completed without a result; rerun 4; 12-09 21:01 trn rerun 3 times already; marked Failed, job 433954 cancelled |  | rocket | abp,ecg | v3co | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-09 19:34 |  | Done |  | cpu | 12-09 20:56 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_ref | f3 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 |  |  |  | 619 / 154 / 155 | 12-09 21:01 training 433955 completed without a result; rerun; 12-09 21:01 trn 433955 completed without a result; rerun 4; 12-09 21:01 trn rerun 3 times already; marked Failed, job 433955 cancelled |  | rocket | abp,ecg | v3co | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-09 19:35 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_ref | f4 | mover/pipeline = dd49c2e | tzag_elita | Before Training | 12-07 23:46 | 12-09 19:36 |  |  | 620 / 155 / 154 | 12-09 20:41 trn 433922 completed without a result; rerun 2; 12-09 20:46 training 433947 completed without a result; rerun; 12-09 20:46 trn 433947 completed without a result; rerun 3 |  | rocket | abp,ecg | v3co | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | power-gpu | 21m | (12-09 21:47) | Priority | 12-09 19:36 | 12-09 19:36 | 0m | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_demo_only | f0 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | demographics_only |  | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h33 | (12-10 02:10) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_demo_only | f2 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | demographics_only |  | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h33 | (12-10 11:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_demo_only | f1 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | demographics_only |  | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h33 |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_demo_only | f3 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 154 / 155 |  |  | demographics_only |  | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h33 |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_demo_only | f4 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 620 / 155 / 154 |  |  | demographics_only |  | v3co | abp,ecg | 16 | 14 |  |  |  | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h33 |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_trend | f0 | mover/pipeline = dd49c2e | tzag_elita | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median | cpu | 1h28 | (12-10 19:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mimic_co_trend | f2 | mover/pipeline = dd49c2e |  | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mimic_co_trend | f1 | mover/pipeline = dd49c2e |  | Before Curation | 12-07 23:46 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mimic_co_trend | f3 | mover/pipeline = dd49c2e |  | Before Curation | 12-07 23:46 |  |  |  | 619 / 154 / 155 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1281,10 +1281,10 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 580/1024 | 444 | 64/64 | 0 | 0 | 0 |  |
+| athena | a100-public | 8 | 601/1024 | 423 | 64/64 | 0 | 0 | 0 |  |
 | athena | b200-shared | 2 | 163/256 | 93 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 163/256 | 93 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 648/1152 | 504 | 72/72 | 0 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 669/1152 | 483 | 72/72 | 0 | 0 | 0 |  |
 | athena | debug | 1 | 8/128 | 120 | 1/8 | 7 | 0 | 0 |  |
 | athena | h200-dds | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
@@ -1293,22 +1293,22 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 160/256 | 96 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 194/256 | 62 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 194/256 | 62 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3418/4960 | 1542 | 247/248 | 1 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 88/128 | 40 |  |  | 0 | 6 | Dependency x3, Priority x3 |
-| tzag_elita | power-gpu | 31 | 3418/4960 | 1542 | 247/248 | 1 | 0 | 1 | Priority x1 |
-| tzag_elita | sandbox | 1 | 40/160 | 120 | 4/8 | 4 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3386/4960 | 1574 | 246/248 | 2 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 84/128 | 44 |  |  | 0 | 6 | Dependency x3, Priority x3 |
+| tzag_elita | power-gpu | 31 | 3386/4960 | 1574 | 246/248 | 2 | 0 | 1 | Resources x1 |
+| tzag_elita | sandbox | 1 | 32/160 | 128 | 3/8 | 5 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 433700 | cur_mimic_co_demo_only_f0 | cpu | spot_720 | PENDING | 1h26 | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 433702 | cur_mimic_co_demo_only_f2 | cpu | spot_720 | PENDING | 1h26 | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 433703 | cur_mimic_co_demo_only_f1 | cpu | spot_720 | PENDING | 1h26 | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 433705 | cur_mimic_co_demo_only_f4 | cpu | spot_720 | PENDING | 1h26 | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 433704 | cur_mimic_co_demo_only_f3 | cpu | spot_720 | PENDING | 1h26 | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 433725 | cur_mimic_co_trend_f0 | cpu | spot_720 | PENDING | 1h21 | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 433956 | dcoe_mimic_co_ref_f4 | power-gpu | spot_720 | PENDING | 15m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 433700 | cur_mimic_co_demo_only_f0 | cpu | spot_720 | PENDING | 1h33 | Priority | 8:00:00 | 8c 48G |
+| tzag_elita | 433702 | cur_mimic_co_demo_only_f2 | cpu | spot_720 | PENDING | 1h33 | Priority | 8:00:00 | 8c 48G |
+| tzag_elita | 433703 | cur_mimic_co_demo_only_f1 | cpu | spot_720 | PENDING | 1h33 | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 433705 | cur_mimic_co_demo_only_f4 | cpu | spot_720 | PENDING | 1h33 | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 433704 | cur_mimic_co_demo_only_f3 | cpu | spot_720 | PENDING | 1h33 | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 433725 | cur_mimic_co_trend_f0 | cpu | spot_720 | PENDING | 1h28 | Priority | 8:00:00 | 8c 48G |
+| tzag_elita | 433956 | dcoe_mimic_co_ref_f4 | power-gpu | spot_720 | PENDING | 21m | Resources | 8:00:00 | 12c 220000M |
 
 ## Failures
 
