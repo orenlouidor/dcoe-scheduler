@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-10 07:33:35 (Israel time)
+# DCOE sweeps -- status at 2026-12-10 07:38:30 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 95.7 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1272,19 +1272,19 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | xfer_co_mimic2mover | f3 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 |  |  |  | 619 / 154 / 16 | 12-10 07:22 training 435394 completed without a result; rerun; 12-10 07:22 trn 435394 completed without a result; rerun 4; 12-10 07:22 trn rerun 3 times already; marked Failed, job 435394 cancelled |  | rocket | abp,ecg | co_mimic_mover_v2 | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-10 06:36 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | xfer_co_mimic2mover | f4 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 |  |  |  | 620 / 155 / 13 | 12-10 07:27 training 435428 completed without a result; rerun; 12-10 07:27 trn 435428 completed without a result; rerun 4; 12-10 07:27 trn rerun 3 times already; marked Failed, job 435428 cancelled |  | rocket | abp,ecg | co_mimic_mover_v2 | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-10 06:37 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | xfer_co_mover2mimic | f0 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 |  |  |  | 52 / 9 / 155 | 12-10 07:22 training 435395 completed without a result; rerun; 12-10 07:22 trn 435395 completed without a result; rerun 4; 12-10 07:22 trn rerun 3 times already; marked Failed, job 435395 cancelled |  | rocket | abp,ecg | co_mimic_mover_v2 | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-10 06:36 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_co_mover2mimic | f2 | mover/pipeline = dd49c2e | tzag_elita | Before Training | 12-07 23:46 |  |  | run_20261210_072602_xfer_co_mover2mimic_f2 | 50 / 16 / 155 | 12-10 07:32 training 435429 completed without a result; rerun; 12-10 07:32 trn 435429 completed without a result; rerun 4; 12-10 07:32 trn rerun 3 times already; marked Failed, job 435429 cancelled |  | rocket | abp,ecg | co_mimic_mover_v2 | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-10 06:39 |  | Done |  | cpu | 12-10 07:25 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_co_mover2mimic | f1 | mover/pipeline = dd49c2e | tzag_elita | Before Training | 12-07 23:46 |  |  | run_20261210_072614_xfer_co_mover2mimic_f1 | 55 / 14 / 155 | 12-10 07:32 training 435430 completed without a result; rerun; 12-10 07:32 trn 435430 completed without a result; rerun 4; 12-10 07:32 trn rerun 3 times already; marked Failed, job 435430 cancelled |  | rocket | abp,ecg | co_mimic_mover_v2 | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-10 06:40 |  | Done |  | cpu | 12-10 07:25 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_co_mover2mimic | f3 | mover/pipeline = dd49c2e | tzag_elita | Before Training | 12-07 23:46 |  |  | run_20261210_072614_xfer_co_mover2mimic_f3 | 48 / 13 / 155 | 12-10 07:32 training 435431 completed without a result; rerun; 12-10 07:32 trn 435431 completed without a result; rerun 4; 12-10 07:32 trn rerun 3 times already; marked Failed, job 435431 cancelled |  | rocket | abp,ecg | co_mimic_mover_v2 | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-10 06:41 |  | Done |  | cpu | 12-10 07:25 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| xfer_co_mover2mimic | f4 | mover/pipeline = dd49c2e | tzag_elita | Before Training | 12-07 23:46 |  |  | run_20261210_072614_xfer_co_mover2mimic_f4 | 51 / 12 / 154 | 12-10 07:32 training 435432 completed without a result; rerun; 12-10 07:32 trn 435432 completed without a result; rerun 4; 12-10 07:32 trn rerun 3 times already; marked Failed, job 435432 cancelled |  | rocket | abp,ecg | co_mimic_mover_v2 | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-10 06:42 |  | Done |  | cpu | 12-10 07:25 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| xfer_co_mover2mimic | f2 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 |  |  |  | 50 / 16 / 155 | 12-10 07:32 training 435429 completed without a result; rerun; 12-10 07:32 trn 435429 completed without a result; rerun 4; 12-10 07:32 trn rerun 3 times already; marked Failed, job 435429 cancelled |  | rocket | abp,ecg | co_mimic_mover_v2 | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-10 06:39 |  | Done |  | cpu | 12-10 07:25 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| xfer_co_mover2mimic | f1 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 |  |  |  | 55 / 14 / 155 | 12-10 07:32 training 435430 completed without a result; rerun; 12-10 07:32 trn 435430 completed without a result; rerun 4; 12-10 07:32 trn rerun 3 times already; marked Failed, job 435430 cancelled |  | rocket | abp,ecg | co_mimic_mover_v2 | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-10 06:40 |  | Done |  | cpu | 12-10 07:25 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| xfer_co_mover2mimic | f3 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 |  |  |  | 48 / 13 / 155 | 12-10 07:32 training 435431 completed without a result; rerun; 12-10 07:32 trn 435431 completed without a result; rerun 4; 12-10 07:32 trn rerun 3 times already; marked Failed, job 435431 cancelled |  | rocket | abp,ecg | co_mimic_mover_v2 | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-10 06:41 |  | Done |  | cpu | 12-10 07:25 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| xfer_co_mover2mimic | f4 | mover/pipeline = dd49c2e | tzag_elita | Failed | 12-07 23:46 |  |  |  | 51 / 12 / 154 | 12-10 07:32 training 435432 completed without a result; rerun; 12-10 07:32 trn 435432 completed without a result; rerun 4; 12-10 07:32 trn rerun 3 times already; marked Failed, job 435432 cancelled |  | rocket | abp,ecg | co_mimic_mover_v2 | abp,ecg | 8 | 22 |  |  |  | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-10 06:42 |  | Done |  | cpu | 12-10 07:25 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ## Compute
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 581/1024 | 443 | 63/64 | 1 | 0 | 0 |  |
+| athena | a100-public | 8 | 592/1024 | 432 | 64/64 | 0 | 0 | 0 |  |
 | athena | b200-shared | 2 | 219/256 | 37 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 219/256 | 37 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 649/1152 | 503 | 71/72 | 1 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 660/1152 | 492 | 72/72 | 0 | 0 | 0 |  |
 | athena | debug | 1 | 0/128 | 128 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 78/128 | 50 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 78/128 | 50 | 8/8 | 0 | 0 | 0 |  |
@@ -1293,9 +1293,9 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 156/256 | 100 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 177/256 | 79 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 177/256 | 79 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3832/4960 | 1128 | 241/248 | 7 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3960/4960 | 1000 | 245/248 | 3 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 80/128 | 48 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3832/4960 | 1128 | 241/248 | 7 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3960/4960 | 1000 | 245/248 | 3 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 16/160 | 144 | 2/8 | 6 | 0 | 0 |  |
 
 ## My jobs
