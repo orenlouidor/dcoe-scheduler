@@ -1,0 +1,264 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="300"><title>DCOE sweeps</title>
+<style>
+:root{--bg:#fff;--fg:#1b1b1b;--line:#d9d9d9;--head:#f3f3f3;--sum:#ececec;--dead:#e4e4e4;--muted:#666;--grip:#bbb;--warn:#fff3cd;--warnfg:#7a5600;--hs:75%;--l0:95%;--l1:-12%;--run:hsl(120,55%,78%)}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--fg:#e6e6e6;--line:#333;--head:#1f1f1f;--sum:#262626;--dead:#2c2c2c;--muted:#999;--grip:#555;--warn:#4a3b00;--warnfg:#ffe08a;--hs:35%;--l0:16%;--l1:12%;--run:hsl(120,35%,27%)}}
+body{margin:0;padding:12px 16px;background:var(--bg);color:var(--fg);font:13px/1.35 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+h1{font-size:18px;margin:0 0 4px}h2{font-size:15px;margin:22px 0 6px}.muted{color:var(--muted)}
+.warn{background:var(--warn);color:var(--warnfg);border-radius:6px;padding:6px 10px;margin:8px 0}
+.wrap{overflow:auto;max-width:100%;max-height:calc(100vh - 24px);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:separate;border-spacing:0}
+table.fixed{table-layout:fixed}
+th,td{border-bottom:1px solid var(--line);border-right:1px solid var(--line);padding:4px 6px;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative;background:var(--bg)}
+th{background:var(--head);position:sticky;top:0;z-index:2;cursor:pointer;user-select:none}
+tr.grp th{text-align:center;font-weight:600;cursor:default}
+tr.flt th{cursor:default;padding:2px 3px}
+tr.flt input{width:100%;box-sizing:border-box;font:11px/1.2 inherit;padding:1px 4px;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--fg)}
+tr.flt input.bad{border-color:#c62828}
+th .grip{position:absolute;right:-3px;top:0;width:7px;height:100%;cursor:col-resize;z-index:4}
+th .grip:hover{background:var(--grip)}
+.fz{z-index:1;will-change:transform}th.fz{z-index:5}
+td.st span{display:inline-block;padding:1px 7px;border-radius:9px;color:#fff;font-size:12px}
+td.fail{background:#f44336!important;color:#fff}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.sum td{background:var(--sum);font-weight:500}tr.sum td.sw-name{cursor:pointer}
+tr.heat td{background:hsl(var(--h),var(--hs),calc(var(--l0) + (1 - var(--k)) * var(--l1)))}
+tr.heat.run td{background:var(--run)}
+tr.dead td{background:var(--dead)}
+tr:hover td{box-shadow:inset 0 0 0 999px rgba(127,127,127,.12)}
+.tog{display:inline-block;width:10px;color:var(--muted);transition:transform .1s}tbody.open .tog{transform:rotate(90deg)}
+tbody:not(.open) tr.fold{display:none}td.fold-name{padding-left:22px}
+tr.off,tbody.off{display:none}
+th.sorted::after{content:" \25B2";font-size:9px}th.sorted.desc::after{content:" \25BC"}
+.tools{margin:6px 0;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.legend span{display:inline-block;width:14px;height:11px;border:1px solid var(--line);vertical-align:-1px;margin:0 2px 0 6px}
+.picker{position:absolute;z-index:10;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;columns:3;min-width:520px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.picker label{display:block;white-space:nowrap;font-size:12px}.picker b{display:block;margin-top:6px}
+button{font:inherit;padding:2px 8px;border:1px solid var(--line);border-radius:4px;background:var(--head);color:var(--fg);cursor:pointer}
+a.btn{font-size:13px;font-weight:normal;padding:2px 8px;margin-left:12px;border:1px solid var(--line);border-radius:4px;background:var(--head);color:var(--fg);text-decoration:none;vertical-align:middle}
+#refresh-note{font-size:12px;font-weight:normal;margin-left:8px}
+h1 .small{font-size:11px;font-weight:normal;margin-left:8px}
+th button.hb{padding:0 4px;font-size:10px;line-height:13px;margin-left:4px;color:var(--muted);vertical-align:1px}
+tr.grp th button.hb{position:absolute;right:6px;top:4px;margin:0}
+.chips button{margin-right:4px}
+</style></head><body>
+<h1>DCOE sweeps <a class='btn' id='refresh' href='#' data-stamp='2026-12-11 13:26:15' data-api='https://api.github.com/repos/orenlouidor/dcoe-scheduler/contents/nissim/refresh' data-token-url='https://github.com/settings/personal-access-tokens/new' title='Asks the scheduler for a cycle now: creates a file named refresh in this repository through GitHub, with a token you paste once (kept in this browser). The page is rewritten within about two minutes; this tab reloads every 30 s until it is up.'>Refresh now</a><span class='muted' id='refresh-note'></span><span class='muted small'>(<a id='refresh-token' href='#' title='paste, replace or forget the token'>token</a> &middot; <a id='refresh-form' href='https://github.com/orenlouidor/dcoe-scheduler/new/main?filename=nissim/refresh&value=rewrite+the+status+page+now' target='_blank' rel='noopener' title='the same request through GitHub&apos;s new-file form, no token needed'>form</a>)</span></h1><div class='muted'>Clusters: tzag_elita. Status at 2026-12-11 13:26:15 Israel time, updated every 5 minutes by scripts/exec/scheduler.py; this page reloads every 5 minutes. The queue is <a href='https://github.com/orenlouidor/dcoe-scheduler/edit/main/sweeps_nissim.txt'>sweeps_nissim.txt</a> of this repository: push a line to schedule a sweep (<code>name</code> or <code>name @ ref</code>), <code>- name</code> to cancel it. </div>
+<h2>Sweeps</h2><div class='tools' id='sw-tools'><button data-toggle='sw-picker'>Columns</button><button data-reset='1'>Reset layout</button><span class='muted'>Click a sweep name to expand or collapse its folds (a collapsed sweep shows a summary), a header to sort, drag a header's right edge to resize, the &minus; on a header hides the column or the group; type a regular expression under a header to keep only the matching rows; the picker hides columns or whole groups. The first two columns stay in view. Times in parentheses are expected.</span><span class='muted legend'>Row colour: <span style='background:var(--run)'></span>running now <span style='background:hsl(0,var(--hs),calc(var(--l0) + 0.85 * var(--l1)))'></span>next in its queue <span style='background:hsl(0,var(--hs),calc(var(--l0) + 0.45 * var(--l1)))'></span>later in its queue <span style='background:hsl(0,var(--hs),var(--l0))'></span>not queued yet <span style='background:var(--dead)'></span>failed or cancelled; done folds are plain.</span><span class='chips' id='sw-chips'></span></div><div id='sw-picker' class='picker' style='display:none'></div>
+<div class='wrap'><table class='sw' id='sw' data-groups='[[&quot;General&quot;, 12], [&quot;Model&quot;, 2], [&quot;Features&quot;, 8], [&quot;Labels&quot;, 4], [&quot;Queue&quot;, 4], [&quot;Curation&quot;, 6], [&quot;Training&quot;, 6], [&quot;Train MAE&quot;, 4], [&quot;Validation MAE&quot;, 4], [&quot;Test MAE&quot;, 4], [&quot;Mirror&quot;, 1]]'><thead><tr class='grp'>
+<th colspan='12'>General</th>
+<th colspan='2'>Model</th>
+<th colspan='8'>Features</th>
+<th colspan='4'>Labels</th>
+<th colspan='4'>Queue</th>
+<th colspan='6'>Curation</th>
+<th colspan='6'>Training</th>
+<th colspan='4'>Train MAE</th>
+<th colspan='4'>Validation MAE</th>
+<th colspan='4'>Test MAE</th>
+<th colspan='1'>Mirror</th>
+</tr><tr class='col'><th>Sweep</th><th>Fold</th><th>Ref</th><th>Cluster</th><th>Status</th><th>Created</th><th>Started</th><th>Ended</th><th>Run dir</th><th>Patients</th><th>Notes</th><th>Failures</th><th>Module</th><th>Signals</th><th>Dataset</th><th>125 Hz signals</th><th>Window s</th><th>Offset s</th><th>1 Hz signals</th><th>Window s</th><th>Offset s</th><th>Static</th><th>Signals</th><th>Window s</th><th>Stride s</th><th>Aggregation</th><th>Partition</th><th>Queued for</th><th>Expected start</th><th>Reason</th><th>Start</th><th>End</th><th>Running for</th><th>Expected end</th><th>Patients curated</th><th>Partition</th><th>Start</th><th>End</th><th>Running for</th><th>Expected end</th><th>Epochs</th><th>Partition</th><th>Patients</th><th>dPAP</th><th>mPAP</th><th>sPAP</th><th>Patients</th><th>dPAP</th><th>mPAP</th><th>sPAP</th><th>Patients</th><th>dPAP</th><th>mPAP</th><th>sPAP</th><th>Copied to</th></tr></thead>
+</table></div>
+<h2>Compute</h2><div class='tools' id='cl-tools'><span class='muted'>click a header to sort, drag its right edge to resize, type a regular expression under it to filter; the &minus; on a header hides the column</span><span class='chips' id='{tid}-chips'></span></div><div class='wrap'><table class='plain' id='cl'><thead><tr class='col'><th>Cluster</th><th>Partition</th><th>Nodes</th><th>Cores alloc/total</th><th>Cores idle</th><th>GPUs used/total</th><th>GPUs free on usable nodes</th><th>My running</th><th>My pending</th><th>Pending reasons</th></tr></thead><tbody>
+<tr class=''><td title='tzag_elita'>tzag_elita</td><td title='compute-gpu'>compute-gpu</td><td title='31'>31</td><td title='4454/4960'>4454/4960</td><td title='506'>506</td><td title='247/248'>247/248</td><td title='1'>1</td><td title='0'>0</td><td title='0'>0</td><td title=''></td></tr>
+<tr class=''><td title='tzag_elita'>tzag_elita</td><td title='cpu'>cpu</td><td title='2'>2</td><td title='100/128'>100/128</td><td title='28'>28</td><td title=''></td><td title=''></td><td title='1'>1</td><td title='0'>0</td><td title=''></td></tr>
+<tr class=''><td title='tzag_elita'>tzag_elita</td><td title='power-gpu'>power-gpu</td><td title='31'>31</td><td title='4454/4960'>4454/4960</td><td title='506'>506</td><td title='247/248'>247/248</td><td title='1'>1</td><td title='0'>0</td><td title='0'>0</td><td title=''></td></tr>
+<tr class=''><td title='tzag_elita'>tzag_elita</td><td title='sandbox'>sandbox</td><td title='1'>1</td><td title='44/160'>44/160</td><td title='116'>116</td><td title='5/8'>5/8</td><td title='3'>3</td><td title='0'>0</td><td title='0'>0</td><td title=''></td></tr>
+</tbody></table></div>
+<h2>My jobs</h2><div class='tools' id='mj-tools'><span class='muted'>click a header to sort, drag its right edge to resize, type a regular expression under it to filter; the &minus; on a header hides the column -- rows coloured like the folds: green running, red the darker the sooner it is expected to start</span><span class='chips' id='{tid}-chips'></span></div><div class='wrap'><table class='plain' id='mj'><thead><tr class='col'><th>Cluster</th><th>Job</th><th>Name</th><th>Partition</th><th>QoS</th><th>State</th><th>Running/waiting for</th><th>Node / reason</th><th>Time left</th><th>Request</th></tr></thead><tbody>
+<tr class=' heat run'><td title='tzag_elita'>tzag_elita</td><td title='439385'>439385</td><td title='scheduler'>scheduler</td><td title='cpu'>cpu</td><td title='spot_720'>spot_720</td><td title='RUNNING'>RUNNING</td><td title='0m'>0m</td><td title='cpu-node-01'>cpu-node-01</td><td title='2-23:59:54'>2-23:59:54</td><td title='2c 2G'>2c 2G</td></tr>
+</tbody></table></div>
+<h2>Failures</h2><div class='tools' id='fl-tools'><span class='muted'>click a header to sort, drag its right edge to resize, type a regular expression under it to filter; the &minus; on a header hides the column</span><span class='chips' id='{tid}-chips'></span></div><div class='wrap'><table class='plain' id='fl'><thead><tr class='col'><th>Time</th><th>Cluster</th><th>Partition</th><th>Sweep</th><th>Fold</th><th>Type</th><th>Try</th><th>Job</th><th>Reason</th><th>Resubmitted to</th></tr></thead><tbody>
+</tbody></table></div>
+<script>
+(function(){
+const KEY='dcoe-status-v4', MAXW=320, FROZEN=2;
+let prefs={};try{prefs=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(prefs))}catch(e){}}
+// ---- sort key: durations (3h05, 12m, D-HH:MM:SS), times (11-08 19:35, expected ones in parentheses) and leading numbers compare as numbers, text as text, blanks last
+function key(s){
+  s=s.trim();if(!s)return[2,''];let m;
+  if(m=/^(?:(\d+)-)?(\d+):(\d\d):(\d\d)$/.exec(s))return[0,(+(m[1]||0))*86400+(+m[2])*3600+(+m[3])*60+(+m[4])];
+  if(m=/^(?:(\d+)h(\d\d)|(\d+)m)$/.exec(s))return[0,m[3]!==undefined?+m[3]:(+m[1])*60+(+m[2])];
+  if(m=/^\(?(\d\d)-(\d\d) (\d\d):(\d\d)\)?$/.exec(s))return[0,((+m[1])*100+(+m[2]))*10000+(+m[3])*100+(+m[4])];
+  if(m=/^(-?\d+(?:\.\d+)?)/.exec(s))return[0,+m[1]];
+  return[1,s.toLowerCase()];
+}
+function cmp(a,b){const x=key(a),y=key(b);if(x[0]!==y[0])return x[0]-y[0];
+  return x[0]===0?x[1]-y[1]:(x[1]<y[1]?-1:x[1]>y[1]?1:0);}
+function matcher(s){if(!s)return null;try{const re=new RegExp(s,'i');return[function(x){return re.test(x)},true]}
+  catch(e){const l=s.toLowerCase();return[function(x){return x.toLowerCase().indexOf(l)>=0},false]}}
+
+// ---- one table: column widths through a <colgroup> (a fixed layout reads widths off its FIRST row, which in the
+// sweeps table is the group row with its colspans -- so widths set on the column headers were ignored), a regex
+// filter row, the first two visible columns frozen, sort on a header, drag a header's right edge to resize
+function setup(t,cfg){
+  const id=t.id, P=prefs[id]=prefs[id]||{w:{},hide:{},sort:null,flt:{},open:{}};
+  P.w=P.w||{};P.hide=P.hide||{};P.flt=P.flt||{};P.open=P.open||{};
+  const colRow=t.querySelector('tr.col'), cols=[...colRow.cells], n=cols.length, groups=cfg.groups, names=cols.map(function(c){return c.textContent});
+  function groupOf(k){if(!groups)return null;let start=0;for(const g of groups){if(k<start+g[1])return g[0];start+=g[1];}return null;}
+  cols.forEach(function(th,i){if(!P.w[i])P.w[i]=Math.max(40,Math.min(MAXW,Math.ceil(th.getBoundingClientRect().width)));});
+  const cg=document.createElement('colgroup');t.insertBefore(cg,t.firstChild);
+  // the filter row
+  const flt=document.createElement('tr');flt.className='flt';const inputs=[];
+  cols.forEach(function(th,i){const c=document.createElement('th'),inp=document.createElement('input');inp.type='text';inp.placeholder='regex';
+    inp.title='show rows whose '+names[i]+' matches this regular expression (case-insensitive)';inp.value=P.flt[i]||'';
+    inp.addEventListener('input',function(){P.flt[i]=inp.value;filter();save();});c.appendChild(inp);flt.appendChild(c);inputs.push(inp);});
+  t.tHead.appendChild(flt);
+  // the grips
+  cols.forEach(function(th,i){
+    const g=document.createElement('span');g.className='grip';th.appendChild(g);
+    g.addEventListener('mousedown',function(e){
+      e.preventDefault();e.stopPropagation();
+      const x0=e.clientX,w0=P.w[i];
+      function mv(ev){P.w[i]=Math.max(28,w0+ev.clientX-x0);widths();}
+      function up(){document.removeEventListener('mousemove',mv);document.removeEventListener('mouseup',up);save();}
+      document.addEventListener('mousemove',mv);document.addEventListener('mouseup',up);
+    });
+    g.addEventListener('click',function(e){e.stopPropagation()});
+  });
+  const pick=document.getElementById(id+'-picker');
+  function visible(){const v=[];for(let i=0;i<n;i++)if(!P.hide[i])v.push(i);return v;}
+  function frozen(){return visible().slice(0,FROZEN);}
+  function rows(){return [...t.querySelectorAll('tr')].filter(function(r){return !r.classList.contains('grp')});}
+  function widths(){                                   // col widths, the table width, the frozen columns' offsets
+    const v=visible(),fz=frozen();cg.innerHTML='';let total=0;
+    v.forEach(function(i){const c=document.createElement('col');c.style.width=P.w[i]+'px';cg.appendChild(c);total+=P.w[i];});
+    t.style.width=total+'px';t.classList.add('fixed');
+    freeze();
+  }
+  // the frozen columns follow the horizontal scroll by a transform (position:sticky is constrained by the table box
+  // and some browsers push the cells back near the table's right end)
+  const wrap=t.closest('.wrap');let fzCells=[],pending=false;
+  function freeze(){
+    fzCells=[...t.querySelectorAll('.fz')];
+    place();
+  }
+  function place(){const x=wrap?wrap.scrollLeft:0;const tr='translateX('+x+'px)';fzCells.forEach(function(c){c.style.transform=tr;});}
+  if(wrap)wrap.addEventListener('scroll',function(){if(pending)return;pending=true;requestAnimationFrame(function(){pending=false;place();});},{passive:true});
+  function groupRow(){                                 // rebuilt from the visible columns: one frozen cell, then a cell per group
+    if(!groups)return;const gr=t.querySelector('tr.grp');gr.innerHTML='';
+    const fz=new Set(frozen()),segs=[];let start=0;
+    groups.forEach(function(g){const idx=[];for(let k=start;k<start+g[1];k++)if(!P.hide[k])idx.push(k);start+=g[1];if(idx.length)segs.push([g[0],idx]);});
+    if(fz.size){const labels=[];segs.forEach(function(s){if(s[1].some(function(k){return fz.has(k)})&&labels.indexOf(s[0])<0)labels.push(s[0]);});
+      const th=document.createElement('th');th.colSpan=fz.size;th.textContent=labels.join(' / ');th.className='fz';gr.appendChild(th);}
+    segs.forEach(function(s){const rest=s[1].filter(function(k){return !fz.has(k)});if(!rest.length)return;
+      const th=document.createElement('th');th.colSpan=rest.length;th.textContent=s[0];
+      const b=document.createElement('button');b.className='hb';b.textContent='−';b.title='hide the '+s[0]+' columns';
+      b.addEventListener('click',function(e){e.stopPropagation();rest.forEach(function(k){P.hide[k]=true});layout();save();});th.appendChild(b);gr.appendChild(th);});
+  }
+  function chips(){                                    // "+ Group" / "+ Group: column" buttons for what is hidden, in the tools bar
+    const host=document.getElementById(id+'-chips');if(!host)return;host.innerHTML='';
+    const hidden=[];for(let k=0;k<n;k++)if(P.hide[k])hidden.push(k);if(!hidden.length)return;
+    const whole=[];let start=0;
+    (groups||[['',n]]).forEach(function(g){const idx=[];for(let k=start;k<start+g[1];k++)idx.push(k);start+=g[1];
+      if(idx.every(function(k){return P.hide[k]})){whole.push([g[0],idx]);}else idx.forEach(function(k){if(P.hide[k])whole.push([(g[0]?g[0]+': ':'')+names[k],[k]]);});});
+    host.appendChild(document.createTextNode('hidden: '));
+    whole.forEach(function(w){const b=document.createElement('button');b.textContent='+ '+w[0];b.title='show again';
+      b.addEventListener('click',function(){w[1].forEach(function(k){P.hide[k]=false});layout();save();});host.appendChild(b);});
+  }
+  function tops(){let top=0;[...t.tHead.rows].forEach(function(r){[...r.cells].forEach(function(c){c.style.top=top+'px'});top+=r.getBoundingClientRect().height;});}
+  function layout(){
+    const fz=frozen();
+    rows().forEach(function(r){[...r.children].forEach(function(c,k){c.style.display=P.hide[k]?'none':'';const f=fz.indexOf(k)>=0;c.classList.toggle('fz',f);if(!f)c.style.transform='';});});
+    groupRow();widths();tops();chips();
+    if(pick)[...pick.querySelectorAll('input')].forEach(function(c){if(c.dataset.k!==undefined)c.checked=!P.hide[+c.dataset.k];});
+  }
+  function filter(){                                   // a row shows when every non-empty filter matches its cell
+    const ms=cols.map(function(_,i){return matcher(P.flt[i]||'')});
+    inputs.forEach(function(inp,i){inp.classList.toggle('bad',!!ms[i]&&!ms[i][1]);});
+    const active=ms.some(function(m){return m});
+    function test(r){if(!active)return true;for(let i=0;i<n;i++)if(ms[i]&&!ms[i][0](r.children[i].textContent))return false;return true;}
+    if(groups){[...t.tBodies].forEach(function(tb){const rs=[...tb.rows],sum=rs[0],folds=rs.slice(1);let any=false;
+      folds.forEach(function(r){const ok=test(r);r.classList.toggle('off',!ok);any=any||ok;});
+      const s=test(sum);if(!any&&s)folds.forEach(function(r){r.classList.remove('off')});tb.classList.toggle('off',!(any||s));});}
+    else{[...t.tBodies[0].rows].forEach(function(r){r.classList.toggle('off',!test(r))});}
+  }
+  function sort(k,desc){
+    if(groups){const tbs=[...t.tBodies];
+      tbs.sort(function(a,b){const v=cmp(a.rows[0].children[k].textContent,b.rows[0].children[k].textContent);return desc?-v:v;});
+      tbs.forEach(function(tb){t.appendChild(tb);const rs=[...tb.rows].slice(1);
+        rs.sort(function(r1,r2){const v=cmp(r1.children[k].textContent,r2.children[k].textContent);return desc?-v:v;});rs.forEach(function(r){tb.appendChild(r)});});}
+    else{const tb=t.tBodies[0];if(!tb)return;const rs=[...tb.rows];
+      rs.sort(function(r1,r2){const v=cmp(r1.children[k].textContent,r2.children[k].textContent);return desc?-v:v;});rs.forEach(function(r){tb.appendChild(r)});}
+    cols.forEach(function(c,j){c.classList.toggle('sorted',j===k);c.classList.toggle('desc',j===k&&desc);});
+  }
+  cols.forEach(function(th,k){th.addEventListener('click',function(){const desc=P.sort&&P.sort[0]===k&&!P.sort[1];P.sort=[k,desc];sort(k,desc);save();});
+    const b=document.createElement('button');b.className='hb';b.textContent='−';b.title='hide the '+names[k]+' column';
+    b.addEventListener('click',function(e){e.stopPropagation();P.hide[k]=true;layout();save();});th.insertBefore(b,th.querySelector('.grip'));});
+  // the column picker (sweeps table)
+  if(pick&&groups){let start=0;
+    groups.forEach(function(gr){
+      const b=document.createElement('b');b.textContent=gr[0];
+      const gl=document.createElement('label'),gc=document.createElement('input');gc.type='checkbox';
+      const idx=[];for(let k=start;k<start+gr[1];k++)idx.push(k);
+      gc.checked=idx.some(function(k){return !P.hide[k]});gl.appendChild(gc);gl.appendChild(document.createTextNode(' whole group'));
+      gc.addEventListener('change',function(){idx.forEach(function(k){P.hide[k]=!gc.checked});layout();save();});
+      pick.appendChild(b);pick.appendChild(gl);
+      idx.forEach(function(k){const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.checked=!P.hide[k];c.dataset.k=k;
+        c.addEventListener('change',function(){P.hide[k]=!c.checked;layout();save();});
+        l.appendChild(c);l.appendChild(document.createTextNode(' '+names[k]));pick.appendChild(l);});
+      start+=gr[1];});}
+  // expand / collapse (sweeps table)
+  if(groups){[...t.tBodies].forEach(function(tb){
+    const sw=tb.dataset.sweep,dflt=tb.dataset.done!=='1',open=(sw in P.open)?P.open[sw]:dflt;tb.classList.toggle('open',open);
+    const cell=tb.querySelector('tr.sum td.sw-name');
+    if(cell)cell.addEventListener('click',function(){tb.classList.toggle('open');P.open[sw]=tb.classList.contains('open');save();});});}
+  const tools=document.getElementById(id+'-tools');
+  if(tools){
+    if(groups)[['Expand all',true],['Collapse all',false]].forEach(function(x){const b=document.createElement('button');b.textContent=x[0];
+      b.addEventListener('click',function(){[...t.tBodies].forEach(function(tb){tb.classList.toggle('open',x[1]);P.open[tb.dataset.sweep]=x[1];});save();});tools.insertBefore(b,tools.firstChild);});
+    const cf=document.createElement('button');cf.textContent='Clear filters';
+    cf.addEventListener('click',function(){P.flt={};inputs.forEach(function(i){i.value=''});filter();save();});tools.insertBefore(cf,tools.firstChild);
+  }
+  if(P.sort)sort(P.sort[0],P.sort[1]);
+  layout();filter();
+  window.addEventListener('resize',tops);
+}
+document.querySelectorAll('table.sw').forEach(function(t){setup(t,{groups:JSON.parse(t.dataset.groups)})});
+document.querySelectorAll('table.plain').forEach(function(t){setup(t,{groups:null})});
+document.querySelectorAll('[data-toggle]').forEach(function(b){b.addEventListener('click',function(){
+  const p=document.getElementById(b.dataset.toggle);p.style.display=p.style.display==='block'?'none':'block';});});
+document.querySelectorAll('[data-reset]').forEach(function(b){b.addEventListener('click',function(){
+  try{localStorage.removeItem(KEY)}catch(e){};location.reload();});});
+// ---- "Refresh now": one click creates the refresh file in the queue repository through GitHub's contents API, with a
+// fine-grained token (contents: read and write on dcoe-scheduler) the viewer pastes ONCE; the browser keeps it in its own
+// storage, never the repository or the page. 201: asked; 422: the file is already there (a refresh is on its way);
+// 401/403: the token is forgotten and asked for again. "form" is the same request through GitHub's new-file form.
+// Once asked, this tab reloads every 30 s until the page's stamp changes, for at most 15 minutes.
+(function(){
+  const RK='dcoe-refresh', TK='dcoe-gh-token', b=document.getElementById('refresh'), n=document.getElementById('refresh-note');
+  const tokLink=document.getElementById('refresh-token'), formLink=document.getElementById('refresh-form');
+  if(!b)return;
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function put(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}
+  function note(s){if(n)n.textContent=s}
+  function hhmm(t){return new Date(t).toTimeString().slice(0,5)}
+  let ask=null;try{ask=JSON.parse(get(RK)||'null')}catch(e){}
+  function remember(){ask={at:Date.now(),stamp:b.dataset.stamp};put(RK,JSON.stringify(ask));show()}
+  function show(){if(ask)note('refresh asked at '+hhmm(ask.at)+' -- this tab reloads every 30 s until the new page is up')}
+  function askToken(){
+    const t=window.prompt('Paste a GitHub fine-grained personal access token with "Contents: read and write" on orenlouidor/dcoe-scheduler '+
+      '(make one at '+b.dataset.tokenUrl+'). It is kept in this browser only. Leave empty to forget the stored one.','');
+    if(t===null)return null;const v=t.trim();put(TK,v||null);return v||null;
+  }
+  function send(t){
+    note('asking the scheduler ...');
+    fetch(b.dataset.api,{method:'PUT',headers:{'Authorization':'Bearer '+t,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
+      body:JSON.stringify({message:'refresh (the page button)',content:btoa('rewrite the status page now; asked at '+new Date().toISOString())})})
+    .then(function(r){
+      if(r.status===201||r.status===200)remember();
+      else if(r.status===422){remember();note('a refresh is already on its way -- this tab reloads every 30 s until the new page is up')}
+      else if(r.status===401||r.status===403){put(TK,null);note('GitHub refused the token ('+r.status+'); it is forgotten -- click again to paste a new one')}
+      else note('GitHub answered '+r.status+' -- try the form link');
+    }).catch(function(e){note('could not reach api.github.com ('+e+') -- try the form link')});
+  }
+  b.addEventListener('click',function(ev){ev.preventDefault();let t=get(TK);if(!t)t=askToken();if(t)send(t)});
+  tokLink.addEventListener('click',function(ev){ev.preventDefault();const t=askToken();if(t!==null||!get(TK))note(t?'token kept in this browser':'token forgotten')});
+  formLink.addEventListener('click',function(){remember()});
+  if(ask){
+    if(ask.stamp!==b.dataset.stamp||Date.now()-ask.at>15*60*1000)put(RK,null);
+    else{show();setTimeout(function(){location.reload()},30*1000)}
+  }
+})();
+})();
+</script></body></html>

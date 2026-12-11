@@ -1,0 +1,234 @@
+{
+ "generated": "2026-12-11 13:26:15",
+ "clusters": [
+  "tzag_elita"
+ ],
+ "unreachable": [],
+ "columns": [
+  "General: Sweep",
+  "General: Fold",
+  "General: Ref",
+  "General: Cluster",
+  "General: Status",
+  "General: Created",
+  "General: Started",
+  "General: Ended",
+  "General: Run dir",
+  "General: Patients",
+  "General: Notes",
+  "General: Failures",
+  "Model: Module",
+  "Model: Signals",
+  "Features: Dataset",
+  "Features: 125 Hz signals",
+  "Features: Window s",
+  "Features: Offset s",
+  "Features: 1 Hz signals",
+  "Features: Window s",
+  "Features: Offset s",
+  "Features: Static",
+  "Labels: Signals",
+  "Labels: Window s",
+  "Labels: Stride s",
+  "Labels: Aggregation",
+  "Queue: Partition",
+  "Queue: Queued for",
+  "Queue: Expected start",
+  "Queue: Reason",
+  "Curation: Start",
+  "Curation: End",
+  "Curation: Running for",
+  "Curation: Expected end",
+  "Curation: Patients curated",
+  "Curation: Partition",
+  "Training: Start",
+  "Training: End",
+  "Training: Running for",
+  "Training: Expected end",
+  "Training: Epochs",
+  "Training: Partition",
+  "Train MAE: Patients",
+  "Train MAE: dPAP",
+  "Train MAE: mPAP",
+  "Train MAE: sPAP",
+  "Validation MAE: Patients",
+  "Validation MAE: dPAP",
+  "Validation MAE: mPAP",
+  "Validation MAE: sPAP",
+  "Test MAE: Patients",
+  "Test MAE: dPAP",
+  "Test MAE: mPAP",
+  "Test MAE: sPAP",
+  "Mirror: Copied to"
+ ],
+ "groups": [
+  [
+   "General",
+   12
+  ],
+  [
+   "Model",
+   2
+  ],
+  [
+   "Features",
+   8
+  ],
+  [
+   "Labels",
+   4
+  ],
+  [
+   "Queue",
+   4
+  ],
+  [
+   "Curation",
+   6
+  ],
+  [
+   "Training",
+   6
+  ],
+  [
+   "Train MAE",
+   4
+  ],
+  [
+   "Validation MAE",
+   4
+  ],
+  [
+   "Test MAE",
+   4
+  ],
+  [
+   "Mirror",
+   1
+  ]
+ ],
+ "rows": [],
+ "heat": [],
+ "cluster": {
+  "columns": [
+   "Cluster",
+   "Partition",
+   "Nodes",
+   "Cores alloc/total",
+   "Cores idle",
+   "GPUs used/total",
+   "GPUs free on usable nodes",
+   "My running",
+   "My pending",
+   "Pending reasons"
+  ],
+  "rows": [
+   [
+    "tzag_elita",
+    "compute-gpu",
+    "31",
+    "4454/4960",
+    "506",
+    "247/248",
+    "1",
+    "0",
+    "0",
+    ""
+   ],
+   [
+    "tzag_elita",
+    "cpu",
+    "2",
+    "100/128",
+    "28",
+    "",
+    "",
+    "1",
+    "0",
+    ""
+   ],
+   [
+    "tzag_elita",
+    "power-gpu",
+    "31",
+    "4454/4960",
+    "506",
+    "247/248",
+    "1",
+    "0",
+    "0",
+    ""
+   ],
+   [
+    "tzag_elita",
+    "sandbox",
+    "1",
+    "44/160",
+    "116",
+    "5/8",
+    "3",
+    "0",
+    "0",
+    ""
+   ]
+  ]
+ },
+ "jobs": {
+  "columns": [
+   "Cluster",
+   "Job",
+   "Name",
+   "Partition",
+   "QoS",
+   "State",
+   "Running/waiting for",
+   "Node / reason",
+   "Time left",
+   "Request"
+  ],
+  "rows": [
+   [
+    "tzag_elita",
+    "439385",
+    "scheduler",
+    "cpu",
+    "spot_720",
+    "RUNNING",
+    "0m",
+    "cpu-node-01",
+    "2-23:59:54",
+    "2c 2G"
+   ]
+  ]
+ },
+ "transfers": {
+  "columns": [
+   "Sweep",
+   "Fold",
+   "From",
+   "To",
+   "Status",
+   "Started",
+   "Took",
+   "Attempts",
+   "Error"
+  ],
+  "rows": []
+ },
+ "failures": {
+  "columns": [
+   "Time",
+   "Cluster",
+   "Partition",
+   "Sweep",
+   "Fold",
+   "Type",
+   "Try",
+   "Job",
+   "Reason",
+   "Resubmitted to"
+  ],
+  "rows": []
+ },
+ "notes": {}
+}
