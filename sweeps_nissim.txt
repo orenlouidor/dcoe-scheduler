@@ -1,0 +1,4 @@
+# The queue of the second scheduler (--site nissim, on IUCC). Its page: https://orenlouidor.github.io/dcoe-scheduler/nissim/
+# One experiment spec per line, priority order: <spec>, or <spec> @ <branch|sha> of Deep_cardiac_output_estimation.
+# A line "- <spec>" cancels it. The scheduler acts within ~10 s of a push.
+# NEVER list a sweep that is also in sweeps.txt (Oren's scheduler): both would submit its folds.
