@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-12 19:57:26 (Israel time)
+# DCOE sweeps -- status at 2026-12-12 20:07:31 (Israel time)
 
 Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The queue: `sweeps_nissim.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 
 
@@ -98,19 +98,19 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 | mimic_co_fmb_r2 | f4 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 620 / 155 / 154 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-12 19:28 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_co_bp_etco2 | f0 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 52 / 9 / 12 |  |  | rocket | etco2 | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 19:29 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_co_bp_etco2 | f2 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 50 / 16 / 14 |  |  | rocket | etco2 | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 19:29 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2 | f1 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 55 / 14 / 9 |  |  | rocket | etco2 | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 20m | (12-13 03:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2 | f3 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 48 / 13 / 16 |  |  | rocket | etco2 | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 20m | (12-13 07:10) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2 | f4 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 51 / 12 / 13 |  |  | rocket | etco2 | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 20m |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2c_demo | f0 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 52 / 9 / 12 |  |  | demographics_only |  | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 20m | (12-13 11:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2c_demo | f2 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 50 / 16 / 14 |  |  | demographics_only |  | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 20m | (12-13 16:00) | Priority |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2c_demo | f1 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 55 / 14 / 9 |  |  | demographics_only |  | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 20m |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2c_demo | f3 | mover/pipeline = 11714ee |  | Before Curation | 12-12 18:06 |  |  |  | 48 / 13 / 16 |  |  | demographics_only |  | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2c_demo | f4 | mover/pipeline = 11714ee |  | Before Curation | 12-12 18:06 |  |  |  | 51 / 12 / 13 |  |  | demographics_only |  | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2_abp | f0 | mover/pipeline = 11714ee |  | Before Curation | 12-12 18:06 |  |  |  | 52 / 9 / 12 |  |  | rocket | abp,etco2 | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2_abp | f2 | mover/pipeline = 11714ee |  | Before Curation | 12-12 18:06 |  |  |  | 50 / 16 / 14 |  |  | rocket | abp,etco2 | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2_abp | f1 | mover/pipeline = 11714ee |  | Before Curation | 12-12 18:06 |  |  |  | 55 / 14 / 9 |  |  | rocket | abp,etco2 | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2_abp | f3 | mover/pipeline = 11714ee |  | Before Curation | 12-12 18:06 |  |  |  | 48 / 13 / 16 |  |  | rocket | abp,etco2 | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2_abp | f4 | mover/pipeline = 11714ee |  | Before Curation | 12-12 18:06 |  |  |  | 51 / 12 / 13 |  |  | rocket | abp,etco2 | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2 | f1 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 55 / 14 / 9 |  |  | rocket | etco2 | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | power-gpu | 0m |  |  |  | 12-12 20:00 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2 | f3 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 48 / 13 / 16 |  |  | rocket | etco2 | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | power-gpu | 0m |  |  |  | 12-12 20:00 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2 | f4 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 51 / 12 / 13 |  |  | rocket | etco2 | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | power-gpu | 0m |  |  |  | 12-12 20:00 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2c_demo | f0 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 52 / 9 / 12 |  |  | demographics_only |  | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | power-gpu | 0m |  |  |  | 12-12 20:00 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2c_demo | f2 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 50 / 16 / 14 |  |  | demographics_only |  | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | power-gpu | 0m |  |  |  | 12-12 20:00 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2c_demo | f1 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 55 / 14 / 9 |  |  | demographics_only |  | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | power-gpu | 0m |  |  |  | 12-12 20:01 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2c_demo | f3 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 48 / 13 / 16 |  |  | demographics_only |  | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 0m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2c_demo | f4 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 51 / 12 / 13 |  |  | demographics_only |  | v2 |  | 60 | -30 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 0m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2_abp | f0 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 52 / 9 / 12 |  |  | rocket | abp,etco2 | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 0m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2_abp | f2 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 50 / 16 / 14 |  |  | rocket | abp,etco2 | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 0m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2_abp | f1 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 55 / 14 / 9 |  |  | rocket | abp,etco2 | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 0m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2_abp | f3 | mover/pipeline = 11714ee | tzag_elita | Before Curation | 12-12 18:06 |  |  |  | 48 / 13 / 16 |  |  | rocket | abp,etco2 | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median | cpu | 0m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2_abp | f4 | mover/pipeline = 11714ee |  | Before Curation | 12-12 18:06 |  |  |  | 51 / 12 / 13 |  |  | rocket | abp,etco2 | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_co_bp_etco2c_abp | f0 | mover/pipeline = 11714ee |  | Before Curation | 12-12 18:06 |  |  |  | 52 / 9 / 12 |  |  | rocket | abp | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_co_bp_etco2c_abp | f2 | mover/pipeline = 11714ee |  | Before Curation | 12-12 18:06 |  |  |  | 50 / 16 / 14 |  |  | rocket | abp | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_co_bp_etco2c_abp | f1 | mover/pipeline = 11714ee |  | Before Curation | 12-12 18:06 |  |  |  | 55 / 14 / 9 |  |  | rocket | abp | v2 | abp | 16 | 7 | etco2 | 1800 | -1770 | age,gender,weight,height | ci | 30 | 10 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -161,23 +161,28 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | compute-gpu | 31 | 2506/4960 | 2454 | 156/248 | 92 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 108/128 | 20 |  |  | 1 | 6 | Dependency x2, Priority x4 |
-| tzag_elita | power-gpu | 31 | 2506/4960 | 2454 | 156/248 | 92 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 38/160 | 122 | 4/8 | 4 | 1 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 2442/4960 | 2518 | 152/248 | 96 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 116/128 | 12 |  |  | 1 | 6 | Dependency x3, Priority x3 |
+| tzag_elita | power-gpu | 31 | 2442/4960 | 2518 | 152/248 | 96 | 6 | 0 |  |
+| tzag_elita | sandbox | 1 | 36/160 | 124 | 4/8 | 4 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 7h26 | cpu-node-01 | 2-16:33:47 | 2c 2G |
-| tzag_elita | 442187 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 3h56 | sandbox | 3:20 | 2c 8G |
-| tzag_elita | 442788 | cur_mover_co_bp_etco2c_demo_f2 | cpu | spot_720 | PENDING | 20m | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 442787 | cur_mover_co_bp_etco2c_demo_f0 | cpu | spot_720 | PENDING | 20m | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 442785 | cur_mover_co_bp_etco2_f3 | cpu | spot_720 | PENDING | 20m | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 442784 | cur_mover_co_bp_etco2_f1 | cpu | spot_720 | PENDING | 20m | Priority | 8:00:00 | 8c 48G |
-| tzag_elita | 442789 | cur_mover_co_bp_etco2c_demo_f1 | cpu | spot_720 | PENDING | 20m | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 442786 | cur_mover_co_bp_etco2_f4 | cpu | spot_720 | PENDING | 20m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 7h36 | cpu-node-01 | 2-16:23:42 | 2c 2G |
+| tzag_elita | 442812 | dcoe_mover_co_bp_etco2_f1 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-02 | 7:59:59 | 12c 220000M |
+| tzag_elita | 442813 | dcoe_mover_co_bp_etco2_f3 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-02 | 7:59:59 | 12c 220000M |
+| tzag_elita | 442814 | dcoe_mover_co_bp_etco2_f4 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-04 | 7:59:59 | 12c 220000M |
+| tzag_elita | 442815 | dcoe_mover_co_bp_etco2c_demo_f0 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-05 | 7:59:59 | 12c 220000M |
+| tzag_elita | 442816 | dcoe_mover_co_bp_etco2c_demo_f2 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-05 | 7:59:59 | 12c 220000M |
+| tzag_elita | 442817 | dcoe_mover_co_bp_etco2c_demo_f1 | power-gpu | spot_720 | RUNNING | 0m | gpu-node-09 | 7:59:59 | 12c 220000M |
+| tzag_elita | 442819 | cur_mover_co_bp_etco2c_demo_f4 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 442818 | cur_mover_co_bp_etco2c_demo_f3 | cpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 8c 48G |
+| tzag_elita | 442823 | cur_mover_co_bp_etco2_abp_f3 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 442822 | cur_mover_co_bp_etco2_abp_f1 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 442821 | cur_mover_co_bp_etco2_abp_f2 | cpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 8c 48G |
+| tzag_elita | 442820 | cur_mover_co_bp_etco2_abp_f0 | cpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 8c 48G |
 
 ## Failures
 
