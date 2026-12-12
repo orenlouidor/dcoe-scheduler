@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-12 21:47:51 (Israel time)
+# DCOE sweeps -- status at 2026-12-12 21:57:53 (Israel time)
 
 Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The queue: `sweeps_nissim.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 
 
@@ -152,25 +152,25 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 | mover_co_bp_gbdt_etco2 | f3 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 48 / 13 / 16 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax,etco2 | v2 | abp | 60 | -30 | etco2,hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 21:22 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_co_bp_gbdt_etco2 | f4 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 51 / 12 / 13 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax,etco2 | v2 | abp | 60 | -30 | etco2,hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 21:22 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mover_co_bp_etco2c_gbdt | f0 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 52 / 9 / 12 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v2 | abp | 60 | -30 | etco2,hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 21:22 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mover_co_bp_etco2c_gbdt | f2 | mover/pipeline = 11714ee | tzag_elita | Done | 12-12 18:06 |  |  | run_20261212_213806_mover_co_bp_etco2c_gbdt_f2 | 50 / 16 / 14 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v2 | abp | 60 | -30 | etco2,hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 21:28 |  | Done |  | cpu |  |  |  | Done |  | power-gpu | 44 |  |  |  | 14 |  |  |  | 14 |  |  |  |  |
-| mover_co_bp_etco2c_gbdt | f1 | mover/pipeline = 11714ee | tzag_elita | Done | 12-12 18:06 |  |  | run_20261212_213804_mover_co_bp_etco2c_gbdt_f1 | 55 / 14 / 9 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v2 | abp | 60 | -30 | etco2,hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 21:28 |  | Done |  | cpu |  |  |  | Done |  | power-gpu | 51 |  |  |  | 14 |  |  |  | 7 |  |  |  |  |
-| mover_co_bp_etco2c_gbdt | f3 | mover/pipeline = 11714ee | tzag_elita | Done | 12-12 18:06 |  |  | run_20261212_213806_mover_co_bp_etco2c_gbdt_f3 | 48 / 13 / 16 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v2 | abp | 60 | -30 | etco2,hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 21:28 |  | Done |  | cpu |  |  |  | Done |  | power-gpu | 44 |  |  |  | 12 |  |  |  | 14 |  |  |  |  |
-| mover_co_bp_etco2c_gbdt | f4 | mover/pipeline = 11714ee | tzag_elita | Done | 12-12 18:06 |  |  | run_20261212_213805_mover_co_bp_etco2c_gbdt_f4 | 51 / 12 / 13 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v2 | abp | 60 | -30 | etco2,hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 21:28 |  | Done |  | cpu |  |  |  | Done |  | power-gpu | 46 |  |  |  | 11 |  |  |  | 12 |  |  |  |  |
+| mover_co_bp_etco2c_gbdt | f2 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 50 / 16 / 14 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v2 | abp | 60 | -30 | etco2,hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 21:28 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2c_gbdt | f1 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 55 / 14 / 9 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v2 | abp | 60 | -30 | etco2,hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 21:28 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2c_gbdt | f3 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 48 / 13 / 16 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v2 | abp | 60 | -30 | etco2,hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 21:28 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mover_co_bp_etco2c_gbdt | f4 | mover/pipeline = 11714ee | tzag_elita | Before Training | 12-12 18:06 |  |  |  | 51 / 12 / 13 |  |  | gbdt | abp,hr_abp,map,sbp,dbp,sv,dpmax | v2 | abp | 60 | -30 | etco2,hr_abp,map,sbp,dbp,sv,dpmax | 1800 | -1770 | age,sex,weight,height | ci | 30 | 10 | median |  |  |  |  |  | 12-12 21:28 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ## Compute
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | compute-gpu | 31 | 2554/4960 | 2406 | 159/248 | 89 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 2530/4960 | 2430 | 158/248 | 90 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 100/128 | 28 |  |  | 1 | 0 |  |
-| tzag_elita | power-gpu | 31 | 2554/4960 | 2406 | 159/248 | 89 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 64/160 | 96 | 7/8 | 1 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 2530/4960 | 2430 | 158/248 | 90 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 72/160 | 88 | 8/8 | 0 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 9h16 | cpu-node-01 | 2-14:43:22 | 2c 2G |
+| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 9h26 | cpu-node-01 | 2-14:33:20 | 2c 2G |
 
 ## Failures
 
