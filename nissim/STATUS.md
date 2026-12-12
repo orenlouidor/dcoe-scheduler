@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-12 09:59:47 (Israel time)
+# DCOE sweeps -- status at 2026-12-12 10:04:50 (Israel time)
 
 Clusters: tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps_nissim.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 
 
@@ -11,13 +11,13 @@ Clusters: tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The 
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | compute-gpu | 31 | 2874/4960 | 2086 | 174/248 | 66 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3010/4960 | 1950 | 178/248 | 70 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 40/128 | 88 |  |  | 1 | 0 |  |
-| tzag_elita | power-gpu | 31 | 2874/4960 | 2086 | 174/248 | 66 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3010/4960 | 1950 | 178/248 | 70 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 62/160 | 98 | 7/8 | 1 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 439385 | scheduler | cpu | spot_720 | RUNNING | 14h36 | cpu-node-01 | 2-09:23:10 | 2c 2G |
+| tzag_elita | 439385 | scheduler | cpu | spot_720 | RUNNING | 14h41 | cpu-node-01 | 2-09:18:07 | 2c 2G |
