@@ -2,3 +2,13 @@
 # One experiment spec per line, priority order: <spec>, or <spec> @ <branch|sha> of Deep_cardiac_output_estimation.
 # A line "- <spec>" cancels it. The scheduler acts within ~10 s of a push.
 # NEVER list a sweep that is also in sweeps.txt (Oren's scheduler): both would submit its folds.
+# era 34 (2026-12-12): MIMIC CO + PAP, then the fixes for the CO error analysis (all on mimic_co_trend)
+mimic_co_pap_wave @ mover/pipeline
+mimic_co_pap_1hz @ mover/pipeline
+mimic_co_pap_only @ mover/pipeline
+mimic_co_lvl @ mover/pipeline
+mimic_co_pcind @ mover/pipeline
+mimic_co_hist2h @ mover/pipeline
+mimic_co_mlp @ mover/pipeline
+mimic_co_ptw @ mover/pipeline
+mimic_co_fmb @ mover/pipeline
