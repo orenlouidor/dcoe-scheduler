@@ -35,3 +35,6 @@ mover_co_bp_etco2_all @ mover/pipeline
 mover_co_bp_etco2c_all @ mover/pipeline
 mover_co_bp_gbdt_etco2 @ mover/pipeline
 mover_co_bp_etco2c_gbdt @ mover/pipeline
+# era 34: same-readings controls for the CO + PAP arms
+mimic_co_papc_wave_r2 @ mover/pipeline
+mimic_co_papc_1hz_r2 @ mover/pipeline
