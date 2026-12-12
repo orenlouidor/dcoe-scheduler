@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-12 19:29:27 (Israel time)
+# DCOE sweeps -- status at 2026-12-12 19:33:25 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 95.7 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1284,13 +1284,13 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | a100-public | 8 | 572/1024 | 452 | 64/64 | 0 | 0 | 0 |  |
 | athena | b200-shared | 2 | 240/256 | 16 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 240/256 | 16 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 632/1152 | 520 | 71/72 | 1 | 0 | 0 |  |
-| athena | debug | 1 | 8/128 | 120 | 1/8 | 7 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 635/1152 | 517 | 72/72 | 0 | 0 | 0 |  |
+| athena | debug | 1 | 0/128 | 128 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 78/128 | 50 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 78/128 | 50 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-benisty | 1 | 67/128 | 61 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-public | 1 | 60/128 | 68 | 7/8 | 1 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 127/256 | 129 | 15/16 | 1 | 0 | 0 |  |
+| athena | l40s-benisty | 1 | 52/128 | 76 | 7/8 | 1 | 0 | 0 |  |
+| athena | l40s-public | 1 | 63/128 | 65 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 115/256 | 141 | 15/16 | 1 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 226/256 | 30 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 226/256 | 30 | 16/16 | 0 | 0 | 0 |  |
 | tzag_elita | compute-gpu | 31 | 2538/4960 | 2422 | 163/248 | 85 | 0 | 0 |  |
