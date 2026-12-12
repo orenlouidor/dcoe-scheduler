@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-12 17:06:05 (Israel time)
+# DCOE sweeps -- status at 2026-12-12 17:15:34 (Israel time)
 
 Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The queue: `sweeps_nissim.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 
 
@@ -6,12 +6,12 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 
 | General: Sweep | General: Fold | General: Ref | General: Cluster | General: Status | General: Created | General: Started | General: Ended | General: Run dir | General: Patients | General: Notes | General: Failures | Model: Module | Model: Signals | Features: Dataset | Features: 125 Hz signals | Features: Window s | Features: Offset s | Features: 1 Hz signals | Features: Window s | Features: Offset s | Features: Static | Labels: Signals | Labels: Window s | Labels: Stride s | Labels: Aggregation | Queue: Partition | Queue: Queued for | Queue: Expected start | Queue: Reason | Curation: Start | Curation: End | Curation: Running for | Curation: Expected end | Curation: Patients curated | Curation: Partition | Training: Start | Training: End | Training: Running for | Training: Expected end | Training: Epochs | Training: Partition | Train MAE: Patients | Train MAE: dPAP | Train MAE: mPAP | Train MAE: sPAP | Validation MAE: Patients | Validation MAE: dPAP | Validation MAE: mPAP | Validation MAE: sPAP | Test MAE: Patients | Test MAE: dPAP | Test MAE: mPAP | Test MAE: sPAP | Mirror: Copied to |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| mimic_co_pap_wave | f0 | mover/pipeline = df7659a | tzag_elita | Before Curation | 12-12 17:05 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg,pap,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg,pap | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median | cpu | 0m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_pap_wave | f2 | mover/pipeline = df7659a | tzag_elita | Before Curation | 12-12 17:05 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg,pap,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg,pap | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median | cpu | 0m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_pap_wave | f1 | mover/pipeline = df7659a | tzag_elita | Before Curation | 12-12 17:05 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg,pap,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg,pap | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median | cpu | 0m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_pap_wave | f3 | mover/pipeline = df7659a | tzag_elita | Before Curation | 12-12 17:05 |  |  |  | 619 / 154 / 155 |  |  | rocket | abp,ecg,pap,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg,pap | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median | cpu | 0m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_pap_wave | f4 | mover/pipeline = df7659a | tzag_elita | In Curation | 12-12 17:05 | 12-12 17:06 |  |  | 620 / 155 / 154 |  |  | rocket | abp,ecg,pap,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg,pap | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  | 12-12 17:06 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_co_pap_1hz | f0 | mover/pipeline = df7659a | tzag_elita | Before Curation | 12-12 17:05 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp,dpap,spap,mpap | v3co | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp,dpap,spap,mpap | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median | cpu | 0m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_pap_wave | f0 | mover/pipeline = df7659a | tzag_elita | In Curation | 12-12 17:05 | 12-12 17:15 |  |  | 619 / 155 / 155 | 12-12 17:15 curation 442330 ended FAILED (exit 1:0); 12-12 17:15 cur 442330 ended FAILED (exit 1:0); rerun 1 | Curation tzag_elita/cpu job 442330: ended FAILED (exit 1:0) -> tzag_elita/cpu | rocket | abp,ecg,pap,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg,pap | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  | 12-12 17:15 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_pap_wave | f2 | mover/pipeline = df7659a | tzag_elita | In Curation | 12-12 17:05 | 12-12 17:15 |  |  | 619 / 155 / 155 | 12-12 17:15 curation 442331 ended FAILED (exit 1:0); 12-12 17:15 cur 442331 ended FAILED (exit 1:0); rerun 1 | Curation tzag_elita/cpu job 442331: ended FAILED (exit 1:0) -> tzag_elita/cpu | rocket | abp,ecg,pap,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg,pap | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  | 12-12 17:15 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_pap_wave | f1 | mover/pipeline = df7659a | tzag_elita | Before Curation | 12-12 17:05 |  |  |  | 619 / 155 / 155 | 12-12 17:15 curation 442332 ended FAILED (exit 1:0); 12-12 17:15 cur 442332 ended FAILED (exit 1:0); rerun 1 | Curation tzag_elita/cpu job 442332: ended FAILED (exit 1:0) -> tzag_elita/cpu | rocket | abp,ecg,pap,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg,pap | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_pap_wave | f3 | mover/pipeline = df7659a | tzag_elita | Before Curation | 12-12 17:05 |  |  |  | 619 / 154 / 155 | 12-12 17:15 curation 442333 ended FAILED (exit 1:0); 12-12 17:15 cur 442333 ended FAILED (exit 1:0); rerun 1 | Curation tzag_elita/cpu job 442333: ended FAILED (exit 1:0) -> tzag_elita/cpu | rocket | abp,ecg,pap,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg,pap | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_pap_wave | f4 | mover/pipeline = df7659a | tzag_elita | Before Curation | 12-12 17:05 |  |  |  | 620 / 155 / 154 | 12-12 17:15 curation 442334 ended FAILED (exit 1:0); 12-12 17:15 cur 442334 ended FAILED (exit 1:0); rerun 1 | Curation tzag_elita/cpu job 442334: ended FAILED (exit 1:0) -> tzag_elita/cpu | rocket | abp,ecg,pap,hr,map,sbp,dbp,spo2,mcvp | v3co | abp,ecg,pap | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_co_pap_1hz | f0 | mover/pipeline = df7659a | tzag_elita | In Curation | 12-12 17:05 | 12-12 17:15 |  |  | 619 / 155 / 155 | 12-12 17:15 curation 442336 ended FAILED (exit 1:0); 12-12 17:15 cur 442336 ended FAILED (exit 1:0); rerun 1 | Curation tzag_elita/cpu job 442336: ended FAILED (exit 1:0) -> tzag_elita/cpu | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp,dpap,spap,mpap | v3co | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp,dpap,spap,mpap | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  | 12-12 17:15 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mimic_co_pap_1hz | f2 | mover/pipeline = df7659a |  | Before Curation | 12-12 17:05 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp,dpap,spap,mpap | v3co | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp,dpap,spap,mpap | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mimic_co_pap_1hz | f1 | mover/pipeline = df7659a |  | Before Curation | 12-12 17:05 |  |  |  | 619 / 155 / 155 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp,dpap,spap,mpap | v3co | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp,dpap,spap,mpap | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mimic_co_pap_1hz | f3 | mover/pipeline = df7659a |  | Before Curation | 12-12 17:05 |  |  |  | 619 / 154 / 155 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp,dpap,spap,mpap | v3co | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp,dpap,spap,mpap | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -56,15 +56,31 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | compute-gpu | 31 | 2322/4960 | 2638 | 148/248 | 100 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 40/128 | 88 |  |  | 2 | 0 |  |
-| tzag_elita | power-gpu | 31 | 2322/4960 | 2638 | 148/248 | 100 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 2370/4960 | 2590 | 148/248 | 100 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 40/128 | 88 |  |  | 4 | 3 | Dependency x3 |
+| tzag_elita | power-gpu | 31 | 2370/4960 | 2590 | 148/248 | 100 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 46/160 | 114 | 5/8 | 3 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 4h34 | cpu-node-01 | 2-19:25:08 | 2c 2G |
-| tzag_elita | 442334 | cur_mimic_co_pap_wave_f4 | cpu | spot_720 | RUNNING | 0m | cpu-node-01 | 7:59:57 | 8c 48G |
-| tzag_elita | 442187 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 1h05 | sandbox | 2:54:41 | 2c 8G |
+| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 4h44 | cpu-node-01 | 2-19:15:39 | 2c 2G |
+| tzag_elita | 442346 | cur_mimic_co_pap_wave_f2 | cpu | spot_720 | RUNNING | 0m | cpu-node-01 | 8:00:00 | 8c 48G |
+| tzag_elita | 442350 | cur_mimic_co_pap_1hz_f0 | cpu | spot_720 | RUNNING | 0m | cpu-node-02 | 8:00:00 | 8c 48G |
+| tzag_elita | 442345 | cur_mimic_co_pap_wave_f0 | cpu | spot_720 | RUNNING | 0m | cpu-node-01 | 7:59:59 | 8c 48G |
+| tzag_elita | 442187 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 1h14 | sandbox | 2:45:12 | 2c 8G |
+| tzag_elita | 442349 | cur_mimic_co_pap_wave_f4 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 442348 | cur_mimic_co_pap_wave_f3 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 442347 | cur_mimic_co_pap_wave_f1 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+
+## Failures
+
+| Time | Cluster | Partition | Sweep | Fold | Type | Try | Job | Reason | Resubmitted to |
+|---|---|---|---|---|---|---|---|---|---|
+| 12-12 17:06 | tzag_elita | cpu | mimic_co_pap_wave | f4 | Curation | 1 | 442334 | ended FAILED (exit 1:0) | tzag_elita/cpu |
+| 12-12 17:06 | tzag_elita | cpu | mimic_co_pap_wave | f1 | Curation | 1 | 442332 | ended FAILED (exit 1:0) | tzag_elita/cpu |
+| 12-12 17:06 | tzag_elita | cpu | mimic_co_pap_wave | f3 | Curation | 1 | 442333 | ended FAILED (exit 1:0) | tzag_elita/cpu |
+| 12-12 17:05 | tzag_elita | cpu | mimic_co_pap_1hz | f0 | Curation | 1 | 442336 | ended FAILED (exit 1:0) | tzag_elita/cpu |
+| 12-12 17:05 | tzag_elita | cpu | mimic_co_pap_wave | f0 | Curation | 1 | 442330 | ended FAILED (exit 1:0) | tzag_elita/cpu |
+| 12-12 17:05 | tzag_elita | cpu | mimic_co_pap_wave | f2 | Curation | 1 | 442331 | ended FAILED (exit 1:0) | tzag_elita/cpu |
