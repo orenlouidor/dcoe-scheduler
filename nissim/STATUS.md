@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-12 02:56:39 (Israel time)
+# DCOE sweeps -- status at 2026-12-12 03:01:40 (Israel time)
 
 Clusters: tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps_nissim.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 
 
@@ -20,4 +20,4 @@ Clusters: tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The 
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 439385 | scheduler | cpu | spot_720 | RUNNING | 7h33 | cpu-node-01 | 2-16:26:18 | 2c 2G |
+| tzag_elita | 439385 | scheduler | cpu | spot_720 | RUNNING | 7h38 | cpu-node-01 | 2-16:21:17 | 2c 2G |
