@@ -3,12 +3,35 @@
 # A line "- <spec>" cancels it. The scheduler acts within ~10 s of a push.
 # NEVER list a sweep that is also in sweeps.txt (Oren's scheduler): both would submit its folds.
 # era 34 (2026-12-12): MIMIC CO + PAP, then the fixes for the CO error analysis (all on mimic_co_trend)
-mimic_co_pap_wave @ mover/pipeline
-mimic_co_pap_1hz @ mover/pipeline
-mimic_co_pap_only @ mover/pipeline
-mimic_co_lvl @ mover/pipeline
-mimic_co_pcind @ mover/pipeline
-mimic_co_hist2h @ mover/pipeline
-mimic_co_mlp @ mover/pipeline
-mimic_co_ptw @ mover/pipeline
-mimic_co_fmb @ mover/pipeline
+- mimic_co_pap_wave    # died on the shared registry (mode 600); requeued as mimic_co_pap_wave_r2
+- mimic_co_pap_1hz    # died on the shared registry (mode 600); requeued as mimic_co_pap_1hz_r2
+- mimic_co_pap_only    # died on the shared registry (mode 600); requeued as mimic_co_pap_only_r2
+- mimic_co_lvl    # died on the shared registry (mode 600); requeued as mimic_co_lvl_r2
+- mimic_co_pcind    # died on the shared registry (mode 600); requeued as mimic_co_pcind_r2
+- mimic_co_hist2h    # died on the shared registry (mode 600); requeued as mimic_co_hist2h_r2
+- mimic_co_mlp    # died on the shared registry (mode 600); requeued as mimic_co_mlp_r2
+- mimic_co_ptw    # died on the shared registry (mode 600); requeued as mimic_co_ptw_r2
+- mimic_co_fmb    # died on the shared registry (mode 600); requeued as mimic_co_fmb_r2
+# era 34 again (2026-12-12, 11714ee): a registry of our own
+mimic_co_pap_wave_r2 @ mover/pipeline
+mimic_co_pap_1hz_r2 @ mover/pipeline
+mimic_co_pap_only_r2 @ mover/pipeline
+mimic_co_lvl_r2 @ mover/pipeline
+mimic_co_pcind_r2 @ mover/pipeline
+mimic_co_hist2h_r2 @ mover/pipeline
+mimic_co_mlp_r2 @ mover/pipeline
+mimic_co_ptw_r2 @ mover/pipeline
+mimic_co_fmb_r2 @ mover/pipeline
+# era 34: MOVER CO, 64 verified patients, ETCO2 (each arm then its same-windows control)
+mover_co_bp_etco2 @ mover/pipeline
+mover_co_bp_etco2c_demo @ mover/pipeline
+mover_co_bp_etco2_abp @ mover/pipeline
+mover_co_bp_etco2c_abp @ mover/pipeline
+mover_co_bp_etco2_ppg @ mover/pipeline
+mover_co_bp_etco2c_ppg @ mover/pipeline
+mover_co_bp_etco2_abpecg @ mover/pipeline
+mover_co_bp_etco2c_abpecg @ mover/pipeline
+mover_co_bp_etco2_all @ mover/pipeline
+mover_co_bp_etco2c_all @ mover/pipeline
+mover_co_bp_gbdt_etco2 @ mover/pipeline
+mover_co_bp_etco2c_gbdt @ mover/pipeline
