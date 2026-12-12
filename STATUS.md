@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-12 23:56:33 (Israel time)
+# DCOE sweeps -- status at 2026-12-13 00:01:43 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 95.7 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1284,19 +1284,19 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | a100-public | 8 | 543/1024 | 481 | 64/64 | 0 | 0 | 0 |  |
 | athena | b200-shared | 2 | 180/256 | 76 | 12/16 | 4 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 180/256 | 76 | 12/16 | 4 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 622/1152 | 530 | 72/72 | 0 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 605/1152 | 547 | 71/72 | 1 | 0 | 0 |  |
 | athena | debug | 1 | 0/128 | 128 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 78/128 | 50 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 78/128 | 50 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-benisty | 1 | 30/128 | 98 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-public | 1 | 79/128 | 49 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 109/256 | 147 | 16/16 | 0 | 0 | 0 |  |
+| athena | l40s-public | 1 | 62/128 | 66 | 7/8 | 1 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 92/256 | 164 | 15/16 | 1 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 222/256 | 34 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 222/256 | 34 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3518/4960 | 1442 | 210/248 | 38 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3558/4960 | 1402 | 218/248 | 30 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 116/128 | 12 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3518/4960 | 1442 | 210/248 | 38 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 52/160 | 108 | 6/8 | 2 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3558/4960 | 1402 | 218/248 | 30 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 44/160 | 116 | 5/8 | 3 | 0 | 0 |  |
 
 ## My jobs
 
