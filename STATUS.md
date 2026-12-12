@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-13 00:12:13 (Israel time)
+# DCOE sweeps -- status at 2026-12-13 00:16:47 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 95.7 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1282,8 +1282,8 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
 | athena | a100-public | 8 | 527/1024 | 497 | 63/64 | 1 | 0 | 0 |  |
-| athena | b200-shared | 2 | 180/256 | 76 | 12/16 | 4 | 0 | 0 |  |
-| athena | b200-sharir | 2 | 180/256 | 76 | 12/16 | 4 | 0 | 0 |  |
+| athena | b200-shared | 2 | 165/256 | 91 | 11/16 | 5 | 0 | 0 |  |
+| athena | b200-sharir | 2 | 165/256 | 91 | 11/16 | 5 | 0 | 0 |  |
 | athena | cpu-amd | 9 | 585/1152 | 567 | 70/72 | 2 | 0 | 0 |  |
 | athena | debug | 1 | 8/128 | 120 | 1/8 | 7 | 0 | 0 |  |
 | athena | h200-dds | 1 | 78/128 | 50 | 8/8 | 0 | 0 | 0 |  |
@@ -1293,9 +1293,9 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 88/256 | 168 | 15/16 | 1 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 222/256 | 34 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 222/256 | 34 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3642/4960 | 1318 | 222/248 | 26 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3634/4960 | 1326 | 221/248 | 27 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 100/128 | 28 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3642/4960 | 1318 | 222/248 | 26 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3634/4960 | 1326 | 221/248 | 27 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 44/160 | 116 | 5/8 | 3 | 0 | 0 |  |
 
 ## My jobs
