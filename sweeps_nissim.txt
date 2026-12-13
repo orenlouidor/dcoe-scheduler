@@ -39,6 +39,7 @@ mover_co_bp_etco2c_gbdt @ mover/pipeline
 mimic_co_papc_wave_r2 @ mover/pipeline
 mimic_co_papc_1hz_r2 @ mover/pipeline
 # 2026-12-13 (michael-v, team meeting 03/12/26 task 3): is the large-PAP underestimate a loss-weighting problem? tune8 + train.label_weighting, each with its control (paired, 5/5 folds)
-pap_tune8_lw_ctrl @ feat/pap-class-eval
-pap_tune8_lw_lds @ feat/pap-class-eval
-pap_tune8_lw_ramp @ feat/pap-class-eval
+# 2026-12-13 09:30: cancelled here, run on the sandbox instead (same commit 730d459) for faster results
+- pap_tune8_lw_ctrl @ feat/pap-class-eval
+- pap_tune8_lw_lds @ feat/pap-class-eval
+- pap_tune8_lw_ramp @ feat/pap-class-eval
