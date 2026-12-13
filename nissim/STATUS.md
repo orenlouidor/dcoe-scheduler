@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-13 11:30:57 (Israel time)
+# DCOE sweeps -- status at 2026-12-13 11:40:57 (Israel time)
 
 Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The queue: `sweeps_nissim.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 
 
@@ -177,7 +177,7 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 | pap_tune8_lw_lds | f3 | feat/pap-class-eval = 730d459 |  | Cancelled | 12-13 08:23 |  |  |  | 942 / 313 / 313 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | pap_tune8_lw_lds | f4 | feat/pap-class-eval = 730d459 |  | Cancelled | 12-13 08:23 |  |  |  | 941 / 314 / 313 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | pap_tune8_lw_ramp | f0 | feat/pap-class-eval = 730d459 | tzag_elita | Done | 12-13 08:23 |  | 12-13 11:00 | run_20261213_104924_pap_tune8_lw_ramp_f0 | 940 / 314 / 314 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Done |  |  |  | 12-13 11:00 |  | Done | 6 |  | 237 | 2.01 | 2.83 | 5.91 | 82 | 1.72 | 3.95 | 7.49 | 92 | 3.18 | 4.22 | 7.34 |  |
-| pap_tune8_lw_ramp | f2 | feat/pap-class-eval = 730d459 |  | Cancelled | 12-13 08:23 |  |  |  | 941 / 313 / 314 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| pap_tune8_lw_ramp | f2 | feat/pap-class-eval = 730d459 | tzag_elita | Done | 12-13 08:23 |  | 12-13 11:36 | run_20261213_112049_pap_tune8_lw_ramp_f2 | 941 / 313 / 314 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Done |  |  |  | 12-13 11:36 |  | Done | 10 |  | 252 | 2.08 | 3.19 | 6.95 | 74 | 7.09 | 9.29 | 14.69 | 85 | 2.81 | 3.87 | 7.24 |  |
 | pap_tune8_lw_ramp | f1 | feat/pap-class-eval = 730d459 | tzag_elita | Done | 12-13 08:23 |  | 12-13 11:20 | run_20261213_110059_pap_tune8_lw_ramp_f1 | 940 / 314 / 314 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Done |  |  |  | 12-13 11:20 |  | Done | 13 |  | 244 | 2.14 | 2.94 | 6.26 | 85 | 3.09 | 7.38 | 20.00 | 82 | 2.74 | 3.57 | 6.34 |  |
 | pap_tune8_lw_ramp | f3 | feat/pap-class-eval = 730d459 |  | Cancelled | 12-13 08:23 |  |  |  | 942 / 313 / 313 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | pap_tune8_lw_ramp | f4 | feat/pap-class-eval = 730d459 |  | Cancelled | 12-13 08:23 |  |  |  | 941 / 314 / 313 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -186,16 +186,16 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | compute-gpu | 31 | 4000/4960 | 960 | 237/248 | 11 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3904/4960 | 1056 | 226/248 | 22 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 90/128 | 38 |  |  | 1 | 0 |  |
-| tzag_elita | power-gpu | 31 | 4000/4960 | 960 | 237/248 | 11 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 76/160 | 84 | 8/8 | 0 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3904/4960 | 1056 | 226/248 | 22 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 72/160 | 88 | 8/8 | 0 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 22h59 | cpu-node-01 | 2-01:00:16 | 2c 2G |
+| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 23h09 | cpu-node-01 | 2-00:50:16 | 2c 2G |
 
 ## Failures
 
