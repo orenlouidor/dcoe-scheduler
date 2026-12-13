@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-13 11:20:54 (Israel time)
+# DCOE sweeps -- status at 2026-12-13 11:30:57 (Israel time)
 
 Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The queue: `sweeps_nissim.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 
 
@@ -172,7 +172,7 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 | pap_tune8_lw_ctrl | f3 | feat/pap-class-eval = 730d459 | tzag_elita | Done | 12-13 08:23 |  | 12-13 10:32 | run_20261213_100714_pap_tune8_lw_ctrl_f3 | 942 / 313 / 313 |  | Curation tzag_elita/cpu job 443815: CANCELLED -> waits for a slot |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Done |  |  |  | 12-13 10:32 |  | Done | 6 |  | 259 | 1.86 | 2.63 | 5.91 | 78 | 4.33 | 3.26 | 2.21 | 74 | 3.17 | 3.93 | 7.20 |  |
 | pap_tune8_lw_ctrl | f4 | feat/pap-class-eval = 730d459 | tzag_elita | Done | 12-13 08:23 |  | 12-13 10:57 | run_20261213_103303_pap_tune8_lw_ctrl_f4 | 941 / 314 / 313 |  | Curation tzag_elita/cpu job 443816: CANCELLED -> waits for a slot |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Done |  |  |  | 12-13 10:57 |  | Done | 7 |  | 241 | 1.97 | 2.60 | 5.47 | 92 | 1.77 | 2.31 | 4.31 | 78 | 2.68 | 3.54 | 6.17 |  |
 | pap_tune8_lw_lds | f0 | feat/pap-class-eval = 730d459 | tzag_elita | Done | 12-13 08:23 |  | 12-13 10:49 | run_20261213_103503_pap_tune8_lw_lds_f0 | 940 / 314 / 314 |  | Curation tzag_elita/cpu job 443817: CANCELLED -> waits for a slot |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Done |  |  |  | 12-13 10:49 |  | Done | 8 |  | 237 | 2.09 | 2.73 | 6.08 | 82 | 1.65 | 3.80 | 7.97 | 92 | 3.14 | 4.19 | 7.46 |  |
-| pap_tune8_lw_lds | f2 | feat/pap-class-eval = 730d459 |  | Cancelled | 12-13 08:23 |  |  |  | 941 / 313 / 314 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| pap_tune8_lw_lds | f2 | feat/pap-class-eval = 730d459 | tzag_elita | Done | 12-13 08:23 |  | 12-13 11:30 | run_20261213_111348_pap_tune8_lw_lds_f2 | 941 / 313 / 314 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Done |  |  |  | 12-13 11:30 |  | Done | 11 |  | 252 | 2.05 | 2.70 | 5.35 | 74 | 6.42 | 8.44 | 13.52 | 85 | 2.82 | 3.90 | 7.36 |  |
 | pap_tune8_lw_lds | f1 | feat/pap-class-eval = 730d459 | tzag_elita | Done | 12-13 08:23 |  | 12-13 11:13 | run_20261213_105730_pap_tune8_lw_lds_f1 | 940 / 314 / 314 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | Done |  |  |  | 12-13 11:13 |  | Done | 10 |  | 244 | 2.05 | 3.28 | 6.54 | 85 | 3.24 | 8.01 | 19.69 | 82 | 2.74 | 3.60 | 6.38 |  |
 | pap_tune8_lw_lds | f3 | feat/pap-class-eval = 730d459 |  | Cancelled | 12-13 08:23 |  |  |  | 942 / 313 / 313 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | pap_tune8_lw_lds | f4 | feat/pap-class-eval = 730d459 |  | Cancelled | 12-13 08:23 |  |  |  | 941 / 314 / 313 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -186,16 +186,16 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | compute-gpu | 31 | 4002/4960 | 958 | 237/248 | 11 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 4000/4960 | 960 | 237/248 | 11 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 90/128 | 38 |  |  | 1 | 0 |  |
-| tzag_elita | power-gpu | 31 | 4002/4960 | 958 | 237/248 | 11 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 72/160 | 88 | 8/8 | 0 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 4000/4960 | 960 | 237/248 | 11 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 76/160 | 84 | 8/8 | 0 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 22h49 | cpu-node-01 | 2-01:10:19 | 2c 2G |
+| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 22h59 | cpu-node-01 | 2-01:00:16 | 2c 2G |
 
 ## Failures
 
