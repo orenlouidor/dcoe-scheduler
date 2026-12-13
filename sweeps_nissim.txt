@@ -43,3 +43,8 @@ mimic_co_papc_1hz_r2 @ mover/pipeline
 - pap_tune8_lw_ctrl @ feat/pap-class-eval
 - pap_tune8_lw_lds @ feat/pap-class-eval
 - pap_tune8_lw_ramp @ feat/pap-class-eval
+# 2026-12-13 (michael-v): label-stride study, vitals only: stride 20/30/40/50 s vs the 10 s control (pap_nohist_lw_ctrl, done on the sandbox); 5 folds each
+pap_nohist_stride20 @ 06b0ded
+pap_nohist_stride30 @ 06b0ded
+pap_nohist_stride40 @ 06b0ded
+pap_nohist_stride50 @ 06b0ded
