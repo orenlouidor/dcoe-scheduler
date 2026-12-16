@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-16 19:19:22 (Israel time)
+# DCOE sweeps -- status at 2026-12-16 19:29:22 (Israel time)
 
 Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The queue: `sweeps_nissim.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 104.4 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -206,18 +206,17 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | compute-gpu | 31 | 3774/4960 | 1186 | 248/248 | 0 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 92/128 | 36 |  |  | 3 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3774/4960 | 1186 | 248/248 | 0 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 34/160 | 126 | 3/8 | 5 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3714/4960 | 1246 | 237/248 | 11 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 92/128 | 36 |  |  | 2 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3714/4960 | 1246 | 237/248 | 11 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 22/160 | 138 | 1/8 | 7 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 40h40 | cpu-node-02 | 1-07:19:31 | 2c 2G |
-| tzag_elita | 452274 | dcoe_era35_tol | cpu | spot_720 | RUNNING | 7m | cpu-node-01 | 52:01 | 12c 64G |
-| tzag_elita | 452271 | dcoe_era35_tol | cpu | spot_720 | RUNNING | 12m | cpu-node-01 | 47:54 | 12c 64G |
+| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 40h50 | cpu-node-02 | 1-07:09:31 | 2c 2G |
+| tzag_elita | 452308 | dcoe_check.sh | cpu | spot_720 | RUNNING | 2m | cpu-node-01 | 57:02 | 4c 128G |
 
 ## Failures
 
