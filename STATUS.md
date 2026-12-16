@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-16 09:28:09 (Israel time)
+# DCOE sweeps -- status at 2026-12-16 09:34:22 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 95.7 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1284,19 +1284,19 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | a100-public | 8 | 617/1024 | 407 | 64/64 | 0 | 0 | 0 |  |
 | athena | b200-shared | 2 | 240/256 | 16 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 240/256 | 16 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 702/1152 | 450 | 71/72 | 1 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 696/1152 | 456 | 70/72 | 2 | 0 | 0 |  |
 | athena | debug | 1 | 28/128 | 100 | 3/8 | 5 | 0 | 0 |  |
 | athena | h200-dds | 1 | 48/128 | 80 | 6/8 | 2 | 0 | 0 |  |
 | athena | h200-shared | 1 | 48/128 | 80 | 6/8 | 2 | 0 | 0 |  |
-| athena | l40s-benisty | 1 | 6/128 | 122 | 1/8 | 7 | 0 | 0 |  |
-| athena | l40s-public | 1 | 85/128 | 43 | 7/8 | 1 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 91/256 | 165 | 8/16 | 8 | 0 | 0 |  |
+| athena | l40s-benisty | 1 | 0/128 | 128 | 0/8 | 8 | 0 | 0 |  |
+| athena | l40s-public | 1 | 79/128 | 49 | 6/8 | 2 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 79/256 | 177 | 6/16 | 10 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 115/256 | 141 | 14/16 | 2 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 115/256 | 141 | 14/16 | 2 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3160/4960 | 1800 | 198/248 | 50 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3064/4960 | 1896 | 195/248 | 53 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 26/128 | 102 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3160/4960 | 1800 | 198/248 | 50 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 18/160 | 142 | 1/8 | 7 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3064/4960 | 1896 | 195/248 | 53 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 2/160 | 158 | 0/8 | 8 | 0 | 0 |  |
 
 ## My jobs
 
