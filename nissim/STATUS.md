@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-16 18:59:17 (Israel time)
+# DCOE sweeps -- status at 2026-12-16 19:09:20 (Israel time)
 
 Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The queue: `sweeps_nissim.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 104.4 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -206,16 +206,20 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | compute-gpu | 31 | 3686/4960 | 1274 | 228/248 | 20 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 80/128 | 48 |  |  | 1 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3686/4960 | 1274 | 228/248 | 20 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 22/160 | 138 | 1/8 | 7 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3774/4960 | 1186 | 241/248 | 7 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 120/128 | 8 |  |  | 4 | 1 | Resources x1 |
+| tzag_elita | power-gpu | 31 | 3774/4960 | 1186 | 241/248 | 7 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 50/160 | 110 | 5/8 | 3 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 40h20 | cpu-node-02 | 1-07:39:36 | 2c 2G |
+| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 40h30 | cpu-node-02 | 1-07:29:33 | 2c 2G |
+| tzag_elita | 452271 | dcoe_era35_tol | cpu | spot_720 | RUNNING | 2m | cpu-node-01 | 57:56 | 12c 64G |
+| tzag_elita | 452272 | dcoe_era35_tol | cpu | spot_720 | RUNNING | 2m | cpu-node-02 | 57:56 | 12c 64G |
+| tzag_elita | 452273 | dcoe_era35_tol | cpu | spot_720 | RUNNING | 2m | cpu-node-02 | 57:56 | 12c 64G |
+| tzag_elita | 452274 | dcoe_era35_tol | cpu | spot_720 | PENDING | 2m | Resources | 1:00:00 | 12c 64G |
 
 ## Failures
 
