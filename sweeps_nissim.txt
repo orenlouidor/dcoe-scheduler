@@ -48,3 +48,31 @@ pap_nohist_stride20 @ 06b0ded
 pap_nohist_stride30 @ 06b0ded
 pap_nohist_stride40 @ 06b0ded
 pap_nohist_stride50 @ 06b0ded
+# era 35 (2026-12-16, a479ca2): more WAVEFORM datasets for the best MIMIC recipes; per label alone / pooled / cross, scored per source, paired per patient
+# PAP: ECG + CVP waves + 30-min mCVP/HR, no conditions/echo values, summary fault tolerance 10 % (Joint/pap_wave_v1: MIMIC + MGH/MF + VitalDB v3z)
+wpap_mimic @ mover/pipeline
+wpap_mimic_strict @ mover/pipeline
+wpap_all @ mover/pipeline
+wpap_mimic_vdb @ mover/pipeline
+wpap_mimic_mgh @ mover/pipeline
+wpap_vdb @ mover/pipeline
+wpap_mgh @ mover/pipeline
+wpap_x_vdb2mimic @ mover/pipeline
+wpap_x_mgh2mimic @ mover/pipeline
+wpap_x_mimic2vdb @ mover/pipeline
+wpap_x_mimic2mgh @ mover/pipeline
+wpap_x_vdb2mgh @ mover/pipeline
+wpap_x_mgh2vdb @ mover/pipeline
+# CO: mimic_co_trend verbatim (ABP + ECG waves, six 1 Hz values, BSA output), max 50 windows per patient (Joint/co_wave_v1: MIMIC + VitalDB v3z + MOVER bypass)
+wco_mimic @ mover/pipeline
+wco_all @ mover/pipeline
+wco_mimic_vdb @ mover/pipeline
+wco_mimic_mover @ mover/pipeline
+wco_vdb @ mover/pipeline
+wco_mover @ mover/pipeline
+wco_x_vdb2mimic @ mover/pipeline
+wco_x_mover2mimic @ mover/pipeline
+wco_x_mimic2vdb @ mover/pipeline
+wco_x_mimic2mover @ mover/pipeline
+wco_x_vdb2mover @ mover/pipeline
+wco_x_mover2vdb @ mover/pipeline
