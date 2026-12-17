@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-17 17:35:47 (Israel time)
+# DCOE sweeps -- status at 2026-12-17 17:40:56 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 105.5 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1283,14 +1283,14 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | frames_v3_cv5_hz1_mh_pre60_lin | f4 | exp/hz1-pre60-lin = b95b565 | tzag_elita | Done | 12-17 14:24 | 12-17 15:26 | 12-17 15:29 | run_20261217_152644_frames_v3_cv5_hz1_mh_pre60_lin_f4 | 941 / 314 / 313 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 15:23 |  | Done |  | cpu | 12-17 15:26 | 12-17 15:29 | 2m | Done | 1 | power-gpu | 272 | 3.40 | 5.07 | 9.04 | 102 | 3.02 | 4.45 | 8.58 | 86 | 3.27 | 4.38 | 7.59 | athena: copied |
 | frames_v3_cv5_hz1_mh_pre5x60_gbdt | f0 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:15 | 12-17 17:30 | run_20261217_172548_frames_v3_cv5_hz1_mh_pre5x60_gbdt_f0 | 940 / 314 / 314 | 12-17 17:29 trn 455400 cancelled: the fold was already done |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 17:15 | 12-17 17:20 | 5m | Done |  | cpu | 12-17 17:25 | 12-17 17:30 | 4m | Done | 1 | sandbox | 260 | 3.31 | 4.56 | 7.69 | 93 | 3.61 | 6.59 | 9.57 | 100 | 3.43 | 5.16 | 9.20 | athena: copied |
 | frames_v3_cv5_hz1_mh_pre5x60_gbdt | f2 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:15 | 12-17 17:29 | run_20261217_172548_frames_v3_cv5_hz1_mh_pre5x60_gbdt_f2 | 941 / 313 / 314 | 12-17 17:29 trn 455401 cancelled: the fold was already done |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 17:15 | 12-17 17:20 | 5m | Done |  | cpu | 12-17 17:25 | 12-17 17:29 | 4m | Done | 1 | sandbox | 278 | 2.91 | 3.98 | 6.65 | 83 | 10.21 | 14.60 | 20.94 | 92 | 3.48 | 4.99 | 9.04 | athena: copied |
-| frames_v3_cv5_hz1_mh_pre5x60_gbdt | f1 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:20 | 12-17 17:35 | run_20261217_173059_frames_v3_cv5_hz1_mh_pre5x60_gbdt_f1 | 940 / 314 / 314 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 17:20 | 12-17 17:24 | 3m | Done |  | cpu | 12-17 17:30 | 12-17 17:35 | 4m | Done | 1 | sandbox | 268 | 3.20 | 4.13 | 6.85 | 92 | 2.83 | 4.54 | 8.44 | 93 | 3.19 | 4.67 | 8.19 | athena: copying |
-| frames_v3_cv5_hz1_mh_pre5x60_gbdt | f3 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:20 | 12-17 17:35 | run_20261217_173100_frames_v3_cv5_hz1_mh_pre5x60_gbdt_f3 | 942 / 313 / 313 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 17:20 | 12-17 17:25 | 4m | Done |  | cpu | 12-17 17:31 | 12-17 17:35 | 4m | Done | 1 | sandbox | 285 | 2.71 | 4.14 | 7.90 | 85 | 2.81 | 2.44 | 3.27 | 83 | 4.00 | 5.78 | 10.12 | athena: copying |
-| frames_v3_cv5_hz1_mh_pre5x60_gbdt | f4 | exp/hz1-pre60-lin = 0999292 | tzag_elita | In Training | 12-17 17:08 |  |  | run_20261217_173104_frames_v3_cv5_hz1_mh_pre5x60_gbdt_f4 | 941 / 314 / 313 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:28 |  | Done |  | cpu | 12-17 17:30 | (12-17 17:47) | 5m | (12-17 17:47) | 1 | power-gpu |  | 2.83 | 3.98 | 7.13 |  | 3.08 | 4.53 | 8.64 |  |  |  |  |  |
-| frames_v3_cv5_hz1_mh_pre5x60_lin | f0 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:31 | 12-17 17:34 | run_20261217_173121_frames_v3_cv5_hz1_mh_pre5x60_lin_f0 | 940 / 314 / 314 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:24 |  | Done |  | cpu | 12-17 17:31 | 12-17 17:34 | 3m | Done | 1 | power-gpu | 260 | 3.63 | 5.01 | 8.48 | 93 | 3.41 | 6.51 | 9.49 | 100 | 3.38 | 5.12 | 9.15 | athena: queued |
-| frames_v3_cv5_hz1_mh_pre5x60_lin | f2 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:31 | 12-17 17:34 | run_20261217_173121_frames_v3_cv5_hz1_mh_pre5x60_lin_f2 | 941 / 313 / 314 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:26 |  | Done |  | cpu | 12-17 17:31 | 12-17 17:34 | 3m | Done | 1 | power-gpu | 278 | 3.30 | 4.51 | 7.62 | 83 | 10.18 | 14.19 | 19.49 | 92 | 3.43 | 4.87 | 8.78 | athena: queued |
-| frames_v3_cv5_hz1_mh_pre5x60_lin | f1 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:31 | 12-17 17:34 | run_20261217_173121_frames_v3_cv5_hz1_mh_pre5x60_lin_f1 | 940 / 314 / 314 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:26 |  | Done |  | cpu | 12-17 17:31 | 12-17 17:34 | 3m | Done | 1 | power-gpu | 268 | 3.43 | 4.53 | 7.85 | 92 | 2.75 | 4.33 | 7.87 | 93 | 3.24 | 4.69 | 8.17 | athena: queued |
-| frames_v3_cv5_hz1_mh_pre5x60_lin | f3 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Before Training | 12-17 17:08 |  |  |  | 942 / 313 / 313 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median | power-gpu | 1m |  |  |  | 12-17 17:31 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| frames_v3_cv5_hz1_mh_pre5x60_lin | f4 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Before Training | 12-17 17:08 |  |  |  | 941 / 314 / 313 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median | power-gpu | 1m |  |  |  | 12-17 17:31 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| frames_v3_cv5_hz1_mh_pre5x60_gbdt | f1 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:20 | 12-17 17:35 | run_20261217_173059_frames_v3_cv5_hz1_mh_pre5x60_gbdt_f1 | 940 / 314 / 314 | 12-17 17:34 trn 455406 cancelled: the fold was already done |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 17:20 | 12-17 17:24 | 3m | Done |  | cpu | 12-17 17:30 | 12-17 17:35 | 4m | Done | 1 | sandbox | 268 | 3.20 | 4.13 | 6.85 | 92 | 2.83 | 4.54 | 8.44 | 93 | 3.19 | 4.67 | 8.19 | athena: copied |
+| frames_v3_cv5_hz1_mh_pre5x60_gbdt | f3 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:20 | 12-17 17:35 | run_20261217_173100_frames_v3_cv5_hz1_mh_pre5x60_gbdt_f3 | 942 / 313 / 313 | 12-17 17:34 trn 455407 cancelled: the fold was already done |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 17:20 | 12-17 17:25 | 4m | Done |  | cpu | 12-17 17:31 | 12-17 17:35 | 4m | Done | 1 | sandbox | 285 | 2.71 | 4.14 | 7.90 | 85 | 2.81 | 2.44 | 3.27 | 83 | 4.00 | 5.78 | 10.12 | athena: copied |
+| frames_v3_cv5_hz1_mh_pre5x60_gbdt | f4 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:30 | 12-17 17:35 | run_20261217_173104_frames_v3_cv5_hz1_mh_pre5x60_gbdt_f4 | 941 / 314 / 313 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:28 |  | Done |  | cpu | 12-17 17:30 | 12-17 17:35 | 4m | Done | 1 | power-gpu | 268 | 2.83 | 3.98 | 7.13 | 100 | 3.08 | 4.53 | 8.64 | 85 | 3.41 | 4.56 | 7.84 | athena: copying |
+| frames_v3_cv5_hz1_mh_pre5x60_lin | f0 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:31 | 12-17 17:34 | run_20261217_173121_frames_v3_cv5_hz1_mh_pre5x60_lin_f0 | 940 / 314 / 314 | 12-17 17:34 trn 455409 cancelled: the fold was already done |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:24 |  | Done |  | cpu | 12-17 17:31 | 12-17 17:34 | 3m | Done | 1 | power-gpu | 260 | 3.63 | 5.01 | 8.48 | 93 | 3.41 | 6.51 | 9.49 | 100 | 3.38 | 5.12 | 9.15 | athena: copying |
+| frames_v3_cv5_hz1_mh_pre5x60_lin | f2 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:31 | 12-17 17:34 | run_20261217_173121_frames_v3_cv5_hz1_mh_pre5x60_lin_f2 | 941 / 313 / 314 | 12-17 17:34 trn 455410 cancelled: the fold was already done |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:26 |  | Done |  | cpu | 12-17 17:31 | 12-17 17:34 | 3m | Done | 1 | power-gpu | 278 | 3.30 | 4.51 | 7.62 | 83 | 10.18 | 14.19 | 19.49 | 92 | 3.43 | 4.87 | 8.78 | athena: queued |
+| frames_v3_cv5_hz1_mh_pre5x60_lin | f1 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:31 | 12-17 17:34 | run_20261217_173121_frames_v3_cv5_hz1_mh_pre5x60_lin_f1 | 940 / 314 / 314 | 12-17 17:34 trn 455411 cancelled: the fold was already done |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:26 |  | Done |  | cpu | 12-17 17:31 | 12-17 17:34 | 3m | Done | 1 | power-gpu | 268 | 3.43 | 4.53 | 7.85 | 92 | 2.75 | 4.33 | 7.87 | 93 | 3.24 | 4.69 | 8.17 | athena: queued |
+| frames_v3_cv5_hz1_mh_pre5x60_lin | f3 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:36 | 12-17 17:39 | run_20261217_173610_frames_v3_cv5_hz1_mh_pre5x60_lin_f3 | 942 / 313 / 313 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:31 |  | Done |  | cpu | 12-17 17:36 | 12-17 17:39 | 2m | Done | 1 | power-gpu | 285 | 2.96 | 4.67 | 9.08 | 85 | 1.47 | 1.24 | 2.64 | 83 | 3.82 | 5.51 | 9.53 | athena: queued |
+| frames_v3_cv5_hz1_mh_pre5x60_lin | f4 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:36 | 12-17 17:39 | run_20261217_173624_frames_v3_cv5_hz1_mh_pre5x60_lin_f4 | 941 / 314 / 313 |  |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:31 |  | Done |  | cpu | 12-17 17:36 | 12-17 17:39 | 3m | Done | 1 | power-gpu | 268 | 3.10 | 4.33 | 7.94 | 100 | 2.97 | 4.35 | 8.45 | 85 | 3.22 | 4.29 | 7.55 | athena: queued |
 
 ## Compute
 
@@ -1299,29 +1299,26 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | a100-public | 8 | 515/1024 | 509 | 64/64 | 0 | 0 | 0 |  |
 | athena | b200-shared | 2 | 128/256 | 128 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 128/256 | 128 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 570/1152 | 582 | 72/72 | 0 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 577/1152 | 575 | 72/72 | 0 | 0 | 0 |  |
 | athena | debug | 1 | 24/128 | 104 | 3/8 | 5 | 0 | 0 |  |
 | athena | h200-dds | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-benisty | 1 | 56/128 | 72 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-public | 1 | 55/128 | 73 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 111/256 | 145 | 16/16 | 0 | 0 | 0 |  |
+| athena | l40s-benisty | 1 | 67/128 | 61 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-public | 1 | 62/128 | 66 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 129/256 | 127 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 148/256 | 108 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 148/256 | 108 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3242/4960 | 1718 | 248/248 | 0 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3290/4960 | 1670 | 248/248 | 0 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 44/128 | 84 |  |  | 2 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3242/4960 | 1718 | 248/248 | 0 | 1 | 2 | None x1, Priority x1 |
-| tzag_elita | sandbox | 1 | 94/160 | 66 | 8/8 | 0 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3290/4960 | 1670 | 248/248 | 0 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 80/160 | 80 | 7/8 | 1 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 454000 | vscode | cpu | spot_720 | RUNNING | 6h09 | cpu-node-02 | 17:50:26 | 4c 32G |
-| tzag_elita | 454818 | viewer_8765 | cpu | spot_720 | RUNNING | 3h35 | cpu-node-02 | 2-20:24:32 | 2c 32G |
-| tzag_elita | 455408 | dcoe_frames_v3_cv5_hz1_mh_pre5x60_gbdt_f4 | power-gpu | spot_720 | RUNNING | 5m | gpu-node-24 | 7:54:59 | 12c 220000M |
-| tzag_elita | 455433 | dcoe_frames_v3_cv5_hz1_mh_pre5x60_lin_f3 | power-gpu | spot_720 | PENDING | 0m | None | 8:00:00 | 12c 220000M |
-| tzag_elita | 455434 | dcoe_frames_v3_cv5_hz1_mh_pre5x60_lin_f4 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 454000 | vscode | cpu | spot_720 | RUNNING | 6h14 | cpu-node-02 | 17:45:17 | 4c 32G |
+| tzag_elita | 454818 | viewer_8765 | cpu | spot_720 | RUNNING | 3h40 | cpu-node-02 | 2-20:19:23 | 2c 32G |
 
 ## Failures
 
@@ -1905,9 +1902,12 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 
 | Sweep | Fold | From | To | Status | Started | Took | Attempts | Error |
 |---|---|---|---|---|---|---|---|---|
-| frames_v3_cv5_hz1_mh_pre5x60_gbdt | f3 | tzag_elita | athena | copying | 12-17 17:35 | 0m | 1 |  |
-| frames_v3_cv5_hz1_mh_pre5x60_gbdt | f1 | tzag_elita | athena | copying | 12-17 17:35 | 0m | 1 |  |
-| frames_v3_cv5_hz1_mh_pre5x60_lin | f0 | tzag_elita | athena | pending |  |  | 0 |  |
+| frames_v3_cv5_hz1_mh_pre5x60_lin | f0 | tzag_elita | athena | copying | 12-17 17:40 | 0m | 1 |  |
+| frames_v3_cv5_hz1_mh_pre5x60_gbdt | f4 | tzag_elita | athena | copying | 12-17 17:40 | 0m | 1 |  |
+| frames_v3_cv5_hz1_mh_pre5x60_lin | f3 | tzag_elita | athena | pending |  |  | 0 |  |
+| frames_v3_cv5_hz1_mh_pre5x60_lin | f4 | tzag_elita | athena | pending |  |  | 0 |  |
+| frames_v3_cv5_hz1_mh_pre5x60_gbdt | f3 | tzag_elita | athena | done | 12-17 17:35 | 5m | 1 |  |
+| frames_v3_cv5_hz1_mh_pre5x60_gbdt | f1 | tzag_elita | athena | done | 12-17 17:35 | 5m | 1 |  |
 | frames_v3_cv5_hz1_mh_pre5x60_lin | f2 | tzag_elita | athena | pending |  |  | 0 |  |
 | frames_v3_cv5_hz1_mh_pre5x60_lin | f1 | tzag_elita | athena | pending |  |  | 0 |  |
 | frames_v3_cv5_hz1_mh_pre5x60_gbdt | f2 | tzag_elita | athena | done | 12-17 17:30 | 4m | 1 |  |
