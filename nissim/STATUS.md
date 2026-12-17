@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-17 19:56:01 (Israel time)
+# DCOE sweeps -- status at 2026-12-17 20:06:06 (Israel time)
 
 Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The queue: `sweeps_nissim.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 104.9 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -331,18 +331,17 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | compute-gpu | 31 | 3268/4960 | 1692 | 232/248 | 16 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 76/128 | 52 |  |  | 2 | 1 | Priority x1 |
-| tzag_elita | power-gpu | 31 | 3268/4960 | 1692 | 232/248 | 16 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 68/160 | 92 | 4/8 | 4 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3192/4960 | 1768 | 245/248 | 3 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 84/128 | 44 |  |  | 2 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3192/4960 | 1768 | 245/248 | 3 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 84/160 | 76 | 6/8 | 2 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 11h02 | cpu-node-02 | 2-12:57:32 | 2c 2G |
-| tzag_elita | 455782 | sched_dry | cpu | spot_720 | RUNNING | 8m | cpu-node-01 | 31:32 | 2c 4G |
-| tzag_elita | 455766 | dcoe_check.sh | cpu | spot_720 | PENDING | 20m | Priority | 1:00:00 | 4c 128G |
+| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 11h12 | cpu-node-02 | 2-12:47:28 | 2c 2G |
+| tzag_elita | 455782 | sched_dry | cpu | spot_720 | RUNNING | 18m | cpu-node-01 | 21:28 | 2c 4G |
 
 ## Failures
 
