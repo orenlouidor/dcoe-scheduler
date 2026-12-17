@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-17 18:48:45 (Israel time)
+# DCOE sweeps -- status at 2026-12-17 18:52:54 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 105.5 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1291,16 +1291,16 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | frames_v3_cv5_hz1_mh_pre5x60_lin | f1 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:31 | 12-17 17:34 | run_20261217_173121_frames_v3_cv5_hz1_mh_pre5x60_lin_f1 | 940 / 314 / 314 | 12-17 17:34 trn 455411 cancelled: the fold was already done |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:26 |  | Done |  | cpu | 12-17 17:31 | 12-17 17:34 | 3m | Done | 1 | power-gpu | 268 | 3.43 | 4.53 | 7.85 | 92 | 2.75 | 4.33 | 7.87 | 93 | 3.24 | 4.69 | 8.17 | athena: copied |
 | frames_v3_cv5_hz1_mh_pre5x60_lin | f3 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:36 | 12-17 17:39 | run_20261217_173610_frames_v3_cv5_hz1_mh_pre5x60_lin_f3 | 942 / 313 / 313 | 12-17 17:39 trn 455433 cancelled: the fold was already done |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:31 |  | Done |  | cpu | 12-17 17:36 | 12-17 17:39 | 2m | Done | 1 | power-gpu | 285 | 2.96 | 4.67 | 9.08 | 85 | 1.47 | 1.24 | 2.64 | 83 | 3.82 | 5.51 | 9.53 | athena: copied |
 | frames_v3_cv5_hz1_mh_pre5x60_lin | f4 | exp/hz1-pre60-lin = 0999292 | tzag_elita | Done | 12-17 17:08 | 12-17 17:36 | 12-17 17:39 | run_20261217_173624_frames_v3_cv5_hz1_mh_pre5x60_lin_f4 | 941 / 314 / 313 | 12-17 17:39 trn 455434 cancelled: the fold was already done |  | tabular | mcvp,hr | v3 |  | 60 | 0 | mcvp,hr | 300 | -300 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-17 17:31 |  | Done |  | cpu | 12-17 17:36 | 12-17 17:39 | 3m | Done | 1 | power-gpu | 268 | 3.10 | 4.33 | 7.94 | 100 | 2.97 | 4.35 | 8.45 | 85 | 3.22 | 4.29 | 7.55 | athena: copied |
-| joint_csru_hz1_mh_pre60_lin | f0 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | In Curation | 12-17 18:46 | 12-17 18:48 |  |  | 503 / 160 / 165 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 18:48 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| joint_csru_hz1_mh_pre60_lin | f2 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | In Curation | 12-17 18:46 | 12-17 18:48 |  |  | 524 / 157 / 147 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 18:48 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| joint_csru_hz1_mh_pre60_lin | f1 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | Before Curation | 12-17 18:46 |  |  |  | 521 / 147 / 160 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median | cpu | 2m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| joint_csru_hz1_mh_pre60_lin | f3 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | Before Curation | 12-17 18:46 |  |  |  | 510 / 160 / 157 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median | cpu | 2m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| joint_csru_hz1_mh_pre60_lin | f4 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | Before Curation | 12-17 18:46 |  |  |  | 503 / 165 / 160 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median | cpu | 2m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_csru_hz1_mh_pre60_lin | f0 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | In Curation | 12-17 18:46 | 12-17 18:48 |  |  | 348 / 121 / 126 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 18:48 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_csru_hz1_mh_pre60_lin | f2 | exp/hz1-pre60-lin = 9647c37 |  | Before Curation | 12-17 18:46 |  |  |  | 369 / 118 / 108 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_csru_hz1_mh_pre60_lin | f1 | exp/hz1-pre60-lin = 9647c37 |  | Before Curation | 12-17 18:46 |  |  |  | 366 / 108 / 121 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_csru_hz1_mh_pre60_lin | f3 | exp/hz1-pre60-lin = 9647c37 |  | Before Curation | 12-17 18:46 |  |  |  | 355 / 122 / 118 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| mimic_csru_hz1_mh_pre60_lin | f4 | exp/hz1-pre60-lin = 9647c37 |  | Before Curation | 12-17 18:46 |  |  |  | 347 / 126 / 122 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| joint_csru_hz1_mh_pre60_lin | f0 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | Before Training | 12-17 18:46 |  |  |  | 503 / 160 / 165 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median | power-gpu | 1m |  |  |  | 12-17 18:51 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| joint_csru_hz1_mh_pre60_lin | f2 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | Before Training | 12-17 18:46 |  |  |  | 524 / 157 / 147 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median | power-gpu | 1m |  |  |  | 12-17 18:51 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| joint_csru_hz1_mh_pre60_lin | f1 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | In Curation | 12-17 18:46 | 12-17 18:51 |  |  | 521 / 147 / 160 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 18:51 | (12-17 18:56) | 1m | (12-17 18:56) | train 0/521; validation 147/147 (100%); test 0/160 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| joint_csru_hz1_mh_pre60_lin | f3 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | In Curation | 12-17 18:46 | 12-17 18:51 |  |  | 510 / 160 / 157 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 18:51 | (12-17 18:57) | 1m | (12-17 18:57) | train 0/510; validation 54/160 (34%); test 0/157 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| joint_csru_hz1_mh_pre60_lin | f4 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | Before Curation | 12-17 18:46 |  |  |  | 503 / 165 / 160 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median | cpu | 4m |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_csru_hz1_mh_pre60_lin | f0 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | Before Training | 12-17 18:46 |  |  |  | 348 / 121 / 126 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median | power-gpu | 1m |  |  |  | 12-17 18:50 |  | Done |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_csru_hz1_mh_pre60_lin | f2 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | In Curation | 12-17 18:46 | 12-17 18:52 |  |  | 369 / 118 / 108 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  |  | 12-17 18:52 |  | 0m |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_csru_hz1_mh_pre60_lin | f1 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | Before Curation | 12-17 18:46 |  |  |  | 366 / 108 / 121 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_csru_hz1_mh_pre60_lin | f3 | exp/hz1-pre60-lin = 9647c37 | tzag_elita | Before Curation | 12-17 18:46 |  |  |  | 355 / 122 / 118 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median | cpu | 1m |  |  |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| mimic_csru_hz1_mh_pre60_lin | f4 | exp/hz1-pre60-lin = 9647c37 |  | Before Curation | 12-17 18:46 |  |  |  | 347 / 126 / 122 |  |  | tabular | mcvp,hr | mimic_csru_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | joint_cc_hz1_mh_pre60_lin | f0 | exp/hz1-pre60-lin = 9647c37 |  | Before Curation | 12-17 18:46 |  |  |  | 695 / 224 / 235 |  |  | tabular | mcvp,hr | mimic_cc_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | joint_cc_hz1_mh_pre60_lin | f2 | exp/hz1-pre60-lin = 9647c37 |  | Before Curation | 12-17 18:46 |  |  |  | 721 / 216 / 217 |  |  | tabular | mcvp,hr | mimic_cc_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  | waits for its turn |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | joint_cc_hz1_mh_pre60_lin | f1 | exp/hz1-pre60-lin = 9647c37 |  | Before Curation | 12-17 18:46 |  |  |  | 713 / 217 / 224 |  |  | tabular | mcvp,hr | mimic_cc_v2 |  | 60 | 0 | mcvp,hr | 60 | -60 |  | pap | 30 | 10 | median |  |  |  | waits for a neighbour fold |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1326,35 +1326,38 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 480/1024 | 544 | 64/64 | 0 | 0 | 0 |  |
+| athena | a100-public | 8 | 470/1024 | 554 | 63/64 | 1 | 0 | 0 |  |
 | athena | b200-shared | 2 | 128/256 | 128 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 128/256 | 128 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 539/1152 | 613 | 72/72 | 0 | 0 | 0 |  |
-| athena | debug | 1 | 32/128 | 96 | 4/8 | 4 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 529/1152 | 623 | 71/72 | 1 | 0 | 0 |  |
+| athena | debug | 1 | 36/128 | 92 | 4/8 | 4 | 0 | 0 |  |
 | athena | h200-dds | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 64/128 | 64 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-benisty | 1 | 60/128 | 68 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-benisty | 1 | 49/128 | 79 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-public | 1 | 59/128 | 69 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 119/256 | 137 | 16/16 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 108/256 | 148 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 148/256 | 108 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 148/256 | 108 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3056/4960 | 1904 | 232/248 | 16 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 44/128 | 84 |  |  | 5 | 3 | Dependency x3 |
-| tzag_elita | power-gpu | 31 | 3056/4960 | 1904 | 232/248 | 16 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 56/160 | 104 | 5/8 | 3 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3078/4960 | 1882 | 234/248 | 14 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 60/128 | 68 |  |  | 5 | 3 | Dependency x3 |
+| tzag_elita | power-gpu | 31 | 3078/4960 | 1882 | 234/248 | 14 | 0 | 3 | Priority x3 |
+| tzag_elita | sandbox | 1 | 40/160 | 120 | 5/8 | 3 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 454000 | vscode | cpu | spot_720 | RUNNING | 7h22 | cpu-node-02 | 16:37:28 | 4c 32G |
-| tzag_elita | 455593 | viewer_8765 | cpu | spot_720 | RUNNING | 5m | cpu-node-02 | 2-23:54:05 | 2c 32G |
-| tzag_elita | 455608 | cur_joint_csru_hz1_mh_pre60_lin_f2 | cpu | spot_720 | RUNNING | 0m | cpu-node-01 | 7:59:27 | 8c 48G |
-| tzag_elita | 455607 | cur_joint_csru_hz1_mh_pre60_lin_f0 | cpu | spot_720 | RUNNING | 0m | cpu-node-01 | 7:59:26 | 8c 48G |
-| tzag_elita | 455612 | cur_mimic_csru_hz1_mh_pre60_lin_f0 | cpu | spot_720 | RUNNING | 0m | cpu-node-01 | 7:59:36 | 8c 48G |
-| tzag_elita | 455609 | cur_joint_csru_hz1_mh_pre60_lin_f1 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 455611 | cur_joint_csru_hz1_mh_pre60_lin_f4 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
-| tzag_elita | 455610 | cur_joint_csru_hz1_mh_pre60_lin_f3 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 454000 | vscode | cpu | spot_720 | RUNNING | 7h26 | cpu-node-02 | 16:33:20 | 4c 32G |
+| tzag_elita | 455593 | viewer_8765 | cpu | spot_720 | RUNNING | 10m | cpu-node-02 | 2-23:49:57 | 2c 32G |
+| tzag_elita | 455609 | cur_joint_csru_hz1_mh_pre60_lin_f1 | cpu | spot_720 | RUNNING | 1m | cpu-node-01 | 7:58:11 | 8c 48G |
+| tzag_elita | 455610 | cur_joint_csru_hz1_mh_pre60_lin_f3 | cpu | spot_720 | RUNNING | 1m | cpu-node-01 | 7:58:11 | 8c 48G |
+| tzag_elita | 455621 | cur_mimic_csru_hz1_mh_pre60_lin_f2 | cpu | spot_720 | RUNNING | 0m | cpu-node-01 | 8:00:00 | 8c 48G |
+| tzag_elita | 455611 | cur_joint_csru_hz1_mh_pre60_lin_f4 | cpu | spot_720 | PENDING | 4m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 455623 | cur_mimic_csru_hz1_mh_pre60_lin_f3 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 455622 | cur_mimic_csru_hz1_mh_pre60_lin_f1 | cpu | spot_720 | PENDING | 0m | Dependency | 8:00:00 | 8c 48G |
+| tzag_elita | 455619 | dcoe_joint_csru_hz1_mh_pre60_lin_f2 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 455618 | dcoe_joint_csru_hz1_mh_pre60_lin_f0 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
+| tzag_elita | 455620 | dcoe_mimic_csru_hz1_mh_pre60_lin_f0 | power-gpu | spot_720 | PENDING | 0m | Priority | 8:00:00 | 12c 220000M |
 
 ## Failures
 
