@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 17:40:56",
+ "generated": "2026-12-17 17:45:47",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -73067,7 +73067,7 @@
    "3.41",
    "4.56",
    "7.84",
-   "athena: copying"
+   "athena: copying (4 min)"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_lin",
@@ -73124,7 +73124,7 @@
    "3.38",
    "5.12",
    "9.15",
-   "athena: copying"
+   "athena: copying (4 min)"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_lin",
@@ -73251,7 +73251,7 @@
    "12-17 17:39",
    "run_20261217_173610_frames_v3_cv5_hz1_mh_pre5x60_lin_f3",
    "942 / 313 / 313",
-   "",
+   "12-17 17:39 trn 455433 cancelled: the fold was already done",
    "",
    "tabular",
    "mcvp,hr",
@@ -73308,7 +73308,7 @@
    "12-17 17:39",
    "run_20261217_173624_frames_v3_cv5_hz1_mh_pre5x60_lin_f4",
    "941 / 314 / 313",
-   "",
+   "12-17 17:39 trn 455434 cancelled: the fold was already done",
    "",
    "tabular",
    "mcvp,hr",
@@ -74804,8 +74804,8 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "3290/4960",
-    "1670",
+    "3278/4960",
+    "1682",
     "248/248",
     "0",
     "0",
@@ -74828,8 +74828,8 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "3290/4960",
-    "1670",
+    "3278/4960",
+    "1682",
     "248/248",
     "0",
     "0",
@@ -74871,9 +74871,9 @@
     "cpu",
     "spot_720",
     "RUNNING",
-    "6h14",
+    "6h19",
     "cpu-node-02",
-    "17:45:17",
+    "17:40:26",
     "4c 32G"
    ],
    [
@@ -74883,9 +74883,9 @@
     "cpu",
     "spot_720",
     "RUNNING",
-    "3h40",
+    "3h45",
     "cpu-node-02",
-    "2-20:19:23",
+    "2-20:14:32",
     "2c 32G"
    ]
   ]
@@ -74910,7 +74910,7 @@
     "athena",
     "copying",
     "12-17 17:40",
-    "0m",
+    "4m",
     "1",
     ""
    ],
@@ -74921,7 +74921,7 @@
     "athena",
     "copying",
     "12-17 17:40",
-    "0m",
+    "4m",
     "1",
     ""
    ],
