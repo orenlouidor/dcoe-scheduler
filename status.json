@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 17:50:45",
+ "generated": "2026-12-17 17:56:11",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -73181,7 +73181,7 @@
    "3.43",
    "4.87",
    "8.78",
-   "athena: copying"
+   "athena: copied"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_lin",
@@ -73238,7 +73238,7 @@
    "3.24",
    "4.69",
    "8.17",
-   "athena: copying"
+   "athena: copied"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_lin",
@@ -73295,7 +73295,7 @@
    "3.82",
    "5.51",
    "9.53",
-   "athena: queued"
+   "athena: copying"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_lin",
@@ -73352,7 +73352,7 @@
    "3.22",
    "4.29",
    "7.55",
-   "athena: queued"
+   "athena: copying"
   ]
  ],
  "heat": [
@@ -74708,10 +74708,10 @@
     "athena",
     "debug",
     "1",
-    "16/128",
-    "112",
-    "2/8",
-    "6",
+    "24/128",
+    "104",
+    "3/8",
+    "5",
     "0",
     "0",
     ""
@@ -74804,8 +74804,8 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "3268/4960",
-    "1692",
+    "3272/4960",
+    "1688",
     "248/248",
     "0",
     "0",
@@ -74828,8 +74828,8 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "3268/4960",
-    "1692",
+    "3272/4960",
+    "1688",
     "248/248",
     "0",
     "0",
@@ -74871,9 +74871,9 @@
     "cpu",
     "spot_720",
     "RUNNING",
-    "6h24",
+    "6h29",
     "cpu-node-02",
-    "17:35:28",
+    "17:30:02",
     "4c 32G"
    ],
    [
@@ -74883,9 +74883,9 @@
     "cpu",
     "spot_720",
     "RUNNING",
-    "3h50",
+    "3h55",
     "cpu-node-02",
-    "2-20:09:34",
+    "2-20:04:08",
     "2c 32G"
    ]
   ]
@@ -74905,12 +74905,34 @@
   "rows": [
    [
     "frames_v3_cv5_hz1_mh_pre5x60_lin",
-    "f1",
+    "f4",
     "tzag_elita",
     "athena",
     "copying",
-    "12-17 17:50",
+    "12-17 17:56",
     "0m",
+    "1",
+    ""
+   ],
+   [
+    "frames_v3_cv5_hz1_mh_pre5x60_lin",
+    "f3",
+    "tzag_elita",
+    "athena",
+    "copying",
+    "12-17 17:56",
+    "0m",
+    "1",
+    ""
+   ],
+   [
+    "frames_v3_cv5_hz1_mh_pre5x60_lin",
+    "f1",
+    "tzag_elita",
+    "athena",
+    "done",
+    "12-17 17:50",
+    "5m",
     "1",
     ""
    ],
@@ -74919,9 +74941,9 @@
     "f2",
     "tzag_elita",
     "athena",
-    "copying",
+    "done",
     "12-17 17:50",
-    "0m",
+    "5m",
     "1",
     ""
    ],
@@ -74945,28 +74967,6 @@
     "12-17 17:40",
     "9m",
     "1",
-    ""
-   ],
-   [
-    "frames_v3_cv5_hz1_mh_pre5x60_lin",
-    "f3",
-    "tzag_elita",
-    "athena",
-    "pending",
-    "",
-    "",
-    "0",
-    ""
-   ],
-   [
-    "frames_v3_cv5_hz1_mh_pre5x60_lin",
-    "f4",
-    "tzag_elita",
-    "athena",
-    "pending",
-    "",
-    "",
-    "0",
     ""
    ],
    [
