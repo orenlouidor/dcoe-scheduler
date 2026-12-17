@@ -268,3 +268,9 @@ xfer_co_mover2mimic @ mover/pipeline     # CO transfer: trained on MOVER, tested
 frames_v3_cv5_hz1_mh_pre60_lin @ exp/hz1-pre60-lin   # 2026-12-17 (Oren): median mCVP + median HR of the 60 s before the label frame, linear regression; MIMIC v3, PAPcv5
 frames_v3_cv5_hz1_mh_pre5x60_gbdt @ exp/hz1-pre60-lin   # 2026-12-17 (Oren): five one-minute medians of mCVP and of HR (the 300 s before the label frame), boosted trees; MIMIC v3, PAPcv5
 frames_v3_cv5_hz1_mh_pre5x60_lin @ exp/hz1-pre60-lin    # idem, linear regression on the same ten numbers (shares the curation)
+joint_csru_hz1_mh_pre60_lin @ exp/hz1-pre60-lin   # 2026-12-17 (Oren): the pre60 linear recipe (median mCVP + median HR of the 60 s before the label) on MOVER/Joint/mimic_csru_v2, MIMIC CSRU + MOVER (JOINTcv5)
+mimic_csru_hz1_mh_pre60_lin @ exp/hz1-pre60-lin   # idem, the MIMIC part alone (MIMICcccv5 of the same directory): the paired control
+joint_cc_hz1_mh_pre60_lin @ exp/hz1-pre60-lin     # idem on mimic_cc_v2: MIMIC CCU + CSRU + MOVER
+mimic_cc_hz1_mh_pre60_lin @ exp/hz1-pre60-lin     # idem, the MIMIC part alone
+joint_all_hz1_mh_pre60_lin @ exp/hz1-pre60-lin    # idem on mimic_all_v2: MIMIC all five units + MOVER
+mimic_all_hz1_mh_pre60_lin @ exp/hz1-pre60-lin    # idem, the MIMIC part alone
