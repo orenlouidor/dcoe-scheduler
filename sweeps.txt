@@ -266,3 +266,5 @@ moverco_ref @ mover/pipeline             # MOVER CO (verified) alone, same recip
 xfer_co_mimic2mover @ mover/pipeline     # CO transfer: trained on MIMIC, tested on MOVER
 xfer_co_mover2mimic @ mover/pipeline     # CO transfer: trained on MOVER, tested on MIMIC
 frames_v3_cv5_hz1_mh_pre60_lin @ exp/hz1-pre60-lin   # 2026-12-17 (Oren): median mCVP + median HR of the 60 s before the label frame, linear regression; MIMIC v3, PAPcv5
+frames_v3_cv5_hz1_mh_pre5x60_gbdt @ exp/hz1-pre60-lin   # 2026-12-17 (Oren): five one-minute medians of mCVP and of HR (the 300 s before the label frame), boosted trees; MIMIC v3, PAPcv5
+frames_v3_cv5_hz1_mh_pre5x60_lin @ exp/hz1-pre60-lin    # idem, linear regression on the same ten numbers (shares the curation)
