@@ -265,3 +265,4 @@ joint_co_ref @ mover/pipeline            # MIMIC CO + MOVER CO (verified) togeth
 moverco_ref @ mover/pipeline             # MOVER CO (verified) alone, same recipe and data (the joint's MOVER-side control)
 xfer_co_mimic2mover @ mover/pipeline     # CO transfer: trained on MIMIC, tested on MOVER
 xfer_co_mover2mimic @ mover/pipeline     # CO transfer: trained on MOVER, tested on MIMIC
+frames_v3_cv5_hz1_mh_pre60_lin @ exp/hz1-pre60-lin   # 2026-12-17 (Oren): median mCVP + median HR of the 60 s before the label frame, linear regression; MIMIC v3, PAPcv5
