@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-17 03:08:59 (Israel time)
+# DCOE sweeps -- status at 2026-12-17 03:18:58 (Israel time)
 
 Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The queue: `sweeps_nissim.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 104.9 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -323,25 +323,24 @@ Clusters: tzag_elita. Updated every 10 minutes by scripts/exec/scheduler.py. The
 | wco_x_vdb2mover | f4 | mover/pipeline = a479ca2 | tzag_elita | Before Training | 12-16 19:57 |  |  |  | 48 / 12 / 13 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | co_wave_v1 | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-17 02:39 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | wco_x_mover2vdb | f0 | mover/pipeline = a479ca2 | tzag_elita | Before Training | 12-16 19:57 |  |  |  | 52 / 9 / 12 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | co_wave_v1 | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-17 02:39 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | wco_x_mover2vdb | f2 | mover/pipeline = a479ca2 | tzag_elita | Before Training | 12-16 19:57 |  |  |  | 50 / 16 / 12 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | co_wave_v1 | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-17 02:39 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| wco_x_mover2vdb | f1 | mover/pipeline = a479ca2 | tzag_elita | Done | 12-16 19:57 |  |  | run_20261217_025941_wco_x_mover2vdb_f1 | 55 / 14 / 12 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | co_wave_v1 | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-17 02:49 |  | Done |  | cpu |  |  |  | Done |  | power-gpu | 51 |  |  |  | 14 |  |  |  | 12 |  |  |  |  |
-| wco_x_mover2vdb | f3 | mover/pipeline = a479ca2 | tzag_elita | Before Training | 12-16 19:57 |  |  |  | 48 / 13 / 12 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | co_wave_v1 | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median | power-gpu | 10m |  | None |  | 12-17 02:49 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| wco_x_mover2vdb | f4 | mover/pipeline = a479ca2 | tzag_elita | Done | 12-16 19:57 |  |  | run_20261217_025944_wco_x_mover2vdb_f4 | 51 / 12 / 11 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | co_wave_v1 | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-17 02:49 |  | Done |  | cpu |  |  |  | Done |  | power-gpu | 47 |  |  |  | 11 |  |  |  | 11 |  |  |  |  |
+| wco_x_mover2vdb | f1 | mover/pipeline = a479ca2 | tzag_elita | Before Training | 12-16 19:57 |  |  |  | 55 / 14 / 12 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | co_wave_v1 | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-17 02:49 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| wco_x_mover2vdb | f3 | mover/pipeline = a479ca2 | tzag_elita | Done | 12-16 19:57 |  |  | run_20261217_025944_wco_x_mover2vdb_f3 | 48 / 13 / 12 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | co_wave_v1 | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-17 02:49 |  | Done |  | cpu |  |  |  | Done |  | power-gpu | 45 |  |  |  | 12 |  |  |  | 12 |  |  |  |  |
+| wco_x_mover2vdb | f4 | mover/pipeline = a479ca2 | tzag_elita | Before Training | 12-16 19:57 |  |  |  | 51 / 12 / 11 |  |  | rocket | abp,ecg,hr,map,sbp,dbp,spo2,mcvp | co_wave_v1 | abp,ecg | 8 | 22 | hr,map,sbp,dbp,spo2,mcvp | 1800 | -1770 | age,gender,weight,height | co | 30 | 30 | median |  |  |  |  |  | 12-17 02:49 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ## Compute
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | compute-gpu | 31 | 3910/4960 | 1050 | 220/248 | 22 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3870/4960 | 1090 | 214/248 | 33 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 40/128 | 88 |  |  | 1 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3910/4960 | 1050 | 220/248 | 22 | 0 | 1 |  |
+| tzag_elita | power-gpu | 31 | 3870/4960 | 1090 | 214/248 | 33 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 2/160 | 158 | 0/8 | 8 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 48h30 | cpu-node-02 | 23:29:54 | 2c 2G |
-| tzag_elita | 453143 | dcoe_wco_x_mover2vdb_f3 | power-gpu | spot_720 | COMPLETING | 10m | gpu-node-10 | 7:58:27 | 12c 220000M |
+| tzag_elita | 441869 | scheduler | cpu | spot_720 | RUNNING | 48h40 | cpu-node-02 | 23:19:55 | 2c 2G |
 
 ## Failures
 
