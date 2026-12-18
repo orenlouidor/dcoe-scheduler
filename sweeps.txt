@@ -274,3 +274,6 @@ joint_cc_hz1_mh_pre60_lin @ exp/hz1-pre60-lin     # idem on mimic_cc_v2: MIMIC C
 mimic_cc_hz1_mh_pre60_lin @ exp/hz1-pre60-lin     # idem, the MIMIC part alone
 joint_all_hz1_mh_pre60_lin @ exp/hz1-pre60-lin    # idem on mimic_all_v2: MIMIC all five units + MOVER
 mimic_all_hz1_mh_pre60_lin @ exp/hz1-pre60-lin    # idem, the MIMIC part alone
+mimic_csru_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/hz1-pre60-lin   # 2026-12-18 (Oren): the cardiac cond4 ppvwave wd3 loglabel recipe with 30 min of mCVP/HR and no cond_afib, on the MIMIC CSRU patients of mimic_csru_hz1_mh_pre60_lin (MIMICcccv5 lists)
+mimic_cc_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/hz1-pre60-lin     # idem, MIMIC CCU + CSRU
+mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/hz1-pre60-lin    # idem, MIMIC all five units
