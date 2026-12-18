@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-18 21:37:46 (Israel time)
+# DCOE sweeps -- status at 2026-12-18 21:42:49 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1348,22 +1348,22 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | debug | 1 | 0/128 | 128 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 69/128 | 59 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 69/128 | 59 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-benisty | 1 | 11/128 | 117 | 5/8 | 3 | 0 | 0 |  |
+| athena | l40s-benisty | 1 | 3/128 | 125 | 4/8 | 4 | 0 | 0 |  |
 | athena | l40s-public | 1 | 31/128 | 97 | 3/8 | 5 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 42/256 | 214 | 8/16 | 8 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 34/256 | 222 | 7/16 | 9 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 164/256 | 92 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 164/256 | 92 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3472/4960 | 1488 | 235/248 | 13 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3208/4960 | 1752 | 221/248 | 27 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 94/128 | 34 |  |  | 0 | 2 | Resources x2 |
-| tzag_elita | power-gpu | 31 | 3472/4960 | 1488 | 235/248 | 13 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3208/4960 | 1752 | 221/248 | 27 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 24/160 | 136 | 2/8 | 6 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 455593 | viewer_8765 | cpu | spot_720 | PENDING | 8h28 | Resources | 3-00:00:00 | 2c 32G |
-| tzag_elita | 454000 | vscode | cpu | spot_720 | PENDING | 2h37 | Resources | 1-00:00:00 | 4c 32G |
+| tzag_elita | 455593 | viewer_8765 | cpu | spot_720 | PENDING | 8h33 | Resources | 3-00:00:00 | 2c 32G |
+| tzag_elita | 454000 | vscode | cpu | spot_720 | PENDING | 2h42 | Resources | 1-00:00:00 | 4c 32G |
 
 ## Failures
 
