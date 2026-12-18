@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 15:56:38",
+ "generated": "2026-12-18 16:01:50",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -75873,7 +75873,7 @@
    "12-18 15:55",
    "run_20261218_154255_mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel_f4",
    "662 / 232 / 223",
-   "",
+   "12-18 15:55 trn 458088 cancelled: the fold was already done",
    "",
    "rocket",
    "cvp,ecg,mcvp,hr",
@@ -75917,7 +75917,7 @@
    "2.83",
    "3.86",
    "6.79",
-   "athena: copying"
+   "athena: copied"
   ]
  ],
  "heat": [
@@ -77450,10 +77450,10 @@
     "tzag_elita",
     "sandbox",
     "1",
-    "50/160",
-    "110",
-    "5/8",
-    "3",
+    "30/160",
+    "130",
+    "3/8",
+    "5",
     "0",
     "0",
     ""
@@ -77481,9 +77481,9 @@
     "cpu",
     "spot_720",
     "RUNNING",
-    "1h11",
+    "1h16",
     "cpu-node-01",
-    "22:48:24",
+    "22:43:12",
     "4c 32G"
    ],
    [
@@ -77493,7 +77493,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "2h47",
+    "2h52",
     "Resources",
     "3-00:00:00",
     "2c 32G"
@@ -77518,9 +77518,9 @@
     "f4",
     "tzag_elita",
     "athena",
-    "copying",
+    "done",
     "12-18 15:56",
-    "0m",
+    "5m",
     "1",
     ""
    ],
