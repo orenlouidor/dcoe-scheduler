@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-19 23:23:31 (Israel time)
+# DCOE sweeps -- status at 2026-12-19 23:28:33 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1344,26 +1344,26 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | a100-public | 8 | 595/1024 | 429 | 64/64 | 0 | 0 | 0 |  |
 | athena | b200-shared | 2 | 240/256 | 16 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 240/256 | 16 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 682/1152 | 470 | 71/72 | 1 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 690/1152 | 462 | 72/72 | 0 | 0 | 0 |  |
 | athena | debug | 1 | 16/128 | 112 | 1/8 | 7 | 0 | 0 |  |
 | athena | h200-dds | 1 | 69/128 | 59 | 7/8 | 1 | 0 | 0 |  |
 | athena | h200-shared | 1 | 69/128 | 59 | 7/8 | 1 | 0 | 0 |  |
 | athena | l40s-benisty | 1 | 26/128 | 102 | 6/8 | 2 | 0 | 0 |  |
-| athena | l40s-public | 1 | 87/128 | 41 | 7/8 | 1 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 113/256 | 143 | 13/16 | 3 | 0 | 0 |  |
+| athena | l40s-public | 1 | 95/128 | 33 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 121/256 | 135 | 14/16 | 2 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 150/256 | 106 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 150/256 | 106 | 16/16 | 0 | 0 | 0 |  |
 | tzag_elita | compute-gpu | 31 | 3138/4960 | 1822 | 223/248 | 25 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 80/128 | 48 |  |  | 1 | 1 | Priority x1 |
 | tzag_elita | power-gpu | 31 | 3138/4960 | 1822 | 223/248 | 25 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 74/160 | 86 | 8/8 | 0 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 50/160 | 110 | 6/8 | 0 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 454000 | vscode | cpu | spot_720 | RUNNING | 3h29 | cpu-node-01 | 20:30:44 | 4c 32G |
-| tzag_elita | 455593 | viewer_8765 | cpu | spot_720 | PENDING | 18h41 | Priority | 3-00:00:00 | 2c 32G |
+| tzag_elita | 454000 | vscode | cpu | spot_720 | RUNNING | 3h34 | cpu-node-01 | 20:25:42 | 4c 32G |
+| tzag_elita | 455593 | viewer_8765 | cpu | spot_720 | PENDING | 18h46 | Priority | 3-00:00:00 | 2c 32G |
 
 ## Failures
 
