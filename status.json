@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 19:28:16",
+ "generated": "2026-12-19 19:33:24",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -77414,8 +77414,8 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "4014/4960",
-    "946",
+    "3998/4960",
+    "962",
     "247/248",
     "1",
     "0",
@@ -77430,16 +77430,16 @@
     "34",
     "",
     "",
-    "1",
-    "1",
-    "ReqNodeNotAvail, May be reserved for other job x1"
+    "0",
+    "2",
+    "Priority x1, Resources x1"
    ],
    [
     "tzag_elita",
     "power-gpu",
     "31",
-    "4014/4960",
-    "946",
+    "3998/4960",
+    "962",
     "247/248",
     "1",
     "0",
@@ -77450,10 +77450,10 @@
     "tzag_elita",
     "sandbox",
     "1",
-    "52/160",
-    "108",
-    "4/8",
-    "4",
+    "36/160",
+    "124",
+    "3/8",
+    "5",
     "0",
     "0",
     ""
@@ -77476,27 +77476,27 @@
   "rows": [
    [
     "tzag_elita",
-    "454000",
-    "vscode",
-    "cpu",
-    "spot_720",
-    "RUNNING",
-    "13h58",
-    "cpu-node-02",
-    "10:02:00",
-    "4c 32G"
-   ],
-   [
-    "tzag_elita",
     "455593",
     "viewer_8765",
     "cpu",
     "spot_720",
     "PENDING",
-    "14h46",
-    "ReqNodeNotAvail, May be reserved for other job",
+    "14h51",
+    "Resources",
     "3-00:00:00",
     "2c 32G"
+   ],
+   [
+    "tzag_elita",
+    "454000",
+    "vscode",
+    "cpu",
+    "spot_720",
+    "PENDING",
+    "3m",
+    "Priority",
+    "1-00:00:00",
+    "4c 32G"
    ]
   ]
  },
