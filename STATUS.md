@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-19 18:27:54 (Israel time)
+# DCOE sweeps -- status at 2026-12-19 18:32:55 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1341,10 +1341,10 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 595/1024 | 429 | 64/64 | 0 | 0 | 0 |  |
+| athena | a100-public | 8 | 549/1024 | 475 | 63/64 | 1 | 0 | 0 |  |
 | athena | b200-shared | 2 | 240/256 | 16 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 240/256 | 16 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 642/1152 | 510 | 72/72 | 0 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 596/1152 | 556 | 71/72 | 1 | 0 | 0 |  |
 | athena | debug | 1 | 4/128 | 124 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 77/128 | 51 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 77/128 | 51 | 8/8 | 0 | 0 | 0 |  |
@@ -1353,17 +1353,17 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 68/256 | 188 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 110/256 | 146 | 13/16 | 3 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 110/256 | 146 | 13/16 | 3 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3450/4960 | 1510 | 218/248 | 30 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 108/128 | 20 |  |  | 1 | 1 | ReqNodeNotAvail, May be reserved for other job x1 |
-| tzag_elita | power-gpu | 31 | 3450/4960 | 1510 | 218/248 | 30 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3414/4960 | 1546 | 216/248 | 32 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 104/128 | 24 |  |  | 1 | 1 | ReqNodeNotAvail, May be reserved for other job x1 |
+| tzag_elita | power-gpu | 31 | 3414/4960 | 1546 | 216/248 | 32 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 26/160 | 134 | 2/8 | 6 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 454000 | vscode | cpu | spot_720 | RUNNING | 12h57 | cpu-node-02 | 11:02:22 | 4c 32G |
-| tzag_elita | 455593 | viewer_8765 | cpu | spot_720 | PENDING | 13h45 | ReqNodeNotAvail, May be reserved for other job | 3-00:00:00 | 2c 32G |
+| tzag_elita | 454000 | vscode | cpu | spot_720 | RUNNING | 13h02 | cpu-node-02 | 10:57:21 | 4c 32G |
+| tzag_elita | 455593 | viewer_8765 | cpu | spot_720 | PENDING | 13h50 | ReqNodeNotAvail, May be reserved for other job | 3-00:00:00 | 2c 32G |
 
 ## Failures
 
