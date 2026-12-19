@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-19 19:08:09 (Israel time)
+# DCOE sweeps -- status at 2026-12-19 19:14:19 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1351,19 +1351,19 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | l40s-benisty | 1 | 21/128 | 107 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-public | 1 | 46/128 | 82 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-shared | 2 | 67/256 | 189 | 16/16 | 0 | 0 | 0 |  |
-| athena | rtx6k-shared | 2 | 118/256 | 138 | 14/16 | 2 | 0 | 0 |  |
-| athena | rtx6k-shocher | 2 | 118/256 | 138 | 14/16 | 2 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3986/4960 | 974 | 248/248 | 0 | 0 | 0 |  |
+| athena | rtx6k-shared | 2 | 110/256 | 146 | 13/16 | 3 | 0 | 0 |  |
+| athena | rtx6k-shocher | 2 | 110/256 | 146 | 13/16 | 3 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3974/4960 | 986 | 247/248 | 1 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 112/128 | 16 |  |  | 1 | 1 | ReqNodeNotAvail, May be reserved for other job x1 |
-| tzag_elita | power-gpu | 31 | 3986/4960 | 974 | 248/248 | 0 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3974/4960 | 986 | 247/248 | 1 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 30/160 | 130 | 2/8 | 6 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| tzag_elita | 454000 | vscode | cpu | spot_720 | RUNNING | 13h37 | cpu-node-02 | 10:22:07 | 4c 32G |
-| tzag_elita | 455593 | viewer_8765 | cpu | spot_720 | PENDING | 14h26 | ReqNodeNotAvail, May be reserved for other job | 3-00:00:00 | 2c 32G |
+| tzag_elita | 454000 | vscode | cpu | spot_720 | RUNNING | 13h44 | cpu-node-02 | 10:15:57 | 4c 32G |
+| tzag_elita | 455593 | viewer_8765 | cpu | spot_720 | PENDING | 14h32 | ReqNodeNotAvail, May be reserved for other job | 3-00:00:00 | 2c 32G |
 
 ## Failures
 
