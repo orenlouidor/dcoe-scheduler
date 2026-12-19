@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 10:07:55",
+ "generated": "2026-12-19 10:12:57",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -77481,9 +77481,9 @@
     "cpu",
     "spot_720",
     "RUNNING",
-    "4h37",
+    "4h42",
     "cpu-node-02",
-    "19:22:21",
+    "19:17:19",
     "4c 32G"
    ],
    [
@@ -77493,7 +77493,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "5h25",
+    "5h30",
     "ReqNodeNotAvail, May be reserved for other job",
     "3-00:00:00",
     "2c 32G"
