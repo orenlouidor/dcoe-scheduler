@@ -113,3 +113,7 @@ wco_ncw_mimic_vdb @ exp/wave-lenient
 wco_ncw_mimic_mover @ exp/wave-lenient
 wco_sv_mimic @ exp/wave-lenient
 wco_sv_all @ exp/wave-lenient
+- wcoL2_mgh_nobsa
+- wcoL2_all_mgh_nobsa
+wcoL3_mgh_nobsa @ c3df817bdc0a7fd798def1fb2aabe6d440748777
+wcoL3_all_mgh_nobsa @ c3df817bdc0a7fd798def1fb2aabe6d440748777
