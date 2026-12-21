@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 15:56:38",
+ "generated": "2026-12-21 15:58:07",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -28550,7 +28550,7 @@
    "3.38",
    "4.68",
    "8.18",
-   "tzag_elita: copying"
+   "tzag_elita: copied"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_5min",
@@ -76004,7 +76004,7 @@
    "10",
    "median",
    "rtx6k-shared,l40s-shared,a100-public",
-   "4m",
+   "6m",
    "(12-21 17:26)",
    "Priority",
    "12-21 15:21",
@@ -76061,7 +76061,7 @@
    "10",
    "median",
    "cpu-amd",
-   "1h10",
+   "1h12",
    "",
    "QOSGrpCpuLimit",
    "",
@@ -76129,9 +76129,9 @@
    "cpu-amd",
    "12-21 15:48",
    "(12-21 16:14)",
-   "8m",
+   "9m",
    "(12-21 16:14)",
-   "1",
+   "2",
    "a100-public",
    "",
    "2.54",
@@ -76175,7 +76175,7 @@
    "10",
    "median",
    "cpu-amd",
-   "1h10",
+   "1h12",
    "",
    "QOSGrpCpuLimit",
    "",
@@ -76232,7 +76232,7 @@
    "10",
    "median",
    "cpu-amd",
-   "24m",
+   "25m",
    "",
    "QOSGrpCpuLimit",
    "",
@@ -76289,7 +76289,7 @@
    "10",
    "median",
    "cpu-amd",
-   "24m",
+   "25m",
    "",
    "QOSGrpCpuLimit",
    "",
@@ -76350,9 +76350,9 @@
    "",
    "",
    "12-21 15:44",
-   "(12-21 16:02)",
-   "12m",
-   "(12-21 16:02)",
+   "(12-21 16:04)",
+   "13m",
+   "(12-21 16:04)",
    "train 682/682 (100%); validation 0/217; test 0/218",
    "cpu-amd",
    "",
@@ -76403,7 +76403,7 @@
    "10",
    "median",
    "cpu-amd",
-   "36m",
+   "38m",
    "",
    "QOSGrpCpuLimit",
    "",
@@ -76460,7 +76460,7 @@
    "10",
    "median",
    "cpu-amd",
-   "10m",
+   "11m",
    "",
    "Dependency",
    "",
@@ -77892,7 +77892,7 @@
     "0",
     "2",
     "7",
-    "BeginTime x1, Dependency x1, Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1, QOSGrpCpuLimit x4"
+    "BeginTime x1, Dependency x1, QOSGrpCpuLimit x5"
    ],
    [
     "athena",
@@ -77994,10 +77994,10 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "3822/4960",
-    "1138",
-    "244/248",
-    "4",
+    "3738/4960",
+    "1222",
+    "239/248",
+    "9",
     "0",
     "0",
     ""
@@ -78018,10 +78018,10 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "3822/4960",
-    "1138",
-    "244/248",
-    "4",
+    "3738/4960",
+    "1222",
+    "239/248",
+    "9",
     "0",
     "0",
     ""
@@ -78061,9 +78061,9 @@
     "a100-public",
     "24h_1g",
     "RUNNING",
-    "8m",
+    "9m",
     "n313",
-    "7:51:53",
+    "7:50:23",
     "12c 100G"
    ],
    [
@@ -78073,9 +78073,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "12m",
+    "13m",
     "n308",
-    "3:47:43",
+    "3:46:13",
     "8c 16G"
    ],
    [
@@ -78085,9 +78085,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "42m",
+    "43m",
     "n322",
-    "3:17:38",
+    "3:16:08",
     "2c 8G"
    ],
    [
@@ -78097,7 +78097,7 @@
     "a100-public",
     "4d_1g",
     "PENDING",
-    "6m",
+    "7m",
     "Priority",
     "1:00:00",
     "2c 8G"
@@ -78109,8 +78109,8 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "1h10",
-    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions",
+    "1h12",
+    "QOSGrpCpuLimit",
     "4:00:00",
     "8c 16G"
    ],
@@ -78121,7 +78121,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "1h10",
+    "1h12",
     "QOSGrpCpuLimit",
     "4:00:00",
     "8c 16G"
@@ -78133,7 +78133,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "36m",
+    "38m",
     "QOSGrpCpuLimit",
     "4:00:00",
     "8c 16G"
@@ -78145,7 +78145,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "24m",
+    "25m",
     "QOSGrpCpuLimit",
     "4:00:00",
     "8c 16G"
@@ -78157,7 +78157,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "24m",
+    "25m",
     "QOSGrpCpuLimit",
     "4:00:00",
     "8c 16G"
@@ -78169,19 +78169,19 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "10m",
+    "11m",
     "Dependency",
     "4:00:00",
     "8c 16G"
    ],
    [
     "athena",
-    "369158",
+    "369173",
     "sched_watch",
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "8m",
+    "0m",
     "BeginTime",
     "10:00",
     "1c 1G"
@@ -78193,7 +78193,7 @@
     "rtx6k-shared,l40s-shared,a100-public",
     "24h_1g",
     "PENDING",
-    "4m",
+    "6m",
     "Priority",
     "8:00:00",
     "12c 100G"
@@ -78205,9 +78205,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "1h17",
+    "1h18",
     "sandbox",
-    "2:42:45",
+    "2:41:15",
     "4c 32G"
    ],
    [
@@ -78217,9 +78217,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "25m",
+    "26m",
     "sandbox",
-    "3:34:31",
+    "3:33:01",
     "4c 32G"
    ],
    [
@@ -78229,7 +78229,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "5h44",
+    "5h45",
     "Priority",
     "3:00:00",
     "24c 96G"
@@ -78241,7 +78241,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "1h17",
+    "1h19",
     "Priority",
     "1-00:00:00",
     "4c 32G"
