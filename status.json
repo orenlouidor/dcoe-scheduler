@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 17:29:11",
+ "generated": "2026-12-21 17:30:41",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -76158,7 +76158,7 @@
    "12-21 17:17",
    "run_20261221_165316_mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel_f4",
    "662 / 232 / 223",
-   "12-21 17:16 trn 369255 cancelled: the fold was already done",
+   "12-21 17:16 trn 369255 cancelled: the fold was already done; 12-21 17:29 curated samples/ removed (27 GB); ext/ stats/ config/ log/ kept",
    "",
    "rocket",
    "ecg,mcvp,hr",
@@ -76202,7 +76202,7 @@
    "2.74",
    "3.61",
    "6.37",
-   "tzag_elita: copying"
+   "tzag_elita: copied"
   ],
   [
    "mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel",
@@ -76443,7 +76443,7 @@
    "12-21 17:17",
    "run_20261221_165430_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f4",
    "662 / 232 / 223",
-   "12-21 17:16 trn 369259 cancelled: the fold was already done",
+   "12-21 17:16 trn 369259 cancelled: the fold was already done; 12-21 17:29 curated samples/ removed (27 GB); ext/ stats/ config/ log/ kept",
    "",
    "rocket",
    "ecg,mcvp",
@@ -76487,7 +76487,7 @@
    "3.79",
    "5.00",
    "7.70",
-   "tzag_elita: copying"
+   "tzag_elita: copied"
   ]
  ],
  "heat": [
@@ -77994,10 +77994,10 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "2970/4960",
-    "1990",
-    "234/248",
-    "14",
+    "2994/4960",
+    "1966",
+    "233/248",
+    "15",
     "0",
     "0",
     ""
@@ -78018,10 +78018,10 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "2970/4960",
-    "1990",
-    "234/248",
-    "14",
+    "2994/4960",
+    "1966",
+    "233/248",
+    "15",
     "0",
     "0",
     ""
@@ -78030,8 +78030,8 @@
     "tzag_elita",
     "sandbox",
     "1",
-    "50/160",
-    "110",
+    "48/160",
+    "112",
     "4/8",
     "4",
     "2",
@@ -78061,19 +78061,19 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "2h14",
+    "2h16",
     "n322",
-    "1:45:04",
+    "1:43:35",
     "2c 8G"
    ],
    [
     "athena",
-    "369303",
+    "369310",
     "sched_watch",
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "10m",
+    "1m",
     "BeginTime",
     "10:00",
     "1c 1G"
@@ -78085,9 +78085,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "2h49",
+    "2h51",
     "sandbox",
-    "1:10:11",
+    "1:08:42",
     "4c 32G"
    ],
    [
@@ -78097,9 +78097,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "1h03",
+    "1h04",
     "sandbox",
-    "2:56:36",
+    "2:55:07",
     "4c 32G"
    ],
    [
@@ -78109,7 +78109,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "7h16",
+    "7h18",
     "Priority",
     "3:00:00",
     "24c 96G"
@@ -78121,7 +78121,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "2h50",
+    "2h51",
     "Priority",
     "1-00:00:00",
     "4c 32G"
@@ -78146,9 +78146,9 @@
     "f4",
     "athena",
     "tzag_elita",
-    "copying",
+    "done",
     "12-21 17:29",
-    "0m",
+    "1m",
     "1",
     ""
    ],
@@ -78157,9 +78157,9 @@
     "f4",
     "athena",
     "tzag_elita",
-    "copying",
+    "done",
     "12-21 17:29",
-    "0m",
+    "1m",
     "1",
     ""
    ],
