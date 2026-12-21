@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 17:27:41",
+ "generated": "2026-12-21 17:29:11",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -76202,7 +76202,7 @@
    "2.74",
    "3.61",
    "6.37",
-   "waits for the run's analysis"
+   "tzag_elita: copying"
   ],
   [
    "mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel",
@@ -76487,7 +76487,7 @@
    "3.79",
    "5.00",
    "7.70",
-   "waits for the run's analysis"
+   "tzag_elita: copying"
   ]
  ],
  "heat": [
@@ -77994,10 +77994,10 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "2978/4960",
-    "1982",
-    "235/248",
-    "13",
+    "2970/4960",
+    "1990",
+    "234/248",
+    "14",
     "0",
     "0",
     ""
@@ -78018,10 +78018,10 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "2978/4960",
-    "1982",
-    "235/248",
-    "13",
+    "2970/4960",
+    "1990",
+    "234/248",
+    "14",
     "0",
     "0",
     ""
@@ -78030,8 +78030,8 @@
     "tzag_elita",
     "sandbox",
     "1",
-    "58/160",
-    "102",
+    "50/160",
+    "110",
     "4/8",
     "4",
     "2",
@@ -78061,9 +78061,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "2h13",
+    "2h14",
     "n322",
-    "1:46:34",
+    "1:45:04",
     "2c 8G"
    ],
    [
@@ -78073,7 +78073,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "8m",
+    "10m",
     "BeginTime",
     "10:00",
     "1c 1G"
@@ -78085,9 +78085,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "2h48",
+    "2h49",
     "sandbox",
-    "1:11:41",
+    "1:10:11",
     "4c 32G"
    ],
    [
@@ -78097,9 +78097,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "1h01",
+    "1h03",
     "sandbox",
-    "2:58:06",
+    "2:56:36",
     "4c 32G"
    ],
    [
@@ -78109,7 +78109,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "7h15",
+    "7h16",
     "Priority",
     "3:00:00",
     "24c 96G"
@@ -78121,7 +78121,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "2h48",
+    "2h50",
     "Priority",
     "1-00:00:00",
     "4c 32G"
@@ -78141,6 +78141,28 @@
    "Error"
   ],
   "rows": [
+   [
+    "mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel",
+    "f4",
+    "athena",
+    "tzag_elita",
+    "copying",
+    "12-21 17:29",
+    "0m",
+    "1",
+    ""
+   ],
+   [
+    "mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
+    "f4",
+    "athena",
+    "tzag_elita",
+    "copying",
+    "12-21 17:29",
+    "0m",
+    "1",
+    ""
+   ],
    [
     "mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel",
     "f2",
