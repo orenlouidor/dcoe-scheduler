@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-21 17:06:15 (Israel time)
+# DCOE sweeps -- status at 2026-12-21 17:08:53 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1340,12 +1340,12 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel | f2 | exp/rocket-level-median = a1e834f | athena | Done | 12-21 14:43 | 12-21 15:21 | 12-21 16:27 | run_20261221_160824_mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel_f2 | 673 / 227 / 217 | 12-21 16:27 trn 369165 cancelled: the fold was already done |  | rocket | ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-21 15:21 | 12-21 15:49 | 27m | Done |  | l40s-shared | 12-21 16:07 | 12-21 16:27 | 19m | Done | 7 | a100-public | 256 | 2.83 | 3.87 | 6.93 | 75 | 8.61 | 12.30 | 18.72 | 89 | 3.17 | 4.41 | 8.09 | tzag_elita: copied |
 | mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel | f1 | exp/rocket-level-median = a1e834f | athena | Done | 12-21 14:43 | 12-21 16:12 | 12-21 16:45 | run_20261221_161846_mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel_f1 | 682 / 217 / 218 | 12-21 16:44 trn 369194 cancelled: the fold was already done |  | rocket | ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-21 16:12 | 12-21 16:14 | 2m | Done |  | cpu-amd | 12-21 16:18 | 12-21 16:45 | 27m | Done | 11 | a100-public | 247 | 3.20 | 4.37 | 7.59 | 89 | 5.07 | 11.65 | 21.63 | 84 | 2.69 | 3.87 | 7.26 | tzag_elita: copied |
 | mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel | f3 | exp/rocket-level-median = a1e834f | athena | Done | 12-21 14:43 | 12-21 15:18 | 12-21 16:15 | run_20261221_154903_mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel_f3 | 667 / 223 / 227 | 12-21 16:14 trn 369155 cancelled: the fold was already done; 12-21 16:51 curated samples/ removed (28 GB); ext/ stats/ config/ log/ kept |  | rocket | ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-21 15:18 | 12-21 15:44 | 25m | Done |  | cpu-amd | 12-21 15:48 | 12-21 16:15 | 26m | Done | 11 | a100-public | 266 | 2.68 | 3.71 | 6.83 | 79 | 3.09 | 2.24 | 2.23 | 75 | 3.20 | 4.54 | 8.19 | tzag_elita: copied |
-| mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel | f4 | exp/rocket-level-median = a1e834f | athena | In Training | 12-21 14:43 | 12-21 16:20 |  | run_20261221_165316_mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel_f4 | 662 / 232 / 223 |  |  | rocket | ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-21 16:20 | 12-21 16:45 | 24m | Done |  | cpu-amd | 12-21 16:52 | (12-21 17:23) | 13m | (12-21 17:23) | 4 | a100-public |  | 2.93 | 4.05 | 7.57 |  | 1.42 | 2.38 | 5.49 |  |  |  |  |  |
+| mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel | f4 | exp/rocket-level-median = a1e834f | athena | In Training | 12-21 14:43 | 12-21 16:20 |  | run_20261221_165316_mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel_f4 | 662 / 232 / 223 |  |  | rocket | ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-21 16:20 | 12-21 16:45 | 24m | Done |  | cpu-amd | 12-21 16:52 | (12-21 17:25) | 16m | (12-21 17:25) | 5 | a100-public |  | 2.89 | 4.32 | 8.24 |  | 1.66 | 2.75 | 5.89 |  |  |  |  |  |
 | mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel | f0 | exp/rocket-level-median = a1e834f | athena | Done | 12-21 14:43 | 12-21 16:17 | 12-21 16:44 | run_20261221_162814_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f0 | 667 / 218 / 232 | 12-21 16:43 trn 369228 cancelled: the fold was already done |  | rocket | ecg,mcvp | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-21 16:17 | 12-21 16:19 | 2m | Done |  | cpu-amd | 12-21 16:27 | 12-21 16:44 | 16m | Done | 7 | a100-public | 243 | 3.91 | 5.25 | 8.28 | 84 | 4.25 | 6.96 | 10.58 | 93 | 3.93 | 5.34 | 9.01 | tzag_elita: copied |
-| mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel | f2 | exp/rocket-level-median = a1e834f | athena | In Training | 12-21 14:43 |  |  | run_20261221_165341_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f2 | 673 / 227 / 217 |  |  | rocket | ecg,mcvp | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-21 16:47 |  | Done |  | cpu-amd | 12-21 16:53 | (12-21 17:18) | 13m | (12-21 17:18) | 7 | a100-public |  | 3.95 | 5.33 | 8.49 |  | 9.78 | 13.45 | 19.66 |  |  |  |  |  |
+| mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel | f2 | exp/rocket-level-median = a1e834f | athena | In Training | 12-21 14:43 |  |  | run_20261221_165341_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f2 | 673 / 227 / 217 |  |  | rocket | ecg,mcvp | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-21 16:47 |  | Done |  | cpu-amd | 12-21 16:53 | (12-21 17:19) | 15m | (12-21 17:19) | 10 | a100-public |  | 3.95 | 5.33 | 8.49 |  | 9.78 | 13.45 | 19.66 |  |  |  |  |  |
 | mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel | f1 | exp/rocket-level-median = a1e834f | athena | Done | 12-21 14:43 | 12-21 15:44 | 12-21 16:32 | run_20261221_161731_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f1 | 682 / 217 / 218 | 12-21 16:32 trn 369192 cancelled: the fold was already done; 12-21 16:33 trn 369192 cancelled: the fold was already done; 12-21 16:44 curated samples/ removed (34 GB); ext/ stats/ config/ log/ kept |  | rocket | ecg,mcvp | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-21 15:44 | 12-21 16:12 | 28m | Done |  | cpu-amd | 12-21 16:16 | 12-21 16:32 | 15m | Done | 7 | a100-public | 247 | 4.01 | 5.42 | 8.63 | 89 | 5.68 | 12.70 | 24.02 | 84 | 3.77 | 4.94 | 8.17 | tzag_elita: copied |
 | mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel | f3 | exp/rocket-level-median = a1e834f | athena | Done | 12-21 14:43 | 12-21 16:15 | 12-21 16:52 | run_20261221_162545_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f3 | 667 / 223 / 227 | 12-21 16:51 trn 369200 cancelled: the fold was already done |  | rocket | ecg,mcvp | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-21 16:15 | 12-21 16:17 | 2m | Done |  | cpu-amd | 12-21 16:25 | 12-21 16:52 | 27m | Done | 18 | a100-public | 266 | 3.95 | 5.05 | 8.33 | 79 | 3.81 | 3.31 | 4.11 | 75 | 3.97 | 5.36 | 9.01 | tzag_elita: copied |
-| mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel | f4 | exp/rocket-level-median = a1e834f | athena | In Training | 12-21 14:43 |  |  | run_20261221_165430_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f4 | 662 / 232 / 223 |  |  | rocket | ecg,mcvp | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-21 16:48 |  | Done |  | cpu-amd | 12-21 16:53 | (12-21 17:23) | 12m | (12-21 17:23) | 3 | l40s-shared |  | 4.13 | 5.47 | 8.74 |  | 2.51 | 3.69 | 7.28 |  |  |  |  |  |
+| mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel | f4 | exp/rocket-level-median = a1e834f | athena | In Training | 12-21 14:43 |  |  | run_20261221_165430_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f4 | 662 / 232 / 223 |  |  | rocket | ecg,mcvp | v3 | ecg,cvp | 60 | -30 | mcvp,hr,iabp_on,pacemaker_on,vent_support | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 12-21 16:48 |  | Done |  | cpu-amd | 12-21 16:53 | (12-21 17:25) | 14m | (12-21 17:25) | 5 | l40s-shared |  | 4.13 | 5.48 | 9.28 |  | 2.27 | 3.50 | 7.15 |  |  |  |  |  |
 
 ## Not submitted
 
@@ -2112,7 +2112,7 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 617/1024 | 407 | 64/64 | 0 | 2 | 0 |  |
+| athena | a100-public | 8 | 625/1024 | 399 | 64/64 | 0 | 2 | 0 |  |
 | athena | b200-shared | 2 | 244/256 | 12 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 244/256 | 12 | 16/16 | 0 | 0 | 0 |  |
 | athena | cpu-amd | 9 | 710/1152 | 442 | 72/72 | 0 | 1 | 1 | BeginTime x1 |
@@ -2120,28 +2120,28 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | h200-dds | 1 | 74/128 | 54 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 74/128 | 54 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-benisty | 1 | 96/128 | 32 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-public | 1 | 93/128 | 35 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 189/256 | 67 | 16/16 | 0 | 1 | 0 |  |
+| athena | l40s-public | 1 | 85/128 | 43 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 181/256 | 75 | 16/16 | 0 | 1 | 0 |  |
 | athena | rtx6k-shared | 2 | 148/256 | 108 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 148/256 | 108 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3100/4960 | 1860 | 246/248 | 2 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3098/4960 | 1862 | 246/248 | 2 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 72/128 | 56 |  |  | 0 | 2 | Priority x2 |
-| tzag_elita | power-gpu | 31 | 3100/4960 | 1860 | 246/248 | 2 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 38/160 | 122 | 1/8 | 7 | 2 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3098/4960 | 1862 | 246/248 | 2 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 50/160 | 110 | 3/8 | 5 | 2 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 369256 | dcoe_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f2 | a100-public | 24h_1g | RUNNING | 13m | n306 | 7:46:48 | 12c 100G |
-| athena | 369255 | dcoe_mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel_f4 | a100-public | 24h_1g | RUNNING | 13m | n310 | 7:46:26 | 12c 100G |
-| athena | 369108 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h52 | n322 | 2:08:01 | 2c 8G |
-| athena | 369259 | dcoe_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f4 | l40s-shared | 24h_1g | RUNNING | 12m | n321 | 7:47:42 | 12c 100G |
-| athena | 369270 | sched_watch | cpu-amd | 4h_0g | PENDING | 7m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 473521 | vscode | sandbox | sandbox_spot_720 | RUNNING | 2h26 | sandbox | 1:33:07 | 4c 32G |
-| tzag_elita | 473782 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 40m | sandbox | 3:19:32 | 4c 32G |
-| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 6h53 | Priority | 3:00:00 | 24c 96G |
-| tzag_elita | 473520 | vscode | cpu | spot_720 | PENDING | 2h27 | Priority | 1-00:00:00 | 4c 32G |
+| athena | 369256 | dcoe_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f2 | a100-public | 24h_1g | RUNNING | 15m | n306 | 7:44:09 | 12c 100G |
+| athena | 369255 | dcoe_mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel_f4 | a100-public | 24h_1g | RUNNING | 16m | n310 | 7:43:47 | 12c 100G |
+| athena | 369108 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h54 | n322 | 2:05:22 | 2c 8G |
+| athena | 369259 | dcoe_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f4 | l40s-shared | 24h_1g | RUNNING | 14m | n321 | 7:45:03 | 12c 100G |
+| athena | 369286 | sched_watch | cpu-amd | 4h_0g | PENDING | 0m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 473521 | vscode | sandbox | sandbox_spot_720 | RUNNING | 2h29 | sandbox | 1:30:29 | 4c 32G |
+| tzag_elita | 473782 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 43m | sandbox | 3:16:54 | 4c 32G |
+| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 6h56 | Priority | 3:00:00 | 24c 96G |
+| tzag_elita | 473520 | vscode | cpu | spot_720 | PENDING | 2h29 | Priority | 1-00:00:00 | 4c 32G |
 
 ## Failures
 
