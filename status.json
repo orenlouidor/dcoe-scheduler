@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 14:31:35",
+ "generated": "2026-12-21 14:36:08",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -6320,7 +6320,7 @@
    "3.15",
    "4.52",
    "8.50",
-   "tzag_elita: copying"
+   "tzag_elita: copied"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4",
@@ -6377,7 +6377,7 @@
    "2.71",
    "3.78",
    "7.24",
-   "tzag_elita: copying"
+   "tzag_elita: copied"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
@@ -6434,7 +6434,7 @@
    "3.30",
    "4.87",
    "8.97",
-   "tzag_elita: queued"
+   "tzag_elita: copying"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
@@ -6491,7 +6491,7 @@
    "3.30",
    "4.56",
    "8.76",
-   "tzag_elita: queued"
+   "tzag_elita: copying"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
@@ -77414,10 +77414,10 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "3466/4960",
-    "1494",
-    "212/248",
-    "36",
+    "3450/4960",
+    "1510",
+    "209/248",
+    "37",
     "0",
     "0",
     ""
@@ -77426,8 +77426,8 @@
     "tzag_elita",
     "cpu",
     "2",
-    "68/128",
-    "60",
+    "70/128",
+    "58",
     "",
     "",
     "0",
@@ -77438,10 +77438,10 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "3466/4960",
-    "1494",
-    "212/248",
-    "36",
+    "3450/4960",
+    "1510",
+    "209/248",
+    "37",
     "0",
     "0",
     ""
@@ -77450,11 +77450,11 @@
     "tzag_elita",
     "sandbox",
     "1",
-    "40/160",
-    "120",
-    "2/8",
-    "6",
-    "2",
+    "52/160",
+    "108",
+    "4/8",
+    "4",
+    "1",
     "0",
     ""
    ]
@@ -77481,9 +77481,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "3h48",
+    "3h53",
     "n310",
-    "11:06",
+    "6:33",
     "4c 16G"
    ],
    [
@@ -77493,9 +77493,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "1h56",
+    "2h01",
     "n310",
-    "2:03:04",
+    "1:58:31",
     "2c 8G"
    ],
    [
@@ -77505,9 +77505,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "13m",
+    "17m",
     "n308",
-    "3:46:39",
+    "3:42:06",
     "2c 8G"
    ],
    [
@@ -77517,7 +77517,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "4m",
+    "8m",
     "BeginTime",
     "10:00",
     "1c 1G"
@@ -77529,21 +77529,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "27m",
+    "31m",
     "sandbox",
-    "3:32:54",
-    "4c 32G"
-   ],
-   [
-    "tzag_elita",
-    "473455",
-    "vscode",
-    "sandbox",
-    "sandbox_spot_720",
-    "RUNNING",
-    "24m",
-    "sandbox",
-    "3:36:01",
+    "3:28:21",
     "4c 32G"
    ],
    [
@@ -77553,7 +77541,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "4h19",
+    "4h23",
     "Priority",
     "3:00:00",
     "24c 96G"
@@ -77573,6 +77561,28 @@
    "Error"
   ],
   "rows": [
+   [
+    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
+    "f2",
+    "athena",
+    "tzag_elita",
+    "done",
+    "12-21 14:34",
+    "1m",
+    "1",
+    ""
+   ],
+   [
+    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
+    "f0",
+    "athena",
+    "tzag_elita",
+    "done",
+    "12-21 14:34",
+    "1m",
+    "1",
+    ""
+   ],
    [
     "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4",
     "f4",
@@ -80671,28 +80681,6 @@
     "tzag_elita",
     "pending",
     "11-12 18:56",
-    "4m",
-    "0",
-    ""
-   ],
-   [
-    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
-    "f2",
-    "athena",
-    "tzag_elita",
-    "pending",
-    "11-12 18:51",
-    "4m",
-    "0",
-    ""
-   ],
-   [
-    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
-    "f0",
-    "athena",
-    "tzag_elita",
-    "pending",
-    "11-12 18:51",
     "4m",
     "0",
     ""
