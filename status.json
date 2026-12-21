@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 12:18:48",
+ "generated": "2026-12-21 12:24:05",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -1418,7 +1418,7 @@
    "3.05",
    "4.42",
    "8.04",
-   "tzag_elita: copying"
+   "tzag_elita: copied"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top5",
@@ -1475,7 +1475,7 @@
    "3.14",
    "4.20",
    "7.39",
-   "tzag_elita: copying"
+   "tzag_elita: copied"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top5",
@@ -1532,7 +1532,7 @@
    "3.22",
    "4.52",
    "7.41",
-   "tzag_elita: queued"
+   "tzag_elita: copying"
   ],
   [
    "frames_v3_cv5_cond_any",
@@ -4496,7 +4496,7 @@
    "3.09",
    "4.40",
    "7.67",
-   "tzag_elita: queued"
+   "tzag_elita: copying"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave",
@@ -77270,8 +77270,8 @@
     "athena",
     "a100-public",
     "8",
-    "591/1024",
-    "433",
+    "605/1024",
+    "419",
     "61/64",
     "3",
     "0",
@@ -77282,10 +77282,10 @@
     "athena",
     "b200-shared",
     "2",
-    "109/256",
-    "147",
-    "11/16",
-    "5",
+    "143/256",
+    "113",
+    "12/16",
+    "4",
     "0",
     "0",
     ""
@@ -77294,10 +77294,10 @@
     "athena",
     "b200-sharir",
     "2",
-    "109/256",
-    "147",
-    "11/16",
-    "5",
+    "143/256",
+    "113",
+    "12/16",
+    "4",
     "0",
     "0",
     ""
@@ -77306,13 +77306,13 @@
     "athena",
     "cpu-amd",
     "9",
-    "673/1152",
-    "479",
+    "687/1152",
+    "465",
     "69/72",
     "3",
     "4",
     "3",
-    "BeginTime x1, QOSGrpCpuLimit x2"
+    "BeginTime x1, Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1, Priority x1"
    ],
    [
     "athena",
@@ -77414,8 +77414,8 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "3322/4960",
-    "1638",
+    "3314/4960",
+    "1646",
     "248/248",
     "0",
     "0",
@@ -77438,8 +77438,8 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "3322/4960",
-    "1638",
+    "3314/4960",
+    "1646",
     "248/248",
     "0",
     "0",
@@ -77450,8 +77450,8 @@
     "tzag_elita",
     "sandbox",
     "1",
-    "26/160",
-    "134",
+    "30/160",
+    "130",
     "0/8",
     "8",
     "1",
@@ -77481,9 +77481,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "1h36",
+    "1h41",
     "n310",
-    "2:23:53",
+    "2:18:35",
     "4c 16G"
    ],
    [
@@ -77493,9 +77493,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "1h12",
+    "1h17",
     "n310",
-    "2:47:56",
+    "2:42:38",
     "2c 8G"
    ],
    [
@@ -77505,22 +77505,22 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "16m",
+    "22m",
     "n310",
-    "3:43:02",
+    "3:37:44",
     "2c 8G"
    ],
    [
     "athena",
-    "368594",
-    "post_sched",
+    "368654",
+    "sync_dash",
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "14m",
-    "n306",
-    "45:11",
-    "2c 8G"
+    "4m",
+    "n308",
+    "3:55:33",
+    "2c 4G"
    ],
    [
     "athena",
@@ -77529,22 +77529,10 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "3m",
+    "8m",
     "BeginTime",
     "10:00",
     "1c 1G"
-   ],
-   [
-    "athena",
-    "368654",
-    "sync_dash",
-    "cpu-amd",
-    "4h_0g",
-    "PENDING",
-    "1m",
-    "QOSGrpCpuLimit",
-    "4:00:00",
-    "2c 4G"
    ],
    [
     "athena",
@@ -77553,9 +77541,21 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "1m",
-    "QOSGrpCpuLimit",
+    "6m",
+    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions",
     "4:00:00",
+    "2c 8G"
+   ],
+   [
+    "athena",
+    "368695",
+    "post_sched",
+    "cpu-amd",
+    "4h_0g",
+    "PENDING",
+    "0m",
+    "Priority",
+    "1:00:00",
     "2c 8G"
    ],
    [
@@ -77565,9 +77565,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "2h15",
+    "2h20",
     "sandbox",
-    "1:44:25",
+    "1:39:07",
     "4c 32G"
    ],
    [
@@ -77577,7 +77577,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "2h25",
+    "2h30",
     "Priority",
     "1-00:00:00",
     "4c 32G"
@@ -77589,7 +77589,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "2h24",
+    "2h29",
     "Priority",
     "1-00:00:00",
     "4c 32G"
@@ -77601,7 +77601,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "2h06",
+    "2h11",
     "Priority",
     "3:00:00",
     "24c 96G"
@@ -77621,6 +77621,28 @@
    "Error"
   ],
   "rows": [
+   [
+    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave",
+    "f2",
+    "athena",
+    "tzag_elita",
+    "done",
+    "12-21 12:22",
+    "1m",
+    "1",
+    ""
+   ],
+   [
+    "frames_v3_cv5_mcvp1hz_top5",
+    "f4",
+    "athena",
+    "tzag_elita",
+    "done",
+    "12-21 12:22",
+    "1m",
+    "1",
+    ""
+   ],
    [
     "frames_v3_cv5_mcvp1hz_top5",
     "f3",
@@ -79694,10 +79716,10 @@
     "f3",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-13 06:56",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -79793,10 +79815,10 @@
     "f0",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-13 02:56",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -79837,10 +79859,10 @@
     "f1",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-13 01:36",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -79848,10 +79870,10 @@
     "f4",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-13 01:10",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -79870,10 +79892,10 @@
     "f4",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-13 01:00",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -79903,10 +79925,10 @@
     "f1",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-13 00:45",
     "0m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -79914,10 +79936,10 @@
     "f2",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-13 00:35",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -79947,10 +79969,10 @@
     "f0",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-13 00:17",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -79980,10 +80002,10 @@
     "f3",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-13 00:02",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -79991,10 +80013,10 @@
     "f2",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 23:57",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80002,10 +80024,10 @@
     "f4",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 23:57",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80035,10 +80057,10 @@
     "f3",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 23:36",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80046,10 +80068,10 @@
     "f1",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 23:27",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80057,10 +80079,10 @@
     "f0",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 23:27",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80079,10 +80101,10 @@
     "f1",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 23:21",
     "0m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80090,10 +80112,10 @@
     "f2",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 23:11",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80112,10 +80134,10 @@
     "f4",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 22:46",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80123,10 +80145,10 @@
     "f0",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 22:46",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80134,10 +80156,10 @@
     "f2",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 22:31",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80145,10 +80167,10 @@
     "f4",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 22:21",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80156,10 +80178,10 @@
     "f3",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 22:05",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80167,10 +80189,10 @@
     "f1",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 22:05",
     "0m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80178,10 +80200,10 @@
     "f2",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 22:01",
     "0m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80189,10 +80211,10 @@
     "f0",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 22:01",
     "0m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80200,10 +80222,10 @@
     "f3",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:57",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80211,10 +80233,10 @@
     "f1",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:52",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80222,10 +80244,10 @@
     "f4",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:47",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80233,10 +80255,10 @@
     "f2",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:42",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80244,10 +80266,10 @@
     "f3",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:42",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80255,10 +80277,10 @@
     "f0",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:31",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80266,10 +80288,10 @@
     "f4",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:27",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80277,10 +80299,10 @@
     "f3",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:21",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80288,10 +80310,10 @@
     "f1",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:16",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80299,10 +80321,10 @@
     "f2",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:11",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80310,10 +80332,10 @@
     "f0",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:11",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80321,10 +80343,10 @@
     "f4",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 19:01",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80332,10 +80354,10 @@
     "f1",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 18:56",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80343,10 +80365,10 @@
     "f2",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 18:51",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80354,10 +80376,10 @@
     "f0",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 18:51",
     "4m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80365,10 +80387,10 @@
     "f4",
     "athena",
     "tzag_elita",
-    "done",
+    "pending",
     "11-12 18:46",
     "5m",
-    "1",
+    "0",
     ""
    ],
    [
@@ -80720,17 +80742,6 @@
     "pending",
     "11-12 15:12",
     "4m",
-    "0",
-    ""
-   ],
-   [
-    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave",
-    "f2",
-    "athena",
-    "tzag_elita",
-    "pending",
-    "11-12 15:07",
-    "5m",
     "0",
     ""
    ],
@@ -81128,17 +81139,6 @@
     "11-10 13:06",
     "14m",
     "1",
-    ""
-   ],
-   [
-    "frames_v3_cv5_mcvp1hz_top5",
-    "f4",
-    "athena",
-    "tzag_elita",
-    "pending",
-    "11-09 20:16",
-    "5m",
-    "0",
     ""
    ],
    [

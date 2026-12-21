@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-21 12:18:48 (Israel time)
+# DCOE sweeps -- status at 2026-12-21 12:24:05 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -28,9 +28,9 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | frames_v3_cv5_mcvp1hz_top15 | f4 | 5f86607 | tzag_elita | Done | 11-10 18:09 | 11-10 18:58 | 11-10 19:52 | run_20261110_194112_frames_v3_cv5_mcvp1hz_top15_f4 | 941 / 314 / 313 |  |  | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn,cond_rv_failure,known_cabg,known_afib,cond_tricuspid_valve,cond_cabg,cond_vt_vf,cond_cardiogenic_shock,echo_mr,cond_valve_surgery,known_valve_surgery | 1200 | -1170 |  | pap | 30 | 10 | median |  |  |  |  | 11-10 18:58 | 11-10 19:15 | 16m | Done |  | cpu | 11-10 19:40 | 11-10 19:52 | 11m | Done | 6 | sandbox | 251 | 1.93 | 2.60 | 4.92 | 94 | 2.43 | 3.67 | 6.23 | 81 | 3.11 | 4.28 | 7.47 | athena: copied |
 | frames_v3_cv5_mcvp1hz_top5 | f0 | new-runs = 7a86b9f | tzag_elita | Done | 11-09 11:49 | 11-09 13:51 | 11-09 14:50 | run_20261109_143826_frames_v3_cv5_mcvp1hz_top5_f0 | 940 / 314 / 314 |  |  | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn | 1200 | -1170 |  | pap | 30 | 10 | median |  |  |  |  | 11-09 13:51 | 11-09 14:23 | 32m | Done |  | cpu | 11-09 14:38 | 11-09 14:50 | 11m | Done | 6 | power-gpu | 246 | 2.30 | 3.11 | 5.44 | 86 | 2.09 | 4.74 | 7.10 | 94 | 3.32 | 4.52 | 7.60 | athena: copied |
 | frames_v3_cv5_mcvp1hz_top5 | f2 | new-runs = 7a86b9f | tzag_elita | Done | 11-09 11:49 | 11-09 14:24 | 11-09 15:10 | run_20261109_145921_frames_v3_cv5_mcvp1hz_top5_f2 | 941 / 313 / 314 |  |  | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn | 1200 | -1170 |  | pap | 30 | 10 | median |  |  |  |  | 11-09 14:24 | 11-09 14:58 | 34m | Done |  | cpu | 11-09 14:59 | 11-09 15:10 | 11m | Done | 6 | power-gpu | 261 | 2.06 | 3.02 | 5.70 | 77 | 4.10 | 5.22 | 7.23 | 88 | 3.26 | 4.67 | 8.27 | athena: copied |
-| frames_v3_cv5_mcvp1hz_top5 | f1 | new-runs = 7a86b9f | athena | Done | 11-09 11:49 | 11-09 16:49 | 11-09 20:40 | run_20261109_191859_frames_v3_cv5_mcvp1hz_top5_f1 | 940 / 314 / 314 | 11-09 14:57 cur 302365 4 worker process(es) OOM-killed in its 16G cgroup after 1h06; rerun 1; 11-09 15:38 cur 302663 2 worker process(es) OOM-killed in its 16G cgroup after 18m; rerun 2; 11-09 20:41 trn 302801 cancelled: the fold was already done | Curation athena/a100-public job 302365: 4 worker process(es) OOM-killed in its 16G cgroup after 1h06 -> athena/rtx6k-shared,l40s-shared / Curation athena/a100-public job 302663: 2 worker process(es) OOM-killed in its 16G cgroup after 18m -> athena/rtx6k-shared,l40s-shared | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn | 1200 | -1170 |  | pap | 30 | 10 | median |  |  |  |  | 11-09 16:49 | 11-09 17:06 | 16m | Done |  | a100-public | 11-09 18:21 | 11-09 20:40 | 2h19 | Done | 6 | l40s-shared | 255 | 2.32 | 3.01 | 5.49 | 91 | 2.73 | 6.50 | 13.98 | 88 | 3.05 | 4.42 | 8.04 | tzag_elita: copying |
-| frames_v3_cv5_mcvp1hz_top5 | f3 | new-runs = 7a86b9f | athena | Done | 11-09 11:49 | 11-09 15:43 | 11-09 20:53 | run_20261109_195048_frames_v3_cv5_mcvp1hz_top5_f3 | 942 / 313 / 313 | 11-09 14:57 cur 302366 4 worker process(es) OOM-killed in its 16G cgroup after 1h06; rerun 1; 11-09 15:38 cur 302664 2 worker process(es) OOM-killed in its 16G cgroup after 18m; rerun 2; 11-09 19:30 trn 302751 no new epoch for 2h03; rerun 1 | Curation athena/a100-public job 302366: 4 worker process(es) OOM-killed in its 16G cgroup after 1h06 -> athena/rtx6k-shared,l40s-shared / Curation athena/a100-public job 302664: 2 worker process(es) OOM-killed in its 16G cgroup after 18m -> athena/l40s-shared / Training athena/a100-public job 302751: no new epoch for 2h03 -> athena/a100-public | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn | 1200 | -1170 |  | pap | 30 | 10 | median |  |  |  |  | 11-09 15:43 | 11-09 16:27 | 43m | Done |  | l40s-shared | 11-09 19:31 | 11-09 20:53 | 1h21 | Done | 6 | a100-public | 273 | 2.43 | 3.15 | 5.88 | 83 | 3.82 | 3.88 | 6.08 | 78 | 3.14 | 4.20 | 7.39 | tzag_elita: copying |
-| frames_v3_cv5_mcvp1hz_top5 | f4 | new-runs = 7a86b9f | athena | Done | 11-09 11:49 | 11-09 16:29 | 11-09 20:12 | run_20261109_184453_frames_v3_cv5_mcvp1hz_top5_f4 | 941 / 314 / 313 | 11-09 15:08 cur 302367 1 worker process(es) OOM-killed in its 16G cgroup after 11m; rerun 1; 11-09 15:53 cur 302675 1 worker process(es) OOM-killed in its 16G cgroup after 14m; rerun 2 | Curation athena/a100-public job 302367: 1 worker process(es) OOM-killed in its 16G cgroup after 11m -> athena/rtx6k-shared,l40s-shared / Curation athena/a100-public job 302675: 1 worker process(es) OOM-killed in its 16G cgroup after 14m -> athena/rtx6k-shared,l40s-shared | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn | 1200 | -1170 |  | pap | 30 | 10 | median |  |  |  |  | 11-09 16:29 | 11-09 17:20 | 51m | Done |  | a100-public | 11-09 18:21 | 11-09 20:12 | 1h50 | Done | 6 | l40s-shared | 257 | 2.43 | 3.45 | 6.35 | 94 | 2.38 | 3.42 | 5.94 | 83 | 3.22 | 4.52 | 7.41 | tzag_elita: queued |
+| frames_v3_cv5_mcvp1hz_top5 | f1 | new-runs = 7a86b9f | athena | Done | 11-09 11:49 | 11-09 16:49 | 11-09 20:40 | run_20261109_191859_frames_v3_cv5_mcvp1hz_top5_f1 | 940 / 314 / 314 | 11-09 14:57 cur 302365 4 worker process(es) OOM-killed in its 16G cgroup after 1h06; rerun 1; 11-09 15:38 cur 302663 2 worker process(es) OOM-killed in its 16G cgroup after 18m; rerun 2; 11-09 20:41 trn 302801 cancelled: the fold was already done | Curation athena/a100-public job 302365: 4 worker process(es) OOM-killed in its 16G cgroup after 1h06 -> athena/rtx6k-shared,l40s-shared / Curation athena/a100-public job 302663: 2 worker process(es) OOM-killed in its 16G cgroup after 18m -> athena/rtx6k-shared,l40s-shared | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn | 1200 | -1170 |  | pap | 30 | 10 | median |  |  |  |  | 11-09 16:49 | 11-09 17:06 | 16m | Done |  | a100-public | 11-09 18:21 | 11-09 20:40 | 2h19 | Done | 6 | l40s-shared | 255 | 2.32 | 3.01 | 5.49 | 91 | 2.73 | 6.50 | 13.98 | 88 | 3.05 | 4.42 | 8.04 | tzag_elita: copied |
+| frames_v3_cv5_mcvp1hz_top5 | f3 | new-runs = 7a86b9f | athena | Done | 11-09 11:49 | 11-09 15:43 | 11-09 20:53 | run_20261109_195048_frames_v3_cv5_mcvp1hz_top5_f3 | 942 / 313 / 313 | 11-09 14:57 cur 302366 4 worker process(es) OOM-killed in its 16G cgroup after 1h06; rerun 1; 11-09 15:38 cur 302664 2 worker process(es) OOM-killed in its 16G cgroup after 18m; rerun 2; 11-09 19:30 trn 302751 no new epoch for 2h03; rerun 1 | Curation athena/a100-public job 302366: 4 worker process(es) OOM-killed in its 16G cgroup after 1h06 -> athena/rtx6k-shared,l40s-shared / Curation athena/a100-public job 302664: 2 worker process(es) OOM-killed in its 16G cgroup after 18m -> athena/l40s-shared / Training athena/a100-public job 302751: no new epoch for 2h03 -> athena/a100-public | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn | 1200 | -1170 |  | pap | 30 | 10 | median |  |  |  |  | 11-09 15:43 | 11-09 16:27 | 43m | Done |  | l40s-shared | 11-09 19:31 | 11-09 20:53 | 1h21 | Done | 6 | a100-public | 273 | 2.43 | 3.15 | 5.88 | 83 | 3.82 | 3.88 | 6.08 | 78 | 3.14 | 4.20 | 7.39 | tzag_elita: copied |
+| frames_v3_cv5_mcvp1hz_top5 | f4 | new-runs = 7a86b9f | athena | Done | 11-09 11:49 | 11-09 16:29 | 11-09 20:12 | run_20261109_184453_frames_v3_cv5_mcvp1hz_top5_f4 | 941 / 314 / 313 | 11-09 15:08 cur 302367 1 worker process(es) OOM-killed in its 16G cgroup after 11m; rerun 1; 11-09 15:53 cur 302675 1 worker process(es) OOM-killed in its 16G cgroup after 14m; rerun 2 | Curation athena/a100-public job 302367: 1 worker process(es) OOM-killed in its 16G cgroup after 11m -> athena/rtx6k-shared,l40s-shared / Curation athena/a100-public job 302675: 1 worker process(es) OOM-killed in its 16G cgroup after 14m -> athena/rtx6k-shared,l40s-shared | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn | 1200 | -1170 |  | pap | 30 | 10 | median |  |  |  |  | 11-09 16:29 | 11-09 17:20 | 51m | Done |  | a100-public | 11-09 18:21 | 11-09 20:12 | 1h50 | Done | 6 | l40s-shared | 257 | 2.43 | 3.45 | 6.35 | 94 | 2.38 | 3.42 | 5.94 | 83 | 3.22 | 4.52 | 7.41 | tzag_elita: copying |
 | frames_v3_cv5_cond_any | f0 | 7b057fb | tzag_elita | Done | 11-07 07:15 | 11-07 07:15 | 11-07 08:40 | run_20261107_071510_frames_v3_cv5_cond_any_f0 | 940 / 314 / 314 |  |  | rocket | cvp,ecg | v3 | ecg,cvp | 60 | -30 | cond_aortic_valve,cond_mitral_valve,cond_tricuspid_valve,cond_pulmonic_valve,cond_prosthetic_valve,cond_endocarditis,cond_congenital,cond_cardiomyopathy,cond_heart_failure,cond_rv_failure,cond_prior_mi,cond_acute_mi,cond_cad,cond_pericardial,cond_transplant_lvad,cond_afib,cond_vt_vf,cond_block_pacer,cond_pulm_htn,cond_pe,cond_copd,cond_ild,cond_osa,cond_ards,cond_pneumonia,cond_cardiogenic_shock,cond_sepsis,cond_hypovolaemic_shock,cond_trauma,cond_dialysis_esrd,cond_cirrhosis,cond_diabetes,cond_hypertension,cond_cabg,cond_valve_surgery,cond_pci,cond_iabp,cond_ecmo |  |  |  | pap | 30 | 10 | median |  |  |  |  |  |  |  | Done |  |  | 11-07 07:15 | 11-07 08:40 | 1h25 | Done | 6 | power-gpu | 265 | 2.53 | 3.35 | 5.97 | 94 | 1.14 | 4.63 | 8.87 | 103 | 3.48 | 4.68 | 7.71 |  |
 | frames_v3_cv5_cond_any | f2 | 7b057fb | tzag_elita | Done | 11-07 07:40 | 11-07 07:40 | 11-07 08:32 | run_20261107_074018_frames_v3_cv5_cond_any_f2 | 941 / 313 / 314 |  |  | rocket | cvp,ecg | v3 | ecg,cvp | 60 | -30 | cond_aortic_valve,cond_mitral_valve,cond_tricuspid_valve,cond_pulmonic_valve,cond_prosthetic_valve,cond_endocarditis,cond_congenital,cond_cardiomyopathy,cond_heart_failure,cond_rv_failure,cond_prior_mi,cond_acute_mi,cond_cad,cond_pericardial,cond_transplant_lvad,cond_afib,cond_vt_vf,cond_block_pacer,cond_pulm_htn,cond_pe,cond_copd,cond_ild,cond_osa,cond_ards,cond_pneumonia,cond_cardiogenic_shock,cond_sepsis,cond_hypovolaemic_shock,cond_trauma,cond_dialysis_esrd,cond_cirrhosis,cond_diabetes,cond_hypertension,cond_cabg,cond_valve_surgery,cond_pci,cond_iabp,cond_ecmo |  |  |  | pap | 30 | 10 | median |  |  |  |  |  |  |  | Done |  |  | 11-07 07:40 | 11-07 08:32 | 52m | Done | 6 | power-gpu | 283 | 2.07 | 2.99 | 5.56 | 84 | 7.92 | 9.54 | 9.78 | 95 | 3.26 | 4.30 | 7.40 |  |
 | frames_v3_cv5_cond_any | f1 | 7b057fb | tzag_elita | Done | 11-07 07:39 | 11-07 07:39 | 11-07 08:54 | run_20261107_073950_frames_v3_cv5_cond_any_f1 | 940 / 314 / 314 |  |  | rocket | cvp,ecg | v3 | ecg,cvp | 60 | -30 | cond_aortic_valve,cond_mitral_valve,cond_tricuspid_valve,cond_pulmonic_valve,cond_prosthetic_valve,cond_endocarditis,cond_congenital,cond_cardiomyopathy,cond_heart_failure,cond_rv_failure,cond_prior_mi,cond_acute_mi,cond_cad,cond_pericardial,cond_transplant_lvad,cond_afib,cond_vt_vf,cond_block_pacer,cond_pulm_htn,cond_pe,cond_copd,cond_ild,cond_osa,cond_ards,cond_pneumonia,cond_cardiogenic_shock,cond_sepsis,cond_hypovolaemic_shock,cond_trauma,cond_dialysis_esrd,cond_cirrhosis,cond_diabetes,cond_hypertension,cond_cabg,cond_valve_surgery,cond_pci,cond_iabp,cond_ecmo |  |  |  | pap | 30 | 10 | median |  |  |  |  |  |  |  | Done |  |  | 11-07 07:39 | 11-07 08:54 | 1h14 | Done | 7 | power-gpu | 273 | 2.41 | 3.13 | 5.52 | 95 | 4.39 | 4.94 | 5.20 | 94 | 3.46 | 5.08 | 8.59 |  |
@@ -82,7 +82,7 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | mover_cv5_mini_ecg_abp | f3 | mover/pipeline = 70bb2c2 | tzag_elita | Done | 11-12 10:10 | 11-12 10:18 | 11-12 11:12 | run_20261112_105646_mover_cv5_mini_ecg_abp_f3 | 155 / 38 / 39 |  |  | minirocket | abp,ecg | v1 | ecg,abp | 60 | -30 |  |  |  |  | pap | 30 | 10 | median |  |  |  |  | 11-12 10:18 | 11-12 10:20 | 2m | Done |  | cpu | 11-12 10:56 | 11-12 11:12 | 15m | Done | 5 | power-gpu | 122 | 2.94 | 3.93 | 5.63 | 27 | 2.62 | 3.51 | 5.03 | 32 | 5.92 | 7.01 | 9.88 | athena: copied |
 | mover_cv5_mini_ecg_abp | f4 | mover/pipeline = 70bb2c2 | tzag_elita | Done | 11-12 10:10 | 11-12 10:56 | 11-12 11:12 | run_20261112_105645_mover_cv5_mini_ecg_abp_f4 | 156 / 39 / 38 |  |  | minirocket | abp,ecg | v1 | ecg,abp | 60 | -30 |  |  |  |  | pap | 30 | 10 | median |  |  |  |  |  | 11-12 10:22 |  | Done |  | cpu | 11-12 10:56 | 11-12 11:12 | 16m | Done | 5 | power-gpu | 127 | 3.29 | 3.82 | 5.54 | 33 | 2.92 | 3.12 | 4.09 | 27 | 5.13 | 6.29 | 9.05 | athena: copied |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave | f0 | feat/rnn-council = 502506b | athena | Done | 11-12 14:37 | 11-12 14:38 | 11-12 15:25 | run_20261112_150507_frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_f0 | 940 / 314 / 314 |  |  | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn,cond_rv_failure,known_cabg,known_afib,cond_tricuspid_valve,cond_cabg | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 11-12 14:38 | 11-12 14:58 | 19m | Done |  | a100-public | 11-12 15:04 | 11-12 15:25 | 20m | Done | 6 | rtx6k-shared | 243 | 2.29 | 3.24 | 5.79 | 84 | 1.77 | 3.63 | 5.87 | 93 | 3.23 | 4.42 | 7.64 | tzag_elita: copied |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave | f2 | feat/rnn-council = 502506b | athena | Done | 11-12 14:37 | 11-12 14:43 | 11-12 15:04 | run_20261112_144405_frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_f2 | 941 / 313 / 314 |  |  | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn,cond_rv_failure,known_cabg,known_afib,cond_tricuspid_valve,cond_cabg | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 11-12 14:39 |  | Done |  | a100-public,rtx6k-shared,l40s-shared,l40s-public | 11-12 14:43 | 11-12 15:04 | 21m | Done | 6 | rtx6k-shared | 256 | 2.29 | 3.23 | 6.11 | 75 | 5.25 | 6.11 | 7.97 | 89 | 3.09 | 4.40 | 7.67 | tzag_elita: queued |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave | f2 | feat/rnn-council = 502506b | athena | Done | 11-12 14:37 | 11-12 14:43 | 11-12 15:04 | run_20261112_144405_frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_f2 | 941 / 313 / 314 |  |  | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn,cond_rv_failure,known_cabg,known_afib,cond_tricuspid_valve,cond_cabg | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 11-12 14:39 |  | Done |  | a100-public,rtx6k-shared,l40s-shared,l40s-public | 11-12 14:43 | 11-12 15:04 | 21m | Done | 6 | rtx6k-shared | 256 | 2.29 | 3.23 | 6.11 | 75 | 5.25 | 6.11 | 7.97 | 89 | 3.09 | 4.40 | 7.67 | tzag_elita: copying |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave | f1 | feat/rnn-council = 502506b | athena | Done | 11-12 14:37 | 11-12 15:10 | 11-12 15:30 | run_20261112_151122_frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_f1 | 940 / 314 / 314 |  |  | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn,cond_rv_failure,known_cabg,known_afib,cond_tricuspid_valve,cond_cabg | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 11-12 14:59 |  | Done |  | a100-public,rtx6k-shared,l40s-shared,l40s-public | 11-12 15:10 | 11-12 15:30 | 19m | Done | 6 | rtx6k-shared | 247 | 2.38 | 3.35 | 6.11 | 89 | 2.86 | 9.29 | 18.97 | 84 | 2.90 | 4.13 | 7.31 | tzag_elita: queued |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave | f3 | feat/rnn-council = 502506b | athena | Done | 11-12 14:37 | 11-12 14:43 | 11-12 15:20 | run_20261112_144405_frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_f3 | 942 / 313 / 313 |  |  | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn,cond_rv_failure,known_cabg,known_afib,cond_tricuspid_valve,cond_cabg | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 11-12 14:40 |  | Done |  | a100-public,rtx6k-shared,l40s-shared,l40s-public | 11-12 14:43 | 11-12 15:20 | 36m | Done | 6 | l40s-shared | 266 | 2.06 | 2.95 | 5.85 | 79 | 4.06 | 4.36 | 6.16 | 75 | 3.07 | 4.12 | 7.24 | tzag_elita: queued |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave | f4 | feat/rnn-council = 502506b | athena | Done | 11-12 14:37 | 11-12 15:18 | 11-12 15:39 | run_20261112_151918_frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_f4 | 941 / 314 / 313 |  |  | rocket | cvp,ecg,mcvp,hr | v3 | ecg,cvp | 60 | -30 | mcvp,hr,echo_rv,cond_pulm_htn,echo_tr,cond_heart_failure,known_pulm_htn,cond_rv_failure,known_cabg,known_afib,cond_tricuspid_valve,cond_cabg | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  |  | 11-12 14:59 |  | Done |  | a100-public,rtx6k-shared,l40s-shared,l40s-public | 11-12 15:18 | 11-12 15:39 | 21m | Done | 6 | rtx6k-shared | 248 | 2.31 | 3.15 | 5.95 | 93 | 2.24 | 2.81 | 4.08 | 79 | 2.93 | 4.25 | 7.27 | tzag_elita: queued |
@@ -1341,10 +1341,10 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 591/1024 | 433 | 61/64 | 3 | 0 | 0 |  |
-| athena | b200-shared | 2 | 109/256 | 147 | 11/16 | 5 | 0 | 0 |  |
-| athena | b200-sharir | 2 | 109/256 | 147 | 11/16 | 5 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 673/1152 | 479 | 69/72 | 3 | 4 | 3 | BeginTime x1, QOSGrpCpuLimit x2 |
+| athena | a100-public | 8 | 605/1024 | 419 | 61/64 | 3 | 0 | 0 |  |
+| athena | b200-shared | 2 | 143/256 | 113 | 12/16 | 4 | 0 | 0 |  |
+| athena | b200-sharir | 2 | 143/256 | 113 | 12/16 | 4 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 687/1152 | 465 | 69/72 | 3 | 4 | 3 | BeginTime x1, Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1, Priority x1 |
 | athena | debug | 1 | 8/128 | 120 | 1/8 | 7 | 0 | 0 |  |
 | athena | h200-dds | 1 | 74/128 | 54 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 74/128 | 54 | 8/8 | 0 | 0 | 0 |  |
@@ -1353,26 +1353,26 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 142/256 | 114 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 148/256 | 108 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 148/256 | 108 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3322/4960 | 1638 | 248/248 | 0 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3314/4960 | 1646 | 248/248 | 0 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 80/128 | 48 |  |  | 0 | 3 | Priority x3 |
-| tzag_elita | power-gpu | 31 | 3322/4960 | 1638 | 248/248 | 0 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 26/160 | 134 | 0/8 | 8 | 1 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3314/4960 | 1646 | 248/248 | 0 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 30/160 | 130 | 0/8 | 8 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 368398 | vscode | cpu-amd | 4h_0g | RUNNING | 1h36 | n310 | 2:23:53 | 4c 16G |
-| athena | 368443 | viewer_8765 | cpu-amd | 4h_0g | RUNNING | 1h12 | n310 | 2:47:56 | 2c 8G |
-| athena | 368554 | scheduler | cpu-amd | 4h_0g | RUNNING | 16m | n310 | 3:43:02 | 2c 8G |
-| athena | 368594 | post_sched | cpu-amd | 4h_0g | RUNNING | 14m | n306 | 45:11 | 2c 8G |
-| athena | 368649 | sched_watch | cpu-amd | 4h_0g | PENDING | 3m | BeginTime | 10:00 | 1c 1G |
-| athena | 368654 | sync_dash | cpu-amd | 4h_0g | PENDING | 1m | QOSGrpCpuLimit | 4:00:00 | 2c 4G |
-| athena | 368655 | rsync_all | cpu-amd | 4h_0g | PENDING | 1m | QOSGrpCpuLimit | 4:00:00 | 2c 8G |
-| tzag_elita | 472424 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h15 | sandbox | 1:44:25 | 4c 32G |
-| tzag_elita | 472419 | vscode | cpu | spot_720 | PENDING | 2h25 | Priority | 1-00:00:00 | 4c 32G |
-| tzag_elita | 472421 | vscode | cpu | spot_720 | PENDING | 2h24 | Priority | 1-00:00:00 | 4c 32G |
-| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 2h06 | Priority | 3:00:00 | 24c 96G |
+| athena | 368398 | vscode | cpu-amd | 4h_0g | RUNNING | 1h41 | n310 | 2:18:35 | 4c 16G |
+| athena | 368443 | viewer_8765 | cpu-amd | 4h_0g | RUNNING | 1h17 | n310 | 2:42:38 | 2c 8G |
+| athena | 368554 | scheduler | cpu-amd | 4h_0g | RUNNING | 22m | n310 | 3:37:44 | 2c 8G |
+| athena | 368654 | sync_dash | cpu-amd | 4h_0g | RUNNING | 4m | n308 | 3:55:33 | 2c 4G |
+| athena | 368649 | sched_watch | cpu-amd | 4h_0g | PENDING | 8m | BeginTime | 10:00 | 1c 1G |
+| athena | 368655 | rsync_all | cpu-amd | 4h_0g | PENDING | 6m | Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions | 4:00:00 | 2c 8G |
+| athena | 368695 | post_sched | cpu-amd | 4h_0g | PENDING | 0m | Priority | 1:00:00 | 2c 8G |
+| tzag_elita | 472424 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h20 | sandbox | 1:39:07 | 4c 32G |
+| tzag_elita | 472419 | vscode | cpu | spot_720 | PENDING | 2h30 | Priority | 1-00:00:00 | 4c 32G |
+| tzag_elita | 472421 | vscode | cpu | spot_720 | PENDING | 2h29 | Priority | 1-00:00:00 | 4c 32G |
+| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 2h11 | Priority | 3:00:00 | 24c 96G |
 
 ## Failures
 
@@ -1956,6 +1956,8 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 
 | Sweep | Fold | From | To | Status | Started | Took | Attempts | Error |
 |---|---|---|---|---|---|---|---|---|
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave | f2 | athena | tzag_elita | done | 12-21 12:22 | 1m | 1 |  |
+| frames_v3_cv5_mcvp1hz_top5 | f4 | athena | tzag_elita | done | 12-21 12:22 | 1m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top5 | f3 | athena | tzag_elita | done | 12-21 12:17 | 1m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top5 | f1 | athena | tzag_elita | done | 12-21 12:17 | 1m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10 | f2 | athena | tzag_elita | done | 12-21 12:12 | 1m | 1 |  |
@@ -2144,7 +2146,7 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_echo | f0 | athena | tzag_elita | done | 11-13 07:47 | 4m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_echo | f2 | athena | tzag_elita | done | 11-13 07:32 | 4m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd9_k1536 | f0 | athena | tzag_elita | done | 11-13 07:12 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw | f3 | athena | tzag_elita | done | 11-13 06:56 | 4m | 1 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw | f3 | athena | tzag_elita | pending | 11-13 06:56 | 4m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_noecg | f4 | athena | tzag_elita | done | 11-13 06:36 | 5m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd9_k1536 | f4 | athena | tzag_elita | done | 11-13 06:31 | 4m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_noecg | f3 | athena | tzag_elita | done | 11-13 06:21 | 5m | 1 |  |
@@ -2153,59 +2155,59 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd9_k1536 | f1 | athena | tzag_elita | done | 11-13 05:20 | 4m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_noecg | f2 | athena | tzag_elita | done | 11-13 04:07 | 4m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_noecg | f0 | athena | tzag_elita | done | 11-13 03:42 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl | f0 | athena | tzag_elita | done | 11-13 02:56 | 4m | 1 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl | f0 | athena | tzag_elita | pending | 11-13 02:56 | 4m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lr3e4 | f2 | athena | tzag_elita | done | 11-13 02:11 | 5m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lr3e4 | f1 | athena | tzag_elita | done | 11-13 02:01 | 5m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lr3e4 | f0 | athena | tzag_elita | done | 11-13 01:36 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 | f1 | athena | tzag_elita | done | 11-13 01:36 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl | f4 | athena | tzag_elita | done | 11-13 01:10 | 5m | 1 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 | f1 | athena | tzag_elita | pending | 11-13 01:36 | 5m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl | f4 | athena | tzag_elita | pending | 11-13 01:10 | 5m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_trainval | f4 | tzag_elita | athena | done | 11-13 01:01 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 | f4 | athena | tzag_elita | done | 11-13 01:00 | 4m | 1 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 | f4 | athena | tzag_elita | pending | 11-13 01:00 | 4m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_trainval | f3 | tzag_elita | athena | done | 11-13 00:50 | 4m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_trainval | f1 | tzag_elita | athena | done | 11-13 00:45 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl | f1 | athena | tzag_elita | done | 11-13 00:45 | 0m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl | f2 | athena | tzag_elita | done | 11-13 00:35 | 5m | 1 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl | f1 | athena | tzag_elita | pending | 11-13 00:45 | 0m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl | f2 | athena | tzag_elita | pending | 11-13 00:35 | 5m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_trainval | f2 | tzag_elita | athena | done | 11-13 00:22 | 5m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_trainval | f0 | tzag_elita | athena | done | 11-13 00:22 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 | f0 | athena | tzag_elita | done | 11-13 00:17 | 4m | 1 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 | f0 | athena | tzag_elita | pending | 11-13 00:17 | 4m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw | f1 | tzag_elita | athena | done | 11-13 00:12 | 5m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl | f3 | tzag_elita | athena | done | 11-13 00:02 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 | f3 | athena | tzag_elita | done | 11-13 00:02 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 | f2 | athena | tzag_elita | done | 11-12 23:57 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 | f4 | athena | tzag_elita | done | 11-12 23:57 | 5m | 1 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 | f3 | athena | tzag_elita | pending | 11-13 00:02 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 | f2 | athena | tzag_elita | pending | 11-12 23:57 | 5m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 | f4 | athena | tzag_elita | pending | 11-12 23:57 | 5m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw | f2 | tzag_elita | athena | done | 11-12 23:47 | 4m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw | f0 | tzag_elita | athena | done | 11-12 23:41 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 | f3 | athena | tzag_elita | done | 11-12 23:36 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 | f1 | athena | tzag_elita | done | 11-12 23:27 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 | f0 | athena | tzag_elita | done | 11-12 23:27 | 4m | 1 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 | f3 | athena | tzag_elita | pending | 11-12 23:36 | 5m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 | f1 | athena | tzag_elita | pending | 11-12 23:27 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 | f0 | athena | tzag_elita | pending | 11-12 23:27 | 4m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5 | f4 | tzag_elita | athena | done | 11-12 23:21 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5 | f1 | athena | tzag_elita | done | 11-12 23:21 | 0m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 | f2 | athena | tzag_elita | done | 11-12 23:11 | 5m | 1 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5 | f1 | athena | tzag_elita | pending | 11-12 23:21 | 0m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 | f2 | athena | tzag_elita | pending | 11-12 23:11 | 5m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5 | f3 | tzag_elita | athena | done | 11-12 23:11 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw | f4 | athena | tzag_elita | done | 11-12 22:46 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5 | f0 | athena | tzag_elita | done | 11-12 22:46 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5 | f2 | athena | tzag_elita | done | 11-12 22:31 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv | f4 | athena | tzag_elita | done | 11-12 22:21 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv | f3 | athena | tzag_elita | done | 11-12 22:05 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv | f1 | athena | tzag_elita | done | 11-12 22:05 | 0m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv | f2 | athena | tzag_elita | done | 11-12 22:01 | 0m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv | f0 | athena | tzag_elita | done | 11-12 22:01 | 0m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1 | f3 | athena | tzag_elita | done | 11-12 19:57 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1 | f1 | athena | tzag_elita | done | 11-12 19:52 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4 | f4 | athena | tzag_elita | done | 11-12 19:47 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1 | f2 | athena | tzag_elita | done | 11-12 19:42 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4 | f3 | athena | tzag_elita | done | 11-12 19:42 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1 | f0 | athena | tzag_elita | done | 11-12 19:31 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2 | f4 | athena | tzag_elita | done | 11-12 19:27 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2 | f3 | athena | tzag_elita | done | 11-12 19:21 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2 | f1 | athena | tzag_elita | done | 11-12 19:16 | 5m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2 | f2 | athena | tzag_elita | done | 11-12 19:11 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2 | f0 | athena | tzag_elita | done | 11-12 19:11 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1 | f4 | athena | tzag_elita | done | 11-12 19:01 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4 | f1 | athena | tzag_elita | done | 11-12 18:56 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4 | f2 | athena | tzag_elita | done | 11-12 18:51 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4 | f0 | athena | tzag_elita | done | 11-12 18:51 | 4m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4 | f4 | athena | tzag_elita | done | 11-12 18:46 | 5m | 1 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw | f4 | athena | tzag_elita | pending | 11-12 22:46 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5 | f0 | athena | tzag_elita | pending | 11-12 22:46 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5 | f2 | athena | tzag_elita | pending | 11-12 22:31 | 5m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv | f4 | athena | tzag_elita | pending | 11-12 22:21 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv | f3 | athena | tzag_elita | pending | 11-12 22:05 | 5m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv | f1 | athena | tzag_elita | pending | 11-12 22:05 | 0m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv | f2 | athena | tzag_elita | pending | 11-12 22:01 | 0m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv | f0 | athena | tzag_elita | pending | 11-12 22:01 | 0m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1 | f3 | athena | tzag_elita | pending | 11-12 19:57 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1 | f1 | athena | tzag_elita | pending | 11-12 19:52 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4 | f4 | athena | tzag_elita | pending | 11-12 19:47 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1 | f2 | athena | tzag_elita | pending | 11-12 19:42 | 5m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4 | f3 | athena | tzag_elita | pending | 11-12 19:42 | 5m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1 | f0 | athena | tzag_elita | pending | 11-12 19:31 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2 | f4 | athena | tzag_elita | pending | 11-12 19:27 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2 | f3 | athena | tzag_elita | pending | 11-12 19:21 | 5m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2 | f1 | athena | tzag_elita | pending | 11-12 19:16 | 5m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2 | f2 | athena | tzag_elita | pending | 11-12 19:11 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2 | f0 | athena | tzag_elita | pending | 11-12 19:11 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1 | f4 | athena | tzag_elita | pending | 11-12 19:01 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4 | f1 | athena | tzag_elita | pending | 11-12 18:56 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4 | f2 | athena | tzag_elita | pending | 11-12 18:51 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4 | f0 | athena | tzag_elita | pending | 11-12 18:51 | 4m | 0 |  |
+| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4 | f4 | athena | tzag_elita | pending | 11-12 18:46 | 5m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4 | f3 | athena | tzag_elita | pending | 11-12 18:31 | 4m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4 | f0 | athena | tzag_elita | pending | 11-12 18:26 | 5m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4 | f1 | athena | tzag_elita | pending | 11-12 18:21 | 4m | 0 |  |
@@ -2238,7 +2240,6 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_gru1hz | f3 | athena | tzag_elita | pending | 11-12 15:22 | 0m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave | f3 | athena | tzag_elita | pending | 11-12 15:22 | 0m | 0 |  |
 | frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_gru1hz | f2 | athena | tzag_elita | pending | 11-12 15:12 | 4m | 0 |  |
-| frames_v3_cv5_mcvp1hz_top10_30min_ppvwave | f2 | athena | tzag_elita | pending | 11-12 15:07 | 5m | 0 |  |
 | mover_cv5_mini_ecg_abp | f4 | tzag_elita | athena | done | 11-12 11:16 | 4m | 1 |  |
 | mover_cv5_mini_ecg_abp | f3 | tzag_elita | athena | done | 11-12 11:16 | 4m | 1 |  |
 | mover_cv5_mini_ecg_abp | f1 | tzag_elita | athena | done | 11-12 11:11 | 4m | 1 |  |
@@ -2275,7 +2276,6 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 | frames_v3_cv5_mcvp1hz_top10_10min | f2 | athena | tzag_elita | done | 11-10 13:56 | 4m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_5min | f2 | tzag_elita | athena | done | 11-10 13:06 | 15m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10_5min | f0 | tzag_elita | athena | done | 11-10 13:06 | 14m | 1 |  |
-| frames_v3_cv5_mcvp1hz_top5 | f4 | athena | tzag_elita | pending | 11-09 20:16 | 5m | 0 |  |
 | frames_v3_cv5_mcvp1hz_cond_any | f1 | athena | tzag_elita | done | 11-09 19:01 | 5m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top5 | f2 | tzag_elita | athena | done | 11-09 15:14 | 15m | 1 |  |
 | frames_v3_cv5_mcvp1hz_top10 | f4 | tzag_elita | athena | done | 11-09 15:14 | 15m | 1 |  |
