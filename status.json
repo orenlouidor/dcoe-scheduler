@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 14:14:59",
+ "generated": "2026-12-21 14:17:18",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -5978,7 +5978,7 @@
    "2.90",
    "4.15",
    "7.59",
-   "tzag_elita: pending"
+   "tzag_elita: copying"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
@@ -6092,7 +6092,7 @@
    "2.91",
    "4.07",
    "7.54",
-   "tzag_elita: copying"
+   "tzag_elita: queued"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4",
@@ -77270,8 +77270,8 @@
     "athena",
     "a100-public",
     "8",
-    "636/1024",
-    "388",
+    "634/1024",
+    "390",
     "64/64",
     "0",
     "1",
@@ -77306,13 +77306,13 @@
     "athena",
     "cpu-amd",
     "9",
-    "740/1152",
-    "412",
+    "738/1152",
+    "414",
     "72/72",
     "0",
     "2",
-    "3",
-    "BeginTime x3"
+    "1",
+    "BeginTime x1"
    ],
    [
     "athena",
@@ -77414,10 +77414,10 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "3408/4960",
-    "1552",
-    "232/248",
-    "16",
+    "3436/4960",
+    "1524",
+    "224/248",
+    "24",
     "0",
     "0",
     ""
@@ -77438,10 +77438,10 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "3408/4960",
-    "1552",
-    "232/248",
-    "16",
+    "3436/4960",
+    "1524",
+    "224/248",
+    "24",
     "0",
     "0",
     ""
@@ -77450,10 +77450,10 @@
     "tzag_elita",
     "sandbox",
     "1",
-    "54/160",
-    "106",
-    "4/8",
-    "4",
+    "42/160",
+    "118",
+    "2/8",
+    "6",
     "2",
     "0",
     ""
@@ -77481,9 +77481,9 @@
     "a100-public",
     "4d_1g",
     "RUNNING",
-    "1h38",
+    "1h40",
     "n307",
-    "3-22:21:23",
+    "3-22:19:04",
     "2c 8G"
    ],
    [
@@ -77493,9 +77493,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "3h32",
+    "3h34",
     "n310",
-    "27:41",
+    "25:22",
     "4c 16G"
    ],
    [
@@ -77505,46 +77505,22 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "1h40",
+    "1h42",
     "n310",
-    "2:19:39",
+    "2:17:20",
     "2c 8G"
    ],
    [
     "athena",
-    "368837",
-    "rsync_all",
-    "cpu-amd",
-    "4h_0g",
-    "PENDING",
-    "1h19",
-    "BeginTime",
-    "4:00:00",
-    "2c 8G"
-   ],
-   [
-    "athena",
-    "369006",
+    "369015",
     "sched_watch",
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "7m",
+    "0m",
     "BeginTime",
     "10:00",
     "1c 1G"
-   ],
-   [
-    "athena",
-    "369014",
-    "sync_dash",
-    "cpu-amd",
-    "4h_0g",
-    "PENDING",
-    "5m",
-    "BeginTime",
-    "4:00:00",
-    "2c 4G"
    ],
    [
     "tzag_elita",
@@ -77553,9 +77529,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "10m",
+    "12m",
     "sandbox",
-    "3:49:29",
+    "3:47:10",
     "4c 32G"
    ],
    [
@@ -77565,9 +77541,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "7m",
+    "9m",
     "sandbox",
-    "3:52:36",
+    "3:50:17",
     "4c 32G"
    ],
    [
@@ -77577,7 +77553,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "4h02",
+    "4h04",
     "Priority",
     "3:00:00",
     "24c 96G"
@@ -77599,6 +77575,28 @@
   "rows": [
    [
     "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
+    "f3",
+    "athena",
+    "tzag_elita",
+    "done",
+    "12-21 14:15",
+    "1m",
+    "2",
+    "ly after 10 min.\nQuestions: hpc-admin@technion.ac.il\nConnection closed by 172.25.0.202 port 22\nkex_exchange_identificati"
+   ],
+   [
+    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
+    "f1",
+    "athena",
+    "tzag_elita",
+    "done",
+    "12-21 14:15",
+    "1m",
+    "2",
+    ""
+   ],
+   [
+    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
     "f4",
     "athena",
     "tzag_elita",
@@ -77607,28 +77605,6 @@
     "4m",
     "1",
     "ly after 10 min.\nQuestions: hpc-admin@technion.ac.il\nConnection closed by 172.25.0.202 port 22\nkex_exchange_identificati"
-   ],
-   [
-    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
-    "f3",
-    "athena",
-    "tzag_elita",
-    "pending",
-    "12-21 14:10",
-    "4m",
-    "1",
-    "ly after 10 min.\nQuestions: hpc-admin@technion.ac.il\nConnection closed by 172.25.0.202 port 22\nkex_exchange_identificati"
-   ],
-   [
-    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
-    "f1",
-    "athena",
-    "tzag_elita",
-    "pending",
-    "12-21 14:05",
-    "5m",
-    "1",
-    ""
    ],
    [
     "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
