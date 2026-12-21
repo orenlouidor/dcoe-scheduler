@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 11:42:56",
+ "generated": "2026-12-21 11:47:02",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -164,7 +164,7 @@
    "3.34",
    "4.53",
    "7.61",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_cond_any",
@@ -221,7 +221,7 @@
    "3.11",
    "4.37",
    "7.83",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_cond_any",
@@ -278,7 +278,7 @@
    "3.12",
    "4.50",
    "7.86",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_cond_any",
@@ -335,7 +335,7 @@
    "3.20",
    "4.20",
    "7.16",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_cond_any",
@@ -392,7 +392,7 @@
    "2.96",
    "4.06",
    "7.21",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_cond_any_units3",
@@ -449,7 +449,7 @@
    "3.34",
    "4.54",
    "7.76",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_cond_any_units3",
@@ -506,7 +506,7 @@
    "2.98",
    "4.22",
    "7.45",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_cond_any_units3",
@@ -563,7 +563,7 @@
    "3.18",
    "4.33",
    "7.68",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_cond_any_units3",
@@ -620,7 +620,7 @@
    "2.89",
    "4.10",
    "7.53",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_cond_any_units3",
@@ -677,7 +677,7 @@
    "3.02",
    "4.18",
    "7.05",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10",
@@ -734,7 +734,7 @@
    "3.26",
    "4.50",
    "7.65",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10",
@@ -791,7 +791,7 @@
    "3.03",
    "4.29",
    "7.56",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10",
@@ -848,7 +848,7 @@
    "2.99",
    "4.40",
    "7.88",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10",
@@ -905,7 +905,7 @@
    "3.19",
    "4.24",
    "7.36",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10",
@@ -962,7 +962,7 @@
    "3.13",
    "4.38",
    "7.51",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top15",
@@ -1019,7 +1019,7 @@
    "3.37",
    "4.57",
    "7.52",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top15",
@@ -1076,7 +1076,7 @@
    "3.18",
    "4.43",
    "7.87",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top15",
@@ -1133,7 +1133,7 @@
    "2.99",
    "4.38",
    "7.83",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top15",
@@ -1190,7 +1190,7 @@
    "3.16",
    "4.09",
    "7.08",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top15",
@@ -1247,7 +1247,7 @@
    "3.11",
    "4.28",
    "7.47",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top5",
@@ -1304,7 +1304,7 @@
    "3.32",
    "4.52",
    "7.60",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top5",
@@ -1361,7 +1361,7 @@
    "3.26",
    "4.67",
    "8.27",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top5",
@@ -1418,7 +1418,7 @@
    "3.05",
    "4.42",
    "8.04",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top5",
@@ -1475,7 +1475,7 @@
    "3.14",
    "4.20",
    "7.39",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top5",
@@ -1532,7 +1532,7 @@
    "3.22",
    "4.52",
    "7.41",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cond_any",
@@ -1589,7 +1589,7 @@
    "3.48",
    "4.68",
    "7.71",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cond_any",
@@ -1646,7 +1646,7 @@
    "3.26",
    "4.30",
    "7.40",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cond_any",
@@ -1703,7 +1703,7 @@
    "3.46",
    "5.08",
    "8.59",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cond_any",
@@ -1760,7 +1760,7 @@
    "3.55",
    "4.75",
    "8.32",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cond_any",
@@ -1817,7 +1817,7 @@
    "3.47",
    "4.99",
    "8.42",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_drugs",
@@ -1874,7 +1874,7 @@
    "3.28",
    "4.76",
    "8.20",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_drugs",
@@ -1931,7 +1931,7 @@
    "3.54",
    "5.08",
    "8.77",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_drugs",
@@ -1988,7 +1988,7 @@
    "3.53",
    "5.26",
    "9.01",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_drugs",
@@ -2045,7 +2045,7 @@
    "3.58",
    "4.78",
    "8.58",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_drugs",
@@ -2102,7 +2102,7 @@
    "3.42",
    "4.96",
    "8.54",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cond_known",
@@ -2159,7 +2159,7 @@
    "3.60",
    "4.96",
    "8.11",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cond_known",
@@ -2216,7 +2216,7 @@
    "3.40",
    "4.67",
    "7.93",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cond_known",
@@ -2273,7 +2273,7 @@
    "3.54",
    "5.14",
    "8.72",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cond_known",
@@ -2330,7 +2330,7 @@
    "3.53",
    "4.91",
    "8.60",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cond_known",
@@ -2387,7 +2387,7 @@
    "3.49",
    "4.92",
    "8.46",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_echo",
@@ -2444,7 +2444,7 @@
    "3.37",
    "4.82",
    "8.31",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_echo",
@@ -2501,7 +2501,7 @@
    "3.32",
    "4.52",
    "7.73",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_echo",
@@ -2558,7 +2558,7 @@
    "3.62",
    "5.37",
    "9.32",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_echo",
@@ -2615,7 +2615,7 @@
    "3.56",
    "4.73",
    "8.10",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_echo",
@@ -2672,7 +2672,7 @@
    "3.57",
    "4.95",
    "8.30",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_rhythmvent",
@@ -2729,7 +2729,7 @@
    "3.33",
    "4.83",
    "8.35",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_rhythmvent",
@@ -2786,7 +2786,7 @@
    "3.44",
    "4.87",
    "8.22",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_rhythmvent",
@@ -2843,7 +2843,7 @@
    "3.58",
    "5.35",
    "9.26",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_rhythmvent",
@@ -2900,7 +2900,7 @@
    "3.67",
    "5.04",
    "8.97",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_rhythmvent",
@@ -2957,7 +2957,7 @@
    "3.52",
    "4.94",
    "8.31",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_unithours",
@@ -3014,7 +3014,7 @@
    "3.24",
    "4.71",
    "8.15",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_unithours",
@@ -3071,7 +3071,7 @@
    "3.26",
    "4.57",
    "8.07",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_unithours",
@@ -3128,7 +3128,7 @@
    "3.48",
    "5.11",
    "8.86",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_unithours",
@@ -3185,7 +3185,7 @@
    "3.50",
    "4.87",
    "8.86",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_unithours",
@@ -3299,7 +3299,7 @@
    "3.22",
    "4.67",
    "8.08",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_all",
@@ -3356,7 +3356,7 @@
    "3.31",
    "4.64",
    "8.51",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_all",
@@ -3413,7 +3413,7 @@
    "3.39",
    "4.93",
    "8.48",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_all",
@@ -3470,7 +3470,7 @@
    "3.49",
    "4.85",
    "8.81",
-   "athena: failed"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_ctx_all",
@@ -3527,7 +3527,7 @@
    "3.38",
    "4.93",
    "8.36",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mover_cv5_mini",
@@ -3869,7 +3869,7 @@
    "7.21",
    "9.08",
    "12.42",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mover_cv5_mini_ecg",
@@ -3926,7 +3926,7 @@
    "6.27",
    "7.25",
    "9.48",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mover_cv5_mini_ecg",
@@ -3983,7 +3983,7 @@
    "7.36",
    "8.39",
    "10.42",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mover_cv5_mini_ecg",
@@ -4040,7 +4040,7 @@
    "6.18",
    "6.91",
    "9.18",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mover_cv5_mini_ecg",
@@ -4097,7 +4097,7 @@
    "5.69",
    "6.93",
    "9.06",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mover_cv5_mini_ecg_abp",
@@ -4154,7 +4154,7 @@
    "6.65",
    "8.27",
    "11.79",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mover_cv5_mini_ecg_abp",
@@ -4211,7 +4211,7 @@
    "5.77",
    "6.88",
    "9.94",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mover_cv5_mini_ecg_abp",
@@ -4268,7 +4268,7 @@
    "6.67",
    "7.78",
    "10.24",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mover_cv5_mini_ecg_abp",
@@ -4325,7 +4325,7 @@
    "5.92",
    "7.01",
    "9.88",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mover_cv5_mini_ecg_abp",
@@ -4382,7 +4382,7 @@
    "5.13",
    "6.29",
    "9.05",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave",
@@ -4439,7 +4439,7 @@
    "3.23",
    "4.42",
    "7.64",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave",
@@ -4496,7 +4496,7 @@
    "3.09",
    "4.40",
    "7.67",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave",
@@ -4553,7 +4553,7 @@
    "2.90",
    "4.13",
    "7.31",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave",
@@ -4610,7 +4610,7 @@
    "3.07",
    "4.12",
    "7.24",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave",
@@ -4667,7 +4667,7 @@
    "2.93",
    "4.25",
    "7.27",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_gru1hz",
@@ -4724,7 +4724,7 @@
    "3.23",
    "4.40",
    "7.65",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_gru1hz",
@@ -4781,7 +4781,7 @@
    "3.10",
    "4.40",
    "7.67",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_gru1hz",
@@ -4838,7 +4838,7 @@
    "2.90",
    "4.14",
    "7.32",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_gru1hz",
@@ -4895,7 +4895,7 @@
    "3.07",
    "4.11",
    "7.26",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_gru1hz",
@@ -4952,7 +4952,7 @@
    "2.96",
    "4.26",
    "7.28",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae",
@@ -5009,7 +5009,7 @@
    "3.23",
    "4.33",
    "7.41",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae",
@@ -5066,7 +5066,7 @@
    "2.97",
    "4.16",
    "7.37",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae",
@@ -5123,7 +5123,7 @@
    "2.85",
    "3.91",
    "6.98",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae",
@@ -5180,7 +5180,7 @@
    "3.11",
    "4.16",
    "7.20",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae",
@@ -5237,7 +5237,7 @@
    "3.00",
    "4.31",
    "7.54",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_60min",
@@ -5294,7 +5294,7 @@
    "3.06",
    "4.35",
    "7.80",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_60min",
@@ -5351,7 +5351,7 @@
    "2.82",
    "4.05",
    "7.27",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_60min",
@@ -5408,7 +5408,7 @@
    "2.91",
    "4.05",
    "7.09",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_60min",
@@ -5465,7 +5465,7 @@
    "3.06",
    "4.13",
    "7.31",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_60min",
@@ -5522,7 +5522,7 @@
    "2.98",
    "4.58",
    "7.56",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3",
@@ -5579,7 +5579,7 @@
    "2.94",
    "4.22",
    "7.76",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3",
@@ -5636,7 +5636,7 @@
    "3.01",
    "4.21",
    "7.72",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3",
@@ -5693,7 +5693,7 @@
    "2.63",
    "3.81",
    "6.98",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3",
@@ -5750,7 +5750,7 @@
    "3.09",
    "4.44",
    "8.27",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3",
@@ -5807,7 +5807,7 @@
    "2.72",
    "3.79",
    "6.92",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
@@ -5864,7 +5864,7 @@
    "3.29",
    "4.83",
    "8.66",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
@@ -5921,7 +5921,7 @@
    "3.32",
    "4.52",
    "8.31",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
@@ -5978,7 +5978,7 @@
    "2.90",
    "4.15",
    "7.59",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
@@ -6035,7 +6035,7 @@
    "3.44",
    "5.00",
    "8.81",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30",
@@ -6092,7 +6092,7 @@
    "2.91",
    "4.07",
    "7.54",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4",
@@ -6149,7 +6149,7 @@
    "2.92",
    "4.43",
    "8.27",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4",
@@ -6206,7 +6206,7 @@
    "2.99",
    "4.27",
    "8.11",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4",
@@ -6263,7 +6263,7 @@
    "2.66",
    "3.84",
    "7.34",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4",
@@ -6320,7 +6320,7 @@
    "3.15",
    "4.52",
    "8.50",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4",
@@ -6377,7 +6377,7 @@
    "2.71",
    "3.78",
    "7.24",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
@@ -6434,7 +6434,7 @@
    "3.30",
    "4.87",
    "8.97",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
@@ -6491,7 +6491,7 @@
    "3.30",
    "4.56",
    "8.76",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
@@ -6548,7 +6548,7 @@
    "3.15",
    "4.32",
    "7.94",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
@@ -6605,7 +6605,7 @@
    "3.48",
    "5.09",
    "9.10",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4",
@@ -6662,7 +6662,7 @@
    "2.93",
    "4.15",
    "7.60",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1",
@@ -6719,7 +6719,7 @@
    "3.36",
    "4.48",
    "7.50",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1",
@@ -6776,7 +6776,7 @@
    "2.99",
    "4.08",
    "7.41",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1",
@@ -6833,7 +6833,7 @@
    "2.79",
    "3.87",
    "6.90",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1",
@@ -6890,7 +6890,7 @@
    "3.12",
    "4.12",
    "7.11",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1",
@@ -6947,7 +6947,7 @@
    "2.92",
    "3.81",
    "6.99",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2",
@@ -7004,7 +7004,7 @@
    "3.29",
    "4.55",
    "7.65",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2",
@@ -7061,7 +7061,7 @@
    "3.03",
    "4.08",
    "7.30",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2",
@@ -7118,7 +7118,7 @@
    "2.75",
    "3.95",
    "7.05",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2",
@@ -7175,7 +7175,7 @@
    "3.11",
    "4.11",
    "7.07",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2",
@@ -7232,7 +7232,7 @@
    "3.03",
    "4.19",
    "7.15",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv",
@@ -7289,7 +7289,7 @@
    "2.96",
    "4.18",
    "7.31",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv",
@@ -7346,7 +7346,7 @@
    "3.00",
    "4.20",
    "7.42",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv",
@@ -7403,7 +7403,7 @@
    "2.65",
    "3.76",
    "6.79",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv",
@@ -7460,7 +7460,7 @@
    "3.14",
    "4.54",
    "7.75",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv",
@@ -7517,7 +7517,7 @@
    "2.73",
    "3.90",
    "6.79",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5",
@@ -7574,7 +7574,7 @@
    "2.96",
    "4.13",
    "7.52",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5",
@@ -7631,7 +7631,7 @@
    "2.97",
    "4.16",
    "7.56",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5",
@@ -7688,7 +7688,7 @@
    "2.62",
    "3.77",
    "6.86",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5",
@@ -7745,7 +7745,7 @@
    "3.08",
    "4.22",
    "7.92",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5",
@@ -7802,7 +7802,7 @@
    "2.81",
    "3.98",
    "6.96",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw",
@@ -7859,7 +7859,7 @@
    "3.01",
    "4.28",
    "7.54",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw",
@@ -7916,7 +7916,7 @@
    "3.16",
    "4.34",
    "7.65",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw",
@@ -7973,7 +7973,7 @@
    "2.64",
    "3.73",
    "6.58",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw",
@@ -8030,7 +8030,7 @@
    "3.10",
    "4.33",
    "7.67",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw",
@@ -8087,7 +8087,7 @@
    "2.73",
    "3.81",
    "6.64",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1",
@@ -8144,7 +8144,7 @@
    "2.96",
    "4.20",
    "7.72",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1",
@@ -8201,7 +8201,7 @@
    "3.02",
    "4.26",
    "7.76",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1",
@@ -8258,7 +8258,7 @@
    "2.66",
    "3.84",
    "6.96",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1",
@@ -8315,7 +8315,7 @@
    "3.09",
    "4.43",
    "8.26",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1",
@@ -8372,7 +8372,7 @@
    "2.65",
    "3.68",
    "6.81",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2",
@@ -8429,7 +8429,7 @@
    "3.05",
    "4.36",
    "7.88",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2",
@@ -8486,7 +8486,7 @@
    "3.03",
    "4.22",
    "7.72",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2",
@@ -8543,7 +8543,7 @@
    "2.65",
    "3.88",
    "7.02",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2",
@@ -8600,7 +8600,7 @@
    "3.10",
    "4.45",
    "8.27",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2",
@@ -8657,7 +8657,7 @@
    "2.67",
    "3.73",
    "6.84",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl",
@@ -8714,7 +8714,7 @@
    "2.94",
    "4.23",
    "7.79",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl",
@@ -8771,7 +8771,7 @@
    "3.01",
    "4.21",
    "7.72",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl",
@@ -8828,7 +8828,7 @@
    "2.63",
    "3.81",
    "6.98",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl",
@@ -8885,7 +8885,7 @@
    "3.13",
    "4.38",
    "8.16",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl",
@@ -8942,7 +8942,7 @@
    "2.72",
    "3.79",
    "6.91",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lr3e4",
@@ -8999,7 +8999,7 @@
    "2.94",
    "4.27",
    "7.81",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lr3e4",
@@ -9056,7 +9056,7 @@
    "3.01",
    "4.19",
    "7.64",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lr3e4",
@@ -9113,7 +9113,7 @@
    "2.63",
    "3.81",
    "6.98",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lr3e4",
@@ -9170,7 +9170,7 @@
    "3.10",
    "4.47",
    "8.36",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lr3e4",
@@ -9227,7 +9227,7 @@
    "2.80",
    "3.91",
    "6.98",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd9_k1536",
@@ -9284,7 +9284,7 @@
    "3.01",
    "4.43",
    "7.94",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd9_k1536",
@@ -9341,7 +9341,7 @@
    "3.18",
    "4.41",
    "7.95",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd9_k1536",
@@ -9398,7 +9398,7 @@
    "2.79",
    "4.02",
    "7.16",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd9_k1536",
@@ -9455,7 +9455,7 @@
    "3.20",
    "4.65",
    "8.60",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd9_k1536",
@@ -9512,7 +9512,7 @@
    "2.68",
    "3.70",
    "7.23",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_noecg",
@@ -9569,7 +9569,7 @@
    "3.07",
    "4.49",
    "8.07",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_noecg",
@@ -9626,7 +9626,7 @@
    "3.04",
    "4.41",
    "8.16",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_noecg",
@@ -9683,7 +9683,7 @@
    "2.79",
    "3.98",
    "7.27",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_noecg",
@@ -9740,7 +9740,7 @@
    "3.32",
    "4.82",
    "8.64",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_noecg",
@@ -9797,7 +9797,7 @@
    "2.76",
    "3.75",
    "6.95",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_trainval",
@@ -9854,7 +9854,7 @@
    "3.06",
    "4.36",
    "8.00",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_trainval",
@@ -9911,7 +9911,7 @@
    "3.07",
    "4.34",
    "7.89",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_trainval",
@@ -9968,7 +9968,7 @@
    "2.72",
    "3.81",
    "6.88",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_trainval",
@@ -10025,7 +10025,7 @@
    "3.14",
    "4.42",
    "7.97",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_trainval",
@@ -10082,7 +10082,7 @@
    "2.79",
    "3.97",
    "7.07",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_echo",
@@ -10139,7 +10139,7 @@
    "2.95",
    "4.23",
    "7.79",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_echo",
@@ -10196,7 +10196,7 @@
    "3.00",
    "4.21",
    "7.73",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_echo",
@@ -10253,7 +10253,7 @@
    "2.63",
    "3.82",
    "6.99",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_echo",
@@ -10310,7 +10310,7 @@
    "3.10",
    "4.43",
    "8.26",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_echo",
@@ -10367,7 +10367,7 @@
    "2.72",
    "3.78",
    "6.91",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond5_ppvwave_wd3",
@@ -10424,7 +10424,7 @@
    "3.07",
    "4.32",
    "7.44",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond5_ppvwave_wd3",
@@ -10481,7 +10481,7 @@
    "3.16",
    "4.36",
    "8.00",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond5_ppvwave_wd3",
@@ -10538,7 +10538,7 @@
    "2.81",
    "3.99",
    "7.38",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond5_ppvwave_wd3",
@@ -10595,7 +10595,7 @@
    "3.10",
    "4.39",
    "8.04",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond5_ppvwave_wd3",
@@ -10652,7 +10652,7 @@
    "2.95",
    "4.13",
    "7.42",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3",
@@ -10709,7 +10709,7 @@
    "3.05",
    "4.29",
    "7.42",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3",
@@ -10766,7 +10766,7 @@
    "3.15",
    "4.33",
    "7.98",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3",
@@ -10823,7 +10823,7 @@
    "2.80",
    "3.97",
    "7.36",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3",
@@ -10880,7 +10880,7 @@
    "3.08",
    "4.37",
    "8.02",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3",
@@ -10937,7 +10937,7 @@
    "2.94",
    "4.11",
    "7.41",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_loglabel",
@@ -10994,7 +10994,7 @@
    "3.09",
    "4.21",
    "7.26",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_loglabel",
@@ -11051,7 +11051,7 @@
    "3.20",
    "4.45",
    "8.05",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_loglabel",
@@ -11108,7 +11108,7 @@
    "2.78",
    "3.94",
    "7.19",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_loglabel",
@@ -11165,7 +11165,7 @@
    "3.06",
    "4.24",
    "7.52",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_loglabel",
@@ -11222,7 +11222,7 @@
    "2.92",
    "3.95",
    "6.89",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_expout",
@@ -11279,7 +11279,7 @@
    "3.21",
    "4.43",
    "7.51",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_expout",
@@ -11336,7 +11336,7 @@
    "3.22",
    "4.41",
    "7.97",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_expout",
@@ -11393,7 +11393,7 @@
    "2.86",
    "4.03",
    "7.47",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_expout",
@@ -11450,7 +11450,7 @@
    "3.14",
    "4.46",
    "8.18",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_expout",
@@ -11507,7 +11507,7 @@
    "3.04",
    "4.25",
    "7.64",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond4_ppvwave_wd3_loglabel",
@@ -11564,7 +11564,7 @@
    "3.09",
    "4.25",
    "7.30",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond4_ppvwave_wd3_loglabel",
@@ -11621,7 +11621,7 @@
    "3.22",
    "4.48",
    "8.10",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond4_ppvwave_wd3_loglabel",
@@ -11678,7 +11678,7 @@
    "2.78",
    "3.96",
    "7.21",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond4_ppvwave_wd3_loglabel",
@@ -11735,7 +11735,7 @@
    "3.08",
    "4.25",
    "7.54",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_cardiac_mcvp1hz_20min_cond4_ppvwave_wd3_loglabel",
@@ -11792,7 +11792,7 @@
    "2.95",
    "3.98",
    "6.92",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3",
@@ -11849,7 +11849,7 @@
    "2.99",
    "4.31",
    "7.79",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3",
@@ -11906,7 +11906,7 @@
    "3.10",
    "4.30",
    "7.73",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3",
@@ -11963,7 +11963,7 @@
    "2.79",
    "3.95",
    "7.17",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3",
@@ -12020,7 +12020,7 @@
    "3.07",
    "4.37",
    "8.11",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3",
@@ -12077,7 +12077,7 @@
    "2.80",
    "3.90",
    "6.76",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_mae",
@@ -12134,7 +12134,7 @@
    "3.31",
    "4.41",
    "7.35",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_mae",
@@ -12191,7 +12191,7 @@
    "3.05",
    "4.26",
    "7.39",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_mae",
@@ -12248,7 +12248,7 @@
    "2.81",
    "3.89",
    "6.88",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_mae",
@@ -12305,7 +12305,7 @@
    "3.12",
    "4.14",
    "7.27",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_mae",
@@ -12362,7 +12362,7 @@
    "3.09",
    "4.52",
    "7.54",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ks1",
@@ -12419,7 +12419,7 @@
    "3.35",
    "4.46",
    "7.54",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ks1",
@@ -12476,7 +12476,7 @@
    "3.21",
    "4.52",
    "7.93",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ks1",
@@ -12533,7 +12533,7 @@
    "2.83",
    "3.97",
    "7.21",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ks1",
@@ -12590,7 +12590,7 @@
    "3.06",
    "4.00",
    "6.96",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ks1",
@@ -12647,7 +12647,7 @@
    "2.99",
    "4.24",
    "7.12",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
@@ -12704,7 +12704,7 @@
    "3.41",
    "4.56",
    "7.71",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
@@ -12761,7 +12761,7 @@
    "3.15",
    "4.45",
    "7.77",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
@@ -12818,7 +12818,7 @@
    "2.84",
    "4.02",
    "7.17",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
@@ -12875,7 +12875,7 @@
    "3.09",
    "4.05",
    "7.04",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
@@ -12932,7 +12932,7 @@
    "2.90",
    "4.10",
    "6.70",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks1",
@@ -12989,7 +12989,7 @@
    "3.00",
    "4.31",
    "7.77",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks1",
@@ -13046,7 +13046,7 @@
    "3.08",
    "4.29",
    "7.74",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks1",
@@ -13103,7 +13103,7 @@
    "2.69",
    "3.87",
    "7.03",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks1",
@@ -13160,7 +13160,7 @@
    "3.07",
    "4.37",
    "8.10",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks1",
@@ -13217,7 +13217,7 @@
    "2.73",
    "3.82",
    "6.70",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1",
@@ -13274,7 +13274,7 @@
    "2.96",
    "4.20",
    "7.72",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1",
@@ -13331,7 +13331,7 @@
    "3.02",
    "4.26",
    "7.76",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1",
@@ -13388,7 +13388,7 @@
    "2.66",
    "3.84",
    "6.96",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1",
@@ -13445,7 +13445,7 @@
    "3.09",
    "4.43",
    "8.26",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1",
@@ -13502,7 +13502,7 @@
    "2.65",
    "3.68",
    "6.81",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ks2",
@@ -13559,7 +13559,7 @@
    "3.24",
    "4.42",
    "7.65",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ks2",
@@ -13616,7 +13616,7 @@
    "3.19",
    "4.36",
    "7.67",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ks2",
@@ -13673,7 +13673,7 @@
    "2.87",
    "4.04",
    "7.34",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ks2",
@@ -13730,7 +13730,7 @@
    "3.01",
    "4.00",
    "7.00",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ks2",
@@ -13787,7 +13787,7 @@
    "3.05",
    "4.42",
    "7.26",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks2",
@@ -13844,7 +13844,7 @@
    "3.26",
    "4.50",
    "7.81",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks2",
@@ -13901,7 +13901,7 @@
    "3.09",
    "4.30",
    "7.57",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks2",
@@ -13958,7 +13958,7 @@
    "2.81",
    "4.05",
    "7.31",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks2",
@@ -14015,7 +14015,7 @@
    "3.05",
    "4.05",
    "7.11",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks2",
@@ -14072,7 +14072,7 @@
    "3.08",
    "4.39",
    "6.97",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks2",
@@ -14129,7 +14129,7 @@
    "3.06",
    "4.40",
    "7.86",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks2",
@@ -14186,7 +14186,7 @@
    "3.14",
    "4.32",
    "7.74",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks2",
@@ -14243,7 +14243,7 @@
    "2.67",
    "3.90",
    "7.09",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks2",
@@ -14300,7 +14300,7 @@
    "3.08",
    "4.38",
    "8.11",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks2",
@@ -14357,7 +14357,7 @@
    "2.74",
    "3.85",
    "6.70",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2",
@@ -14414,7 +14414,7 @@
    "3.05",
    "4.36",
    "7.88",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2",
@@ -14471,7 +14471,7 @@
    "3.03",
    "4.22",
    "7.72",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2",
@@ -14528,7 +14528,7 @@
    "2.65",
    "3.88",
    "7.02",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2",
@@ -14585,7 +14585,7 @@
    "3.10",
    "4.45",
    "8.27",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2",
@@ -14642,7 +14642,7 @@
    "2.67",
    "3.73",
    "6.84",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_q40",
@@ -14699,7 +14699,7 @@
    "3.25",
    "4.38",
    "7.39",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_q40",
@@ -14756,7 +14756,7 @@
    "3.02",
    "4.25",
    "7.41",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_q40",
@@ -14813,7 +14813,7 @@
    "2.77",
    "3.79",
    "6.91",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_q40",
@@ -14870,7 +14870,7 @@
    "3.15",
    "4.15",
    "7.17",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_q40",
@@ -14927,7 +14927,7 @@
    "3.00",
    "4.43",
    "7.59",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_q60",
@@ -14984,7 +14984,7 @@
    "3.33",
    "4.54",
    "7.48",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_q60",
@@ -15041,7 +15041,7 @@
    "3.15",
    "4.30",
    "7.48",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_q60",
@@ -15098,7 +15098,7 @@
    "3.00",
    "4.07",
    "7.04",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_q60",
@@ -15155,7 +15155,7 @@
    "3.15",
    "4.22",
    "7.45",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_q60",
@@ -15212,7 +15212,7 @@
    "3.15",
    "4.77",
    "7.96",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_all",
@@ -15269,7 +15269,7 @@
    "2.96",
    "4.29",
    "8.03",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_all",
@@ -15326,7 +15326,7 @@
    "2.92",
    "4.23",
    "7.92",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_all",
@@ -15383,7 +15383,7 @@
    "2.65",
    "3.73",
    "7.11",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_all",
@@ -15440,7 +15440,7 @@
    "3.10",
    "4.31",
    "8.28",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_abl_all",
@@ -15497,7 +15497,7 @@
    "2.79",
    "3.74",
    "7.03",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd1",
@@ -15554,7 +15554,7 @@
    "2.99",
    "4.10",
    "7.36",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd1",
@@ -15611,7 +15611,7 @@
    "2.92",
    "4.12",
    "7.46",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd1",
@@ -15668,7 +15668,7 @@
    "2.63",
    "3.76",
    "6.80",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd1",
@@ -15725,7 +15725,7 @@
    "3.02",
    "4.18",
    "7.80",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd1",
@@ -15782,7 +15782,7 @@
    "2.75",
    "3.88",
    "6.65",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd5",
@@ -15839,7 +15839,7 @@
    "2.99",
    "4.38",
    "8.01",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd5",
@@ -15896,7 +15896,7 @@
    "3.06",
    "4.26",
    "7.86",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd5",
@@ -15953,7 +15953,7 @@
    "2.66",
    "3.87",
    "7.11",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd5",
@@ -16010,7 +16010,7 @@
    "3.15",
    "4.58",
    "8.44",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd5",
@@ -16067,7 +16067,7 @@
    "2.74",
    "3.81",
    "7.11",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd10",
@@ -16124,7 +16124,7 @@
    "3.05",
    "4.53",
    "8.24",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd10",
@@ -16181,7 +16181,7 @@
    "3.24",
    "4.38",
    "8.13",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd10",
@@ -16238,7 +16238,7 @@
    "2.75",
    "3.95",
    "7.29",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd10",
@@ -16295,7 +16295,7 @@
    "3.26",
    "4.76",
    "8.62",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd10",
@@ -16352,7 +16352,7 @@
    "2.80",
    "3.89",
    "7.33",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd3_invstd",
@@ -16409,7 +16409,7 @@
    "2.94",
    "4.21",
    "7.57",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd3_invstd",
@@ -16466,7 +16466,7 @@
    "2.98",
    "4.21",
    "7.60",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd3_invstd",
@@ -16523,7 +16523,7 @@
    "2.66",
    "3.78",
    "6.87",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd3_invstd",
@@ -16580,7 +16580,7 @@
    "3.11",
    "4.43",
    "8.04",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd3_invstd",
@@ -16637,7 +16637,7 @@
    "2.73",
    "3.79",
    "6.74",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_q40_wd0p1",
@@ -16694,7 +16694,7 @@
    "2.93",
    "4.20",
    "8.06",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_q40_wd0p1",
@@ -16751,7 +16751,7 @@
    "3.00",
    "4.11",
    "7.80",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_q40_wd0p1",
@@ -16808,7 +16808,7 @@
    "2.63",
    "3.72",
    "7.09",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_q40_wd0p1",
@@ -16865,7 +16865,7 @@
    "3.12",
    "4.25",
    "8.25",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_q40_wd0p1",
@@ -16922,7 +16922,7 @@
    "2.75",
    "3.62",
    "6.90",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_causaldx",
@@ -16979,7 +16979,7 @@
    "3.24",
    "4.41",
    "7.64",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_causaldx",
@@ -17036,7 +17036,7 @@
    "3.05",
    "4.36",
    "7.72",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_causaldx",
@@ -17093,7 +17093,7 @@
    "2.88",
    "4.02",
    "7.27",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_causaldx",
@@ -17150,7 +17150,7 @@
    "3.16",
    "4.22",
    "7.46",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_causaldx",
@@ -17207,7 +17207,7 @@
    "3.13",
    "4.45",
    "7.72",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "mover_pap_ref",
@@ -26333,7 +26333,7 @@
    "mover_ci_mimic_co",
    "f0",
    "mover/pipeline = e1cc86b",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 08:57",
    "",
@@ -26390,7 +26390,7 @@
    "mover_ci_mimic_co",
    "f2",
    "mover/pipeline = e1cc86b",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 08:57",
    "",
@@ -26447,7 +26447,7 @@
    "mover_ci_mimic_co",
    "f1",
    "mover/pipeline = e1cc86b",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 08:57",
    "",
@@ -26504,7 +26504,7 @@
    "mover_ci_mimic_co",
    "f3",
    "mover/pipeline = e1cc86b",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 08:57",
    "",
@@ -26561,7 +26561,7 @@
    "mover_ci_mimic_co",
    "f4",
    "mover/pipeline = e1cc86b",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 08:57",
    "",
@@ -26954,7 +26954,7 @@
    "3.30",
    "4.48",
    "7.46",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_top10",
@@ -27011,7 +27011,7 @@
    "3.35",
    "4.62",
    "8.00",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_top10",
@@ -27068,7 +27068,7 @@
    "3.39",
    "4.87",
    "8.31",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_top10",
@@ -27125,7 +27125,7 @@
    "3.38",
    "4.50",
    "8.09",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_top10",
@@ -27182,7 +27182,7 @@
    "3.42",
    "4.89",
    "8.21",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_unitflag",
@@ -27239,7 +27239,7 @@
    "3.24",
    "4.73",
    "8.21",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_unitflag",
@@ -27296,7 +27296,7 @@
    "3.28",
    "4.59",
    "8.13",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_unitflag",
@@ -27353,7 +27353,7 @@
    "3.48",
    "5.10",
    "8.85",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_unitflag",
@@ -27410,7 +27410,7 @@
    "3.48",
    "4.86",
    "8.83",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_unitflag",
@@ -27467,7 +27467,7 @@
    "3.42",
    "4.79",
    "8.14",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_units3",
@@ -27524,7 +27524,7 @@
    "3.14",
    "4.66",
    "7.99",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_units3",
@@ -27581,7 +27581,7 @@
    "3.34",
    "4.63",
    "7.90",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_units3",
@@ -27638,7 +27638,7 @@
    "3.38",
    "5.02",
    "8.77",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_units3",
@@ -27695,7 +27695,7 @@
    "3.23",
    "4.46",
    "8.13",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_units3",
@@ -27752,7 +27752,7 @@
    "3.37",
    "4.86",
    "8.27",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz",
@@ -27809,7 +27809,7 @@
    "3.28",
    "4.73",
    "8.19",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz",
@@ -27866,7 +27866,7 @@
    "3.24",
    "4.75",
    "8.41",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz",
@@ -27923,7 +27923,7 @@
    "3.16",
    "4.76",
    "8.46",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz",
@@ -27980,7 +27980,7 @@
    "3.24",
    "4.32",
    "7.63",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz",
@@ -28037,7 +28037,7 @@
    "3.32",
    "4.63",
    "7.91",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5",
@@ -28094,7 +28094,7 @@
    "3.33",
    "4.84",
    "8.36",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5",
@@ -28151,7 +28151,7 @@
    "3.50",
    "4.82",
    "8.19",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5",
@@ -28208,7 +28208,7 @@
    "3.60",
    "5.42",
    "9.41",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5",
@@ -28265,7 +28265,7 @@
    "3.62",
    "4.90",
    "8.76",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5",
@@ -28322,7 +28322,7 @@
    "3.50",
    "4.90",
    "8.18",
-   ""
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_5min",
@@ -28379,7 +28379,7 @@
    "3.39",
    "4.71",
    "7.63",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_5min",
@@ -28436,7 +28436,7 @@
    "3.27",
    "4.57",
    "7.83",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_5min",
@@ -28493,7 +28493,7 @@
    "3.03",
    "4.47",
    "7.65",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_5min",
@@ -28550,7 +28550,7 @@
    "3.38",
    "4.68",
    "8.18",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_5min",
@@ -28607,7 +28607,7 @@
    "3.22",
    "4.41",
    "7.16",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_10min",
@@ -28664,7 +28664,7 @@
    "3.15",
    "4.40",
    "7.58",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_10min",
@@ -28721,7 +28721,7 @@
    "3.10",
    "4.36",
    "7.64",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_10min",
@@ -28778,7 +28778,7 @@
    "3.10",
    "4.54",
    "8.11",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_10min",
@@ -28835,7 +28835,7 @@
    "3.34",
    "4.58",
    "8.11",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_10min",
@@ -28892,7 +28892,7 @@
    "3.16",
    "4.51",
    "7.46",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_25min",
@@ -28949,7 +28949,7 @@
    "3.31",
    "4.50",
    "7.63",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_25min",
@@ -29006,7 +29006,7 @@
    "3.17",
    "4.55",
    "8.08",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_25min",
@@ -29063,7 +29063,7 @@
    "2.90",
    "4.13",
    "7.29",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_25min",
@@ -29120,7 +29120,7 @@
    "3.20",
    "4.28",
    "7.54",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_25min",
@@ -29177,7 +29177,7 @@
    "2.98",
    "4.20",
    "7.15",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min",
@@ -29234,7 +29234,7 @@
    "3.36",
    "4.45",
    "7.46",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min",
@@ -29291,7 +29291,7 @@
    "3.16",
    "4.45",
    "7.76",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min",
@@ -29348,7 +29348,7 @@
    "2.90",
    "4.09",
    "7.32",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min",
@@ -29405,7 +29405,7 @@
    "3.05",
    "4.10",
    "7.18",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min",
@@ -29462,7 +29462,7 @@
    "2.98",
    "4.38",
    "7.44",
-   "tzag_elita: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_qcomp_wd0p1",
@@ -29753,7 +29753,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p1_ks1",
    "f0",
    "feat/rnn-council = dba662f",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -29867,7 +29867,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p1_ks1",
    "f1",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -29981,7 +29981,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p1_ks1",
    "f4",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30038,7 +30038,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p1_ks2",
    "f0",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30095,7 +30095,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p1_ks2",
    "f2",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30152,7 +30152,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p1_ks2",
    "f1",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30209,7 +30209,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p1_ks2",
    "f3",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30266,7 +30266,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p1_ks2",
    "f4",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30323,7 +30323,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks1",
    "f0",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30380,7 +30380,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks1",
    "f2",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30437,7 +30437,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks1",
    "f1",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30494,7 +30494,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks1",
    "f3",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30551,7 +30551,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks1",
    "f4",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30608,7 +30608,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks2",
    "f0",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30665,7 +30665,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks2",
    "f2",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30722,7 +30722,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks2",
    "f1",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30779,7 +30779,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks2",
    "f3",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30836,7 +30836,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks2",
    "f4",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30893,7 +30893,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p03",
    "f0",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -30950,7 +30950,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p03",
    "f2",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31007,7 +31007,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p03",
    "f1",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31064,7 +31064,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p03",
    "f3",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31121,7 +31121,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p03",
    "f4",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31178,7 +31178,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p3",
    "f0",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31235,7 +31235,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p3",
    "f2",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31292,7 +31292,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p3",
    "f1",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31349,7 +31349,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p3",
    "f3",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31406,7 +31406,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p3",
    "f4",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31463,7 +31463,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q35_wd0p1",
    "f0",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31520,7 +31520,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q35_wd0p1",
    "f2",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31577,7 +31577,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q35_wd0p1",
    "f1",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31634,7 +31634,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q35_wd0p1",
    "f3",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31691,7 +31691,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q35_wd0p1",
    "f4",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31748,7 +31748,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q45_wd0p1",
    "f0",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31805,7 +31805,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q45_wd0p1",
    "f2",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31862,7 +31862,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q45_wd0p1",
    "f1",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31919,7 +31919,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q45_wd0p1",
    "f3",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -31976,7 +31976,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q45_wd0p1",
    "f4",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -32033,7 +32033,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd0p3",
    "f0",
    "feat/rnn-council = dba662f",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -32090,7 +32090,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd0p3",
    "f2",
    "feat/rnn-council = dba662f",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -32147,7 +32147,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd0p3",
    "f1",
    "feat/rnn-council = dba662f",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -32204,7 +32204,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd0p3",
    "f3",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -32261,7 +32261,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd0p3",
    "f4",
    "feat/rnn-council = dba662f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:21",
    "",
@@ -32318,7 +32318,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_wd1",
    "f0",
    "feat/rnn-council = 9387823",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -32375,7 +32375,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_wd1",
    "f2",
    "feat/rnn-council = 9387823",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -32432,7 +32432,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_wd1",
    "f1",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -32489,7 +32489,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_wd1",
    "f3",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -32546,7 +32546,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_wd1",
    "f4",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -32603,7 +32603,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_beatgru_wd1",
    "f0",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -32660,7 +32660,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_beatgru_wd1",
    "f2",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -32717,7 +32717,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_beatgru_wd1",
    "f1",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -32774,7 +32774,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_beatgru_wd1",
    "f3",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -32831,7 +32831,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_beatgru_wd1",
    "f4",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -32888,7 +32888,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_gru1hz_sole_skip_wd1",
    "f0",
    "feat/rnn-council = 9387823",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -32945,7 +32945,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_gru1hz_sole_skip_wd1",
    "f2",
    "feat/rnn-council = 9387823",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33002,7 +33002,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_gru1hz_sole_skip_wd1",
    "f1",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33059,7 +33059,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_gru1hz_sole_skip_wd1",
    "f3",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33116,7 +33116,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_gru1hz_sole_skip_wd1",
    "f4",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33173,7 +33173,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_log_wd1",
    "f0",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33230,7 +33230,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_log_wd1",
    "f2",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33287,7 +33287,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_log_wd1",
    "f1",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33344,7 +33344,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_log_wd1",
    "f3",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33401,7 +33401,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_log_wd1",
    "f4",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33743,7 +33743,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_q40_wd0p1",
    "f0",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33800,7 +33800,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_q40_wd0p1",
    "f2",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33857,7 +33857,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_q40_wd0p1",
    "f1",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33914,7 +33914,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_q40_wd0p1",
    "f3",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -33971,7 +33971,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_q40_wd0p1",
    "f4",
    "feat/rnn-council = 9387823",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:49",
    "",
@@ -34028,7 +34028,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_wd1",
    "f0",
    "feat/rnn-council = 9f2c4c7",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:53",
    "",
@@ -34085,7 +34085,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_wd1",
    "f2",
    "feat/rnn-council = 9f2c4c7",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:53",
    "",
@@ -34142,7 +34142,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_wd1",
    "f1",
    "feat/rnn-council = 9f2c4c7",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:53",
    "",
@@ -34199,7 +34199,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_wd1",
    "f3",
    "feat/rnn-council = 9f2c4c7",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 02:53",
    "",
@@ -34256,7 +34256,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_wd1",
    "f4",
    "feat/rnn-council = 9f2c4c7",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:53",
    "",
@@ -34313,7 +34313,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_beatgru_wd1",
    "f0",
    "feat/rnn-council = 9f2c4c7",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:53",
    "",
@@ -34370,7 +34370,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_beatgru_wd1",
    "f2",
    "feat/rnn-council = 9f2c4c7",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:53",
    "",
@@ -34427,7 +34427,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_beatgru_wd1",
    "f1",
    "feat/rnn-council = 9f2c4c7",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:53",
    "",
@@ -34484,7 +34484,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_beatgru_wd1",
    "f3",
    "feat/rnn-council = 9f2c4c7",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:53",
    "",
@@ -34541,7 +34541,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_beatgru_wd1",
    "f4",
    "feat/rnn-council = 9f2c4c7",
-   "",
+   "athena",
    "Cancelled",
    "11-19 02:53",
    "",
@@ -34883,7 +34883,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd1_ks2",
    "f0",
    "feat/rnn-council = d4f6a57",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -34940,7 +34940,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd1_ks2",
    "f2",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -34997,7 +34997,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd1_ks2",
    "f1",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -35054,7 +35054,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd1_ks2",
    "f3",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -35111,7 +35111,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd1_ks2",
    "f4",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -35168,7 +35168,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_wd1",
    "f0",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -35225,7 +35225,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_wd1",
    "f2",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -35282,7 +35282,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_wd1",
    "f1",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -35339,7 +35339,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_wd1",
    "f3",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -35396,7 +35396,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_wd1",
    "f4",
    "feat/rnn-council = d4f6a57",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -36593,7 +36593,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_q40_wd0p1",
    "f0",
    "feat/rnn-council = d4f6a57",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -36650,7 +36650,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_q40_wd0p1",
    "f2",
    "feat/rnn-council = d4f6a57",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -36707,7 +36707,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_q40_wd0p1",
    "f1",
    "feat/rnn-council = d4f6a57",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -36764,7 +36764,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_q40_wd0p1",
    "f3",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -36821,7 +36821,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_q40_wd0p1",
    "f4",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -36878,7 +36878,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_log_wd1",
    "f0",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -36935,7 +36935,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_log_wd1",
    "f2",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -36992,7 +36992,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_log_wd1",
    "f1",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37049,7 +37049,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_log_wd1",
    "f3",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37106,7 +37106,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_log_wd1",
    "f4",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37163,7 +37163,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd0p3",
    "f0",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37220,7 +37220,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd0p3",
    "f2",
    "feat/rnn-council = d4f6a57",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37277,7 +37277,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd0p3",
    "f1",
    "feat/rnn-council = d4f6a57",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37334,7 +37334,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd0p3",
    "f3",
    "feat/rnn-council = d4f6a57",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37391,7 +37391,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd0p3",
    "f4",
    "feat/rnn-council = d4f6a57",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37733,7 +37733,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q40_wd0p3",
    "f0",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37790,7 +37790,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q40_wd0p3",
    "f2",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37847,7 +37847,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q40_wd0p3",
    "f1",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37904,7 +37904,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q40_wd0p3",
    "f3",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -37961,7 +37961,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q40_wd0p3",
    "f4",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -38303,7 +38303,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q45_wd0p1",
    "f0",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -38360,7 +38360,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q45_wd0p1",
    "f2",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -38417,7 +38417,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q45_wd0p1",
    "f1",
    "feat/rnn-council = d4f6a57",
-   "",
+   "athena",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -38474,7 +38474,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q45_wd0p1",
    "f3",
    "feat/rnn-council = d4f6a57",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -38531,7 +38531,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q45_wd0p1",
    "f4",
    "feat/rnn-council = d4f6a57",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 04:21",
    "",
@@ -40868,7 +40868,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_q40_wd0p03_ks1",
    "f0",
    "feat/rnn-council = fd87f7e",
-   "",
+   "athena",
    "Cancelled",
    "11-19 09:11",
    "",
@@ -40925,7 +40925,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_q40_wd0p03_ks1",
    "f2",
    "feat/rnn-council = fd87f7e",
-   "",
+   "athena",
    "Cancelled",
    "11-19 09:11",
    "",
@@ -40982,7 +40982,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_q40_wd0p03_ks1",
    "f1",
    "feat/rnn-council = fd87f7e",
-   "",
+   "athena",
    "Cancelled",
    "11-19 09:11",
    "",
@@ -41039,7 +41039,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_q40_wd0p03_ks1",
    "f3",
    "feat/rnn-council = fd87f7e",
-   "",
+   "athena",
    "Cancelled",
    "11-19 09:11",
    "",
@@ -41096,7 +41096,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_q40_wd0p03_ks1",
    "f4",
    "feat/rnn-council = fd87f7e",
-   "",
+   "athena",
    "Cancelled",
    "11-19 09:11",
    "",
@@ -41153,7 +41153,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctx_wd1",
    "f0",
    "feat/rnn-council = c50fdc0",
-   "",
+   "athena",
    "Cancelled",
    "11-19 10:15",
    "",
@@ -41210,7 +41210,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctx_wd1",
    "f2",
    "feat/rnn-council = c50fdc0",
-   "",
+   "athena",
    "Cancelled",
    "11-19 10:15",
    "",
@@ -41267,7 +41267,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctx_wd1",
    "f1",
    "feat/rnn-council = c50fdc0",
-   "",
+   "athena",
    "Cancelled",
    "11-19 10:15",
    "",
@@ -41324,7 +41324,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctx_wd1",
    "f3",
    "feat/rnn-council = c50fdc0",
-   "",
+   "athena",
    "Cancelled",
    "11-19 10:15",
    "",
@@ -41381,7 +41381,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctx_wd1",
    "f4",
    "feat/rnn-council = c50fdc0",
-   "",
+   "athena",
    "Cancelled",
    "11-19 10:15",
    "",
@@ -41438,7 +41438,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctxecho_q40_wd0p03",
    "f0",
    "feat/rnn-council = 70b3c5f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 10:21",
    "",
@@ -41495,7 +41495,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctxecho_q40_wd0p03",
    "f2",
    "feat/rnn-council = 70b3c5f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 10:21",
    "",
@@ -41552,7 +41552,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctxecho_q40_wd0p03",
    "f1",
    "feat/rnn-council = 70b3c5f",
-   "",
+   "athena",
    "Cancelled",
    "11-19 10:21",
    "",
@@ -41609,7 +41609,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctxecho_q40_wd0p03",
    "f3",
    "feat/rnn-council = 70b3c5f",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 10:21",
    "",
@@ -41666,7 +41666,7 @@
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctxecho_q40_wd0p03",
    "f4",
    "feat/rnn-council = 70b3c5f",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-19 10:21",
    "",
@@ -42863,7 +42863,7 @@
    "frames_v3_cv5_er0_rocket_nohist",
    "f0",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -42920,7 +42920,7 @@
    "frames_v3_cv5_er0_rocket_nohist",
    "f2",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -42977,7 +42977,7 @@
    "frames_v3_cv5_er0_rocket_nohist",
    "f1",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43034,7 +43034,7 @@
    "frames_v3_cv5_er0_rocket_nohist",
    "f3",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43091,7 +43091,7 @@
    "frames_v3_cv5_er0_rocket_nohist",
    "f4",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43148,7 +43148,7 @@
    "frames_v3_cv5_er1_physio_nohist",
    "f0",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43205,7 +43205,7 @@
    "frames_v3_cv5_er1_physio_nohist",
    "f2",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43262,7 +43262,7 @@
    "frames_v3_cv5_er1_physio_nohist",
    "f1",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43319,7 +43319,7 @@
    "frames_v3_cv5_er1_physio_nohist",
    "f3",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43376,7 +43376,7 @@
    "frames_v3_cv5_er1_physio_nohist",
    "f4",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43433,7 +43433,7 @@
    "frames_v3_cv5_er2_physionet_nohist",
    "f0",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43490,7 +43490,7 @@
    "frames_v3_cv5_er2_physionet_nohist",
    "f2",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43547,7 +43547,7 @@
    "frames_v3_cv5_er2_physionet_nohist",
    "f1",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43604,7 +43604,7 @@
    "frames_v3_cv5_er2_physionet_nohist",
    "f3",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43661,7 +43661,7 @@
    "frames_v3_cv5_er2_physionet_nohist",
    "f4",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43718,7 +43718,7 @@
    "frames_v3_cv5_er3_rocket_vitals",
    "f0",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43775,7 +43775,7 @@
    "frames_v3_cv5_er3_rocket_vitals",
    "f2",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43832,7 +43832,7 @@
    "frames_v3_cv5_er3_rocket_vitals",
    "f1",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43889,7 +43889,7 @@
    "frames_v3_cv5_er3_rocket_vitals",
    "f3",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -43946,7 +43946,7 @@
    "frames_v3_cv5_er3_rocket_vitals",
    "f4",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -44003,7 +44003,7 @@
    "frames_v3_cv5_er4_physio_vitals",
    "f0",
    "feat/rnn-council = 41002ec",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -44060,7 +44060,7 @@
    "frames_v3_cv5_er4_physio_vitals",
    "f2",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -44117,7 +44117,7 @@
    "frames_v3_cv5_er4_physio_vitals",
    "f1",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -44174,7 +44174,7 @@
    "frames_v3_cv5_er4_physio_vitals",
    "f3",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -44231,7 +44231,7 @@
    "frames_v3_cv5_er4_physio_vitals",
    "f4",
    "feat/rnn-council = 41002ec",
-   "",
+   "athena",
    "Cancelled",
    "11-25 03:23",
    "",
@@ -44288,7 +44288,7 @@
    "co_repro_abp_ecg",
    "f0",
    "mover/pipeline = 7931f08",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 12:00",
    "",
@@ -44345,7 +44345,7 @@
    "co_repro_abp_ecg",
    "f2",
    "mover/pipeline = 7931f08",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 12:00",
    "",
@@ -44402,7 +44402,7 @@
    "co_repro_abp_ecg",
    "f1",
    "mover/pipeline = 7931f08",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 12:00",
    "",
@@ -44459,7 +44459,7 @@
    "co_repro_abp_ecg",
    "f3",
    "mover/pipeline = 7931f08",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 12:00",
    "",
@@ -44516,7 +44516,7 @@
    "co_repro_abp_ecg",
    "f4",
    "mover/pipeline = 7931f08",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 12:00",
    "",
@@ -44858,7 +44858,7 @@
    "co_repro_demo_only",
    "f0",
    "mover/pipeline = 7931f08",
-   "",
+   "tzag_elita",
    "Cancelled",
    "11-25 12:00",
    "",
@@ -44915,7 +44915,7 @@
    "co_repro_demo_only",
    "f2",
    "mover/pipeline = 7931f08",
-   "",
+   "athena",
    "Cancelled",
    "11-25 12:00",
    "",
@@ -44972,7 +44972,7 @@
    "co_repro_demo_only",
    "f1",
    "mover/pipeline = 7931f08",
-   "",
+   "athena",
    "Cancelled",
    "11-25 12:00",
    "",
@@ -45029,7 +45029,7 @@
    "co_repro_demo_only",
    "f3",
    "mover/pipeline = 7931f08",
-   "",
+   "athena",
    "Cancelled",
    "11-25 12:00",
    "",
@@ -45086,7 +45086,7 @@
    "co_repro_demo_only",
    "f4",
    "mover/pipeline = 7931f08",
-   "",
+   "athena",
    "Cancelled",
    "11-25 12:00",
    "",
@@ -72554,7 +72554,7 @@
    "3.39",
    "5.19",
    "9.26",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre60_lin",
@@ -72611,7 +72611,7 @@
    "3.44",
    "4.85",
    "8.68",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre60_lin",
@@ -72668,7 +72668,7 @@
    "3.29",
    "4.74",
    "8.17",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre60_lin",
@@ -72725,7 +72725,7 @@
    "3.82",
    "5.57",
    "9.62",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre60_lin",
@@ -72782,7 +72782,7 @@
    "3.27",
    "4.38",
    "7.59",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_gbdt",
@@ -72839,7 +72839,7 @@
    "3.43",
    "5.16",
    "9.20",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_gbdt",
@@ -72896,7 +72896,7 @@
    "3.48",
    "4.99",
    "9.04",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_gbdt",
@@ -72953,7 +72953,7 @@
    "3.19",
    "4.67",
    "8.19",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_gbdt",
@@ -73010,7 +73010,7 @@
    "4.00",
    "5.78",
    "10.12",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_gbdt",
@@ -73067,7 +73067,7 @@
    "3.41",
    "4.56",
    "7.84",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_lin",
@@ -73124,7 +73124,7 @@
    "3.38",
    "5.12",
    "9.15",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_lin",
@@ -73181,7 +73181,7 @@
    "3.43",
    "4.87",
    "8.78",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_lin",
@@ -73238,7 +73238,7 @@
    "3.24",
    "4.69",
    "8.17",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_lin",
@@ -73295,7 +73295,7 @@
    "3.82",
    "5.51",
    "9.53",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "frames_v3_cv5_hz1_mh_pre5x60_lin",
@@ -73352,7 +73352,7 @@
    "3.22",
    "4.29",
    "7.55",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_csru_hz1_mh_pre60_lin",
@@ -73409,7 +73409,7 @@
    "3.02",
    "4.36",
    "7.64",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_csru_hz1_mh_pre60_lin",
@@ -73466,7 +73466,7 @@
    "2.97",
    "4.06",
    "7.06",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_csru_hz1_mh_pre60_lin",
@@ -73523,7 +73523,7 @@
    "3.24",
    "3.94",
    "6.21",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_csru_hz1_mh_pre60_lin",
@@ -73580,7 +73580,7 @@
    "3.30",
    "4.47",
    "7.24",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_csru_hz1_mh_pre60_lin",
@@ -73637,7 +73637,7 @@
    "3.35",
    "4.26",
    "6.90",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_csru_hz1_mh_pre60_lin",
@@ -73694,7 +73694,7 @@
    "2.68",
    "4.01",
    "7.65",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_csru_hz1_mh_pre60_lin",
@@ -73751,7 +73751,7 @@
    "2.53",
    "3.49",
    "6.60",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_csru_hz1_mh_pre60_lin",
@@ -73808,7 +73808,7 @@
    "2.59",
    "3.28",
    "5.70",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_csru_hz1_mh_pre60_lin",
@@ -73865,7 +73865,7 @@
    "2.80",
    "4.06",
    "7.33",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_csru_hz1_mh_pre60_lin",
@@ -73922,7 +73922,7 @@
    "3.15",
    "3.98",
    "6.67",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_cc_hz1_mh_pre60_lin",
@@ -73979,7 +73979,7 @@
    "3.48",
    "5.20",
    "9.05",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_cc_hz1_mh_pre60_lin",
@@ -74036,7 +74036,7 @@
    "3.60",
    "4.96",
    "8.62",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_cc_hz1_mh_pre60_lin",
@@ -74093,7 +74093,7 @@
    "3.63",
    "4.76",
    "7.66",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_cc_hz1_mh_pre60_lin",
@@ -74150,7 +74150,7 @@
    "3.73",
    "5.17",
    "8.49",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_cc_hz1_mh_pre60_lin",
@@ -74207,7 +74207,7 @@
    "3.51",
    "4.56",
    "7.64",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_cc_hz1_mh_pre60_lin",
@@ -74264,7 +74264,7 @@
    "3.34",
    "5.18",
    "9.38",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_cc_hz1_mh_pre60_lin",
@@ -74321,7 +74321,7 @@
    "3.46",
    "4.81",
    "8.73",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_cc_hz1_mh_pre60_lin",
@@ -74378,7 +74378,7 @@
    "3.29",
    "4.58",
    "7.78",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_cc_hz1_mh_pre60_lin",
@@ -74435,7 +74435,7 @@
    "3.58",
    "5.22",
    "9.10",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_cc_hz1_mh_pre60_lin",
@@ -74492,7 +74492,7 @@
    "3.43",
    "4.45",
    "7.69",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_all_hz1_mh_pre60_lin",
@@ -74549,7 +74549,7 @@
    "3.51",
    "5.21",
    "9.01",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_all_hz1_mh_pre60_lin",
@@ -74606,7 +74606,7 @@
    "3.57",
    "4.98",
    "8.59",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_all_hz1_mh_pre60_lin",
@@ -74663,7 +74663,7 @@
    "3.58",
    "4.85",
    "7.95",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_all_hz1_mh_pre60_lin",
@@ -74720,7 +74720,7 @@
    "3.89",
    "5.46",
    "9.04",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "joint_all_hz1_mh_pre60_lin",
@@ -74777,7 +74777,7 @@
    "3.38",
    "4.49",
    "7.55",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_all_hz1_mh_pre60_lin",
@@ -74834,7 +74834,7 @@
    "3.39",
    "5.19",
    "9.26",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_all_hz1_mh_pre60_lin",
@@ -74891,7 +74891,7 @@
    "3.44",
    "4.85",
    "8.68",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_all_hz1_mh_pre60_lin",
@@ -74948,7 +74948,7 @@
    "3.29",
    "4.74",
    "8.17",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_all_hz1_mh_pre60_lin",
@@ -75005,7 +75005,7 @@
    "3.82",
    "5.57",
    "9.62",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_all_hz1_mh_pre60_lin",
@@ -75062,7 +75062,7 @@
    "3.27",
    "4.38",
    "7.59",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_csru_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75119,7 +75119,7 @@
    "2.75",
    "3.66",
    "6.71",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_csru_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75176,7 +75176,7 @@
    "2.54",
    "3.60",
    "6.60",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_csru_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75233,7 +75233,7 @@
    "2.19",
    "2.83",
    "5.15",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_csru_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75290,7 +75290,7 @@
    "2.43",
    "3.55",
    "6.77",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_csru_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75347,7 +75347,7 @@
    "2.53",
    "3.24",
    "5.46",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_cc_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75404,7 +75404,7 @@
    "2.94",
    "4.32",
    "8.00",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_cc_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75461,7 +75461,7 @@
    "3.42",
    "4.65",
    "8.49",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_cc_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75518,7 +75518,7 @@
    "2.67",
    "3.68",
    "6.61",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_cc_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75575,7 +75575,7 @@
    "3.12",
    "4.53",
    "8.34",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_cc_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75632,7 +75632,7 @@
    "3.04",
    "4.16",
    "6.94",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75689,7 +75689,7 @@
    "3.11",
    "4.52",
    "8.07",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75746,7 +75746,7 @@
    "3.24",
    "4.55",
    "8.26",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75803,7 +75803,7 @@
    "2.62",
    "3.85",
    "6.98",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75860,7 +75860,7 @@
    "3.19",
    "4.42",
    "7.95",
-   "athena: copied"
+   "waits for the run's analysis"
   ],
   [
    "mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel",
@@ -75917,7 +75917,7 @@
    "2.83",
    "3.86",
    "6.79",
-   "athena: copied"
+   "waits for the run's analysis"
   ]
  ],
  "heat": [
@@ -77270,8 +77270,8 @@
     "athena",
     "a100-public",
     "8",
-    "585/1024",
-    "439",
+    "577/1024",
+    "447",
     "64/64",
     "0",
     "0",
@@ -77306,8 +77306,8 @@
     "athena",
     "cpu-amd",
     "9",
-    "661/1152",
-    "491",
+    "653/1152",
+    "499",
     "72/72",
     "0",
     "3",
@@ -77414,8 +77414,8 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "3282/4960",
-    "1678",
+    "3286/4960",
+    "1674",
     "248/248",
     "0",
     "0",
@@ -77438,8 +77438,8 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "3282/4960",
-    "1678",
+    "3286/4960",
+    "1674",
     "248/248",
     "0",
     "0",
@@ -77450,10 +77450,10 @@
     "tzag_elita",
     "sandbox",
     "1",
-    "26/160",
-    "134",
-    "0/8",
-    "8",
+    "36/160",
+    "124",
+    "1/8",
+    "7",
     "1",
     "0",
     ""
@@ -77481,9 +77481,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "1h00",
+    "1h04",
     "n310",
-    "2:59:45",
+    "2:55:39",
     "4c 16G"
    ],
    [
@@ -77493,31 +77493,31 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "36m",
+    "40m",
     "n310",
-    "3:23:48",
+    "3:19:42",
     "2c 8G"
    ],
    [
     "athena",
-    "368446",
+    "368549",
     "scheduler",
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "32m",
+    "1m",
     "n310",
-    "3:27:48",
+    "3:58:14",
     "2c 8G"
    ],
    [
     "athena",
-    "368514",
+    "368548",
     "sched_watch",
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "8m",
+    "2m",
     "BeginTime",
     "10:00",
     "1c 1G"
@@ -77529,9 +77529,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "1h39",
+    "1h43",
     "sandbox",
-    "2:20:17",
+    "2:16:11",
     "4c 32G"
    ],
    [
@@ -77541,7 +77541,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "1h49",
+    "1h53",
     "Priority",
     "1-00:00:00",
     "4c 32G"
@@ -77553,7 +77553,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "1h48",
+    "1h52",
     "Priority",
     "1-00:00:00",
     "4c 32G"
@@ -77565,7 +77565,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "1h30",
+    "1h34",
     "Priority",
     "3:00:00",
     "24c 96G"
