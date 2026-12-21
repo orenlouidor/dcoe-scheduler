@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 19:51:56",
+ "generated": "2026-12-21 19:54:14",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -5693,7 +5693,7 @@
    "2.63",
    "3.81",
    "6.98",
-   "tzag_elita: failed"
+   "tzag_elita: copying"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3",
@@ -5750,7 +5750,7 @@
    "3.09",
    "4.44",
    "8.27",
-   "tzag_elita: failed"
+   "tzag_elita: copying"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3",
@@ -78061,19 +78061,19 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "30m",
+    "33m",
     "n308",
-    "3:29:16",
+    "3:26:59",
     "2c 8G"
    ],
    [
     "athena",
-    "369444",
+    "369449",
     "sched_watch",
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "10m",
+    "2m",
     "BeginTime",
     "10:00",
     "1c 1G"
@@ -78085,9 +78085,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "2h05",
+    "2h07",
     "sandbox",
-    "1:54:31",
+    "1:52:14",
     "4c 32G"
    ],
    [
@@ -78097,9 +78097,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "1h03",
+    "1h05",
     "sandbox",
-    "2:56:29",
+    "2:54:12",
     "4c 32G"
    ],
    [
@@ -78109,7 +78109,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "9h39",
+    "9h41",
     "Priority",
     "3:00:00",
     "24c 96G"
@@ -78121,7 +78121,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "5h12",
+    "5h15",
     "Priority",
     "1-00:00:00",
     "4c 32G"
@@ -78133,7 +78133,7 @@
     "sandbox",
     "sandbox_spot_720",
     "PENDING",
-    "2h14",
+    "2h16",
     "BeginTime",
     "4:00:00",
     "12c 48G"
@@ -78153,6 +78153,28 @@
    "Error"
   ],
   "rows": [
+   [
+    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3",
+    "f3",
+    "athena",
+    "tzag_elita",
+    "done",
+    "12-21 19:52",
+    "1m",
+    "1",
+    "ly after 10 min.\nQuestions: hpc-admin@technion.ac.il\nConnection closed by 172.25.0.202 port 22\nkex_exchange_identificati"
+   ],
+   [
+    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3",
+    "f1",
+    "athena",
+    "tzag_elita",
+    "done",
+    "12-21 19:52",
+    "1m",
+    "1",
+    "ly after 10 min.\nQuestions: hpc-admin@technion.ac.il\nConnection closed by 172.25.0.202 port 22\nkex_exchange_identificati"
+   ],
    [
     "mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel",
     "f4",
@@ -79273,28 +79295,6 @@
     "12-21 13:59",
     "5m",
     "2",
-    "ly after 10 min.\nQuestions: hpc-admin@technion.ac.il\nConnection closed by 172.25.0.202 port 22\nkex_exchange_identificati"
-   ],
-   [
-    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3",
-    "f3",
-    "athena",
-    "tzag_elita",
-    "failed",
-    "12-21 13:49",
-    "1m",
-    "3",
-    "ly after 10 min.\nQuestions: hpc-admin@technion.ac.il\nConnection closed by 172.25.0.202 port 22\nkex_exchange_identificati"
-   ],
-   [
-    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3",
-    "f1",
-    "athena",
-    "tzag_elita",
-    "failed",
-    "12-21 13:49",
-    "1m",
-    "3",
     "ly after 10 min.\nQuestions: hpc-admin@technion.ac.il\nConnection closed by 172.25.0.202 port 22\nkex_exchange_identificati"
    ],
    [
