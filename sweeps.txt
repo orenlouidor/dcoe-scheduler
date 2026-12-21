@@ -277,3 +277,5 @@ mimic_all_hz1_mh_pre60_lin @ exp/hz1-pre60-lin    # idem, the MIMIC part alone
 mimic_csru_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/hz1-pre60-lin   # 2026-12-18 (Oren): the cardiac cond4 ppvwave wd3 loglabel recipe with 30 min of mCVP/HR and no cond_afib, on the MIMIC CSRU patients of mimic_csru_hz1_mh_pre60_lin (MIMICcccv5 lists)
 mimic_cc_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/hz1-pre60-lin     # idem, MIMIC CCU + CSRU
 mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/hz1-pre60-lin    # idem, MIMIC all five units
+mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/rocket-level-median   # 2026-12-21 (Oren): mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel with the CVP waveform replaced by one value, the median of the 1 Hz mCVP over its 60 s; same curation
+mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel @ exp/rocket-level-median                 # idem without the 30 min of mCVP / HR: ECG waveform + that one value + the three static inputs
