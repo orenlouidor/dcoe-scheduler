@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-21 12:39:47 (Israel time)
+# DCOE sweeps -- status at 2026-12-21 12:44:52 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1343,16 +1343,16 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 543/1024 | 481 | 56/64 | 8 | 2 | 0 |  |
-| athena | b200-shared | 2 | 149/256 | 107 | 15/16 | 0 | 0 | 0 |  |
-| athena | b200-sharir | 2 | 149/256 | 107 | 15/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 625/1152 | 527 | 64/72 | 8 | 3 | 1 | BeginTime x1 |
+| athena | a100-public | 8 | 516/1024 | 508 | 54/64 | 10 | 2 | 0 |  |
+| athena | b200-shared | 2 | 165/256 | 91 | 16/16 | 0 | 0 | 0 |  |
+| athena | b200-sharir | 2 | 165/256 | 91 | 16/16 | 0 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 602/1152 | 550 | 62/72 | 10 | 3 | 1 | BeginTime x1 |
 | athena | debug | 1 | 8/128 | 120 | 1/8 | 7 | 0 | 0 |  |
 | athena | h200-dds | 1 | 74/128 | 54 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 74/128 | 54 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-benisty | 1 | 55/128 | 73 | 6/8 | 2 | 0 | 0 |  |
-| athena | l40s-public | 1 | 82/128 | 46 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 137/256 | 119 | 14/16 | 2 | 0 | 0 |  |
+| athena | l40s-benisty | 1 | 63/128 | 65 | 7/8 | 1 | 0 | 0 |  |
+| athena | l40s-public | 1 | 86/128 | 42 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 149/256 | 107 | 15/16 | 1 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 148/256 | 108 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 148/256 | 108 | 16/16 | 0 | 0 | 0 |  |
 | tzag_elita | (unreachable) |  |  |  |  |  |  |  | tzag_elita: cannot read sites/tzag_elita.env (kex_exchange_identification: Conne |
@@ -1361,12 +1361,12 @@ Clusters: athena, tzag_elita. Updated every 5 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 368769 | scheduler | a100-public | 4d_1g | RUNNING | 3m | n307 | 3-23:56:35 | 2c 8G |
-| athena | 368775 | post_sched | a100-public | 4d_1g | RUNNING | 2m | n307 | 57:08 | 2c 8G |
-| athena | 368398 | vscode | cpu-amd | 4h_0g | RUNNING | 1h57 | n310 | 2:02:53 | 4c 16G |
-| athena | 368654 | sync_dash | cpu-amd | 4h_0g | RUNNING | 20m | n308 | 3:39:51 | 2c 4G |
-| athena | 368754 | viewer_8765 | cpu-amd | 4h_0g | RUNNING | 5m | n310 | 3:54:51 | 2c 8G |
-| athena | 368763 | sched_watch | cpu-amd | 4h_0g | PENDING | 4m | BeginTime | 10:00 | 1c 1G |
+| athena | 368769 | scheduler | a100-public | 4d_1g | RUNNING | 8m | n307 | 3-23:51:30 | 2c 8G |
+| athena | 368775 | post_sched | a100-public | 4d_1g | RUNNING | 7m | n307 | 52:03 | 2c 8G |
+| athena | 368398 | vscode | cpu-amd | 4h_0g | RUNNING | 2h02 | n310 | 1:57:48 | 4c 16G |
+| athena | 368654 | sync_dash | cpu-amd | 4h_0g | RUNNING | 25m | n308 | 3:34:46 | 2c 4G |
+| athena | 368754 | viewer_8765 | cpu-amd | 4h_0g | RUNNING | 10m | n310 | 3:49:46 | 2c 8G |
+| athena | 368763 | sched_watch | cpu-amd | 4h_0g | PENDING | 9m | BeginTime | 10:00 | 1c 1G |
 
 ## Failures
 
