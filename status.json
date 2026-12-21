@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 16:48:38",
+ "generated": "2026-12-21 16:50:13",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -76177,7 +76177,7 @@
    "rtx6k-shared,l40s-shared,a100-public",
    "1m",
    "",
-   "",
+   "Resources",
    "12-21 16:20",
    "12-21 16:45",
    "24m",
@@ -76189,7 +76189,7 @@
    "",
    "",
    "",
-   "",
+   "rtx6k-shared,l40s-shared,a100-public",
    "",
    "",
    "",
@@ -76259,7 +76259,7 @@
    "3.93",
    "5.34",
    "9.01",
-   "waits for the run's analysis"
+   "tzag_elita: copying"
   ],
   [
    "mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel",
@@ -76291,7 +76291,7 @@
    "rtx6k-shared,l40s-shared,a100-public",
    "1m",
    "",
-   "",
+   "Priority",
    "",
    "12-21 16:47",
    "",
@@ -76303,7 +76303,7 @@
    "",
    "",
    "",
-   "",
+   "rtx6k-shared,l40s-shared,a100-public",
    "",
    "",
    "",
@@ -76414,9 +76414,9 @@
    "cpu-amd",
    "12-21 16:25",
    "(12-21 17:00)",
-   "23m",
+   "25m",
    "(12-21 17:00)",
-   "15",
+   "17",
    "a100-public",
    "",
    "3.95",
@@ -76437,9 +76437,9 @@
    "f4",
    "exp/rocket-level-median = a1e834f",
    "athena",
-   "In Curation",
+   "Before Training",
    "12-21 14:43",
-   "12-21 16:47",
+   "",
    "",
    "",
    "662 / 232 / 223",
@@ -76459,14 +76459,14 @@
    "30",
    "10",
    "median",
-   "",
-   "",
-   "",
-   "",
-   "12-21 16:47",
-   "",
+   "rtx6k-shared,l40s-shared,a100-public",
    "1m",
    "",
+   "",
+   "",
+   "12-21 16:48",
+   "",
+   "Done",
    "",
    "cpu-amd",
    "",
@@ -77825,12 +77825,12 @@
   null,
   null,
   null,
-  0.3333333333333333,
+  0.25,
   null,
-  0.6666666666666666,
+  0.5,
   null,
   0.0,
-  0.0
+  0.75
  ],
  "cluster": {
   "columns": [
@@ -77890,7 +77890,7 @@
     "446",
     "72/72",
     "0",
-    "2",
+    "1",
     "1",
     "BeginTime x1"
    ],
@@ -78061,9 +78061,9 @@
     "a100-public",
     "24h_1g",
     "RUNNING",
-    "23m",
+    "25m",
     "n306",
-    "7:36:34",
+    "7:34:58",
     "12c 100G"
    ],
    [
@@ -78073,22 +78073,10 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "1h34",
+    "1h35",
     "n322",
-    "2:25:38",
+    "2:24:02",
     "2c 8G"
-   ],
-   [
-    "athena",
-    "369156",
-    "cur_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f4",
-    "cpu-amd",
-    "4h_0g",
-    "RUNNING",
-    "1m",
-    "n322",
-    "3:58:54",
-    "8c 16G"
    ],
    [
     "athena",
@@ -78097,7 +78085,7 @@
     "a100-public",
     "4d_1g",
     "PENDING",
-    "0m",
+    "1m",
     "Priority",
     "1:00:00",
     "2c 8G"
@@ -78109,7 +78097,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "0m",
+    "1m",
     "BeginTime",
     "10:00",
     "1c 1G"
@@ -78121,7 +78109,7 @@
     "rtx6k-shared,l40s-shared,a100-public",
     "24h_1g",
     "PENDING",
-    "0m",
+    "1m",
     "Priority",
     "8:00:00",
     "12c 100G"
@@ -78133,8 +78121,20 @@
     "rtx6k-shared,l40s-shared,a100-public",
     "24h_1g",
     "PENDING",
-    "0m",
+    "1m",
     "Resources",
+    "8:00:00",
+    "12c 100G"
+   ],
+   [
+    "athena",
+    "369259",
+    "dcoe_mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel_f4",
+    "rtx6k-shared,l40s-shared,a100-public",
+    "24h_1g",
+    "PENDING",
+    "0m",
+    "Priority",
     "8:00:00",
     "12c 100G"
    ],
@@ -78145,9 +78145,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "2h09",
+    "2h10",
     "sandbox",
-    "1:50:44",
+    "1:49:09",
     "4c 32G"
    ],
    [
@@ -78157,9 +78157,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "22m",
+    "24m",
     "sandbox",
-    "3:37:09",
+    "3:35:34",
     "4c 32G"
    ],
    [
@@ -78169,7 +78169,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "6h36",
+    "6h37",
     "Priority",
     "3:00:00",
     "24c 96G"
@@ -78181,7 +78181,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "2h09",
+    "2h11",
     "Priority",
     "1-00:00:00",
     "4c 32G"
@@ -78201,6 +78201,17 @@
    "Error"
   ],
   "rows": [
+   [
+    "mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel",
+    "f0",
+    "athena",
+    "tzag_elita",
+    "copying",
+    "12-21 16:50",
+    "0m",
+    "1",
+    ""
+   ],
    [
     "mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel",
     "f1",
