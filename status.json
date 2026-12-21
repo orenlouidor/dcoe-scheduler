@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 15:50:37",
+ "generated": "2026-12-21 15:52:09",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -12590,7 +12590,7 @@
    "3.06",
    "4.00",
    "6.96",
-   "tzag_elita: copying"
+   "tzag_elita: copied"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ks1",
@@ -12647,7 +12647,7 @@
    "2.99",
    "4.24",
    "7.12",
-   "tzag_elita: copying"
+   "tzag_elita: copied"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
@@ -12704,7 +12704,7 @@
    "3.41",
    "4.56",
    "7.71",
-   "tzag_elita: queued"
+   "tzag_elita: copying"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
@@ -12761,7 +12761,7 @@
    "3.15",
    "4.45",
    "7.77",
-   "tzag_elita: queued"
+   "tzag_elita: copying"
   ],
   [
    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
@@ -75930,7 +75930,7 @@
    "12-21 15:49",
    "run_20261221_152016_mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel_f0",
    "667 / 218 / 232",
-   "",
+   "12-21 15:49 trn 369111 cancelled: the fold was already done",
    "",
    "rocket",
    "ecg,mcvp,hr",
@@ -75981,7 +75981,7 @@
    "f2",
    "exp/rocket-level-median = a1e834f",
    "athena",
-   "In Curation",
+   "Before Training",
    "12-21 14:43",
    "12-21 15:21",
    "",
@@ -76003,15 +76003,15 @@
    "30",
    "10",
    "median",
-   "",
-   "",
+   "rtx6k-shared,l40s-shared,a100-public",
+   "1m",
    "",
    "",
    "12-21 15:21",
-   "(12-21 16:07)",
-   "28m",
-   "(12-21 16:07)",
-   "train 0/673 kept; validation 0/227; test 0/217",
+   "12-21 15:49",
+   "27m",
+   "Done",
+   "",
    "l40s-shared",
    "",
    "",
@@ -76061,9 +76061,9 @@
    "10",
    "median",
    "cpu-amd",
-   "1h04",
+   "1h06",
    "",
-   "QOSGrpCpuLimit",
+   "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions",
    "",
    "",
    "",
@@ -76129,7 +76129,7 @@
    "cpu-amd",
    "12-21 15:48",
    "(12-21 16:13)",
-   "2m",
+   "3m",
    "(12-21 16:13)",
    "",
    "a100-public",
@@ -76175,7 +76175,7 @@
    "10",
    "median",
    "cpu-amd",
-   "1h04",
+   "1h06",
    "",
    "QOSGrpCpuLimit",
    "",
@@ -76232,7 +76232,7 @@
    "10",
    "median",
    "cpu-amd",
-   "18m",
+   "19m",
    "",
    "QOSGrpCpuLimit",
    "",
@@ -76289,7 +76289,7 @@
    "10",
    "median",
    "cpu-amd",
-   "18m",
+   "19m",
    "",
    "QOSGrpCpuLimit",
    "",
@@ -76351,9 +76351,9 @@
    "",
    "12-21 15:44",
    "(12-21 16:00)",
-   "6m",
+   "7m",
    "(12-21 16:00)",
-   "train 340/682 (50%); validation 0/217; test 0/218",
+   "train 437/682 (64%); validation 0/217; test 0/218",
    "cpu-amd",
    "",
    "",
@@ -76403,7 +76403,7 @@
    "10",
    "median",
    "cpu-amd",
-   "30m",
+   "32m",
    "",
    "QOSGrpCpuLimit",
    "",
@@ -76460,7 +76460,7 @@
    "10",
    "median",
    "cpu-amd",
-   "4m",
+   "5m",
    "",
    "Dependency",
    "",
@@ -77822,7 +77822,7 @@
   null,
   null,
   null,
-  0.0,
+  0.5,
   0.14285714285714285,
   0.0,
   0.2857142857142857,
@@ -77856,7 +77856,7 @@
     "0",
     "1",
     "1",
-    "Resources x1"
+    "Priority x1"
    ],
    [
     "athena",
@@ -77886,22 +77886,22 @@
     "athena",
     "cpu-amd",
     "9",
-    "743/1152",
-    "409",
+    "744/1152",
+    "408",
     "72/72",
     "0",
     "2",
     "7",
-    "BeginTime x1, Dependency x1, Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1, QOSGrpCpuLimit x4"
+    "BeginTime x1, Dependency x1, QOSGrpCpuLimit x5"
    ],
    [
     "athena",
     "debug",
     "1",
-    "35/128",
-    "93",
-    "4/8",
-    "4",
+    "43/128",
+    "85",
+    "5/8",
+    "3",
     "0",
     "0",
     ""
@@ -77946,8 +77946,8 @@
     "athena",
     "l40s-public",
     "1",
-    "96/128",
-    "32",
+    "97/128",
+    "31",
     "8/8",
     "0",
     "0",
@@ -77958,8 +77958,8 @@
     "athena",
     "l40s-shared",
     "2",
-    "196/256",
-    "60",
+    "197/256",
+    "59",
     "16/16",
     "0",
     "0",
@@ -77994,8 +77994,8 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "3802/4960",
-    "1158",
+    "3790/4960",
+    "1170",
     "243/248",
     "5",
     "0",
@@ -78018,8 +78018,8 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "3802/4960",
-    "1158",
+    "3790/4960",
+    "1170",
     "243/248",
     "5",
     "0",
@@ -78061,9 +78061,9 @@
     "a100-public",
     "24h_1g",
     "RUNNING",
-    "2m",
+    "3m",
     "n313",
-    "7:57:53",
+    "7:56:22",
     "12c 100G"
    ],
    [
@@ -78073,9 +78073,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "6m",
+    "7m",
     "n308",
-    "3:53:43",
+    "3:52:12",
     "8c 16G"
    ],
    [
@@ -78085,9 +78085,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "36m",
+    "37m",
     "n322",
-    "3:23:38",
+    "3:22:07",
     "2c 8G"
    ],
    [
@@ -78097,8 +78097,8 @@
     "a100-public",
     "4d_1g",
     "PENDING",
-    "0m",
-    "Resources",
+    "1m",
+    "Priority",
     "1:00:00",
     "2c 8G"
    ],
@@ -78109,8 +78109,8 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "1h04",
-    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions",
+    "1h06",
+    "QOSGrpCpuLimit",
     "4:00:00",
     "8c 16G"
    ],
@@ -78121,7 +78121,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "1h04",
+    "1h06",
     "QOSGrpCpuLimit",
     "4:00:00",
     "8c 16G"
@@ -78133,7 +78133,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "30m",
+    "32m",
     "QOSGrpCpuLimit",
     "4:00:00",
     "8c 16G"
@@ -78145,7 +78145,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "18m",
+    "19m",
     "QOSGrpCpuLimit",
     "4:00:00",
     "8c 16G"
@@ -78157,7 +78157,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "18m",
+    "19m",
     "QOSGrpCpuLimit",
     "4:00:00",
     "8c 16G"
@@ -78169,7 +78169,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "4m",
+    "5m",
     "Dependency",
     "4:00:00",
     "8c 16G"
@@ -78181,10 +78181,22 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "2m",
+    "4m",
     "BeginTime",
     "10:00",
     "1c 1G"
+   ],
+   [
+    "athena",
+    "369165",
+    "dcoe_mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel_f2",
+    "rtx6k-shared,l40s-shared,a100-public",
+    "24h_1g",
+    "PENDING",
+    "0m",
+    "Resources",
+    "8:00:00",
+    "12c 100G"
    ],
    [
     "tzag_elita",
@@ -78193,9 +78205,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "1h11",
+    "1h12",
     "sandbox",
-    "2:48:45",
+    "2:47:14",
     "4c 32G"
    ],
    [
@@ -78205,9 +78217,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "19m",
+    "21m",
     "sandbox",
-    "3:40:31",
+    "3:39:00",
     "4c 32G"
    ],
    [
@@ -78217,7 +78229,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "5h38",
+    "5h39",
     "Priority",
     "3:00:00",
     "24c 96G"
@@ -78229,7 +78241,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "1h11",
+    "1h13",
     "Priority",
     "1-00:00:00",
     "4c 32G"
@@ -78249,6 +78261,28 @@
    "Error"
   ],
   "rows": [
+   [
+    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
+    "f2",
+    "athena",
+    "tzag_elita",
+    "done",
+    "12-21 15:51",
+    "1m",
+    "1",
+    ""
+   ],
+   [
+    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
+    "f0",
+    "athena",
+    "tzag_elita",
+    "done",
+    "12-21 15:51",
+    "1m",
+    "1",
+    ""
+   ],
    [
     "frames_v3_cv5_mcvp1hz_top10_30min_ks1",
     "f4",
@@ -80952,28 +80986,6 @@
     "pending",
     "11-17 02:45",
     "5m",
-    "0",
-    ""
-   ],
-   [
-    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
-    "f2",
-    "athena",
-    "tzag_elita",
-    "pending",
-    "11-17 02:25",
-    "5m",
-    "0",
-    ""
-   ],
-   [
-    "frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1",
-    "f0",
-    "athena",
-    "tzag_elita",
-    "pending",
-    "11-17 02:20",
-    "4m",
     "0",
     ""
    ],
