@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-22 12:02:29 (Israel time)
+# DCOE sweeps -- status at 2026-12-22 12:04:11 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2124,19 +2124,19 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 183/256 | 73 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 132/256 | 124 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 132/256 | 124 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3268/4960 | 1692 | 241/248 | 7 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3278/4960 | 1682 | 241/248 | 7 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 98/128 | 30 |  |  | 0 | 1 | Priority x1 |
-| tzag_elita | power-gpu | 31 | 3268/4960 | 1692 | 241/248 | 7 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 104/160 | 56 | 8/8 | 0 | 1 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3278/4960 | 1682 | 241/248 | 7 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 106/160 | 54 | 8/8 | 0 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 370073 | scheduler | cpu-amd | 4h_0g | RUNNING | 34m | n308 | 3:25:18 | 2c 8G |
-| athena | 370151 | sched_watch | cpu-amd | 4h_0g | PENDING | 5m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 476646 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h12 | sandbox | 1:47:16 | 4c 32G |
-| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 25h49 | Priority | 3:00:00 | 24c 96G |
+| athena | 370073 | scheduler | cpu-amd | 4h_0g | RUNNING | 36m | n308 | 3:23:35 | 2c 8G |
+| athena | 370151 | sched_watch | cpu-amd | 4h_0g | PENDING | 7m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 476646 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h14 | sandbox | 1:45:33 | 4c 32G |
+| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 25h51 | Priority | 3:00:00 | 24c 96G |
 
 ## Failures
 
