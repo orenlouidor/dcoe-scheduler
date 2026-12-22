@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-22 19:16:18 (Israel time)
+# DCOE sweeps -- status at 2026-12-22 19:17:57 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2127,17 +2127,17 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | tzag_elita | compute-gpu | 31 | 3072/4960 | 1888 | 248/248 | 0 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 98/128 | 30 |  |  | 0 | 1 | Priority x1 |
 | tzag_elita | power-gpu | 31 | 3072/4960 | 1888 | 248/248 | 0 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 84/160 | 76 | 6/8 | 2 | 1 | 0 |  |
+| tzag_elita | sandbox | 1 | 90/160 | 70 | 6/8 | 2 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 370400 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h48 | n308 | 11:57 | 2c 8G |
-| athena | 371008 | scheduler | cpu-amd | 4h_0g | PENDING | 48m | Dependency | 4:00:00 | 2c 8G |
-| athena | 371067 | sched_watch | cpu-amd | 4h_0g | PENDING | 7m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 478606 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 1h24 | sandbox | 2:35:24 | 4c 32G |
-| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 33h03 | Priority | 3:00:00 | 24c 96G |
+| athena | 370400 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h49 | n308 | 10:19 | 2c 8G |
+| athena | 371008 | scheduler | cpu-amd | 4h_0g | PENDING | 49m | Dependency | 4:00:00 | 2c 8G |
+| athena | 371067 | sched_watch | cpu-amd | 4h_0g | PENDING | 9m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 478606 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 1h26 | sandbox | 2:33:46 | 4c 32G |
+| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 33h05 | Priority | 3:00:00 | 24c 96G |
 
 ## Failures
 
