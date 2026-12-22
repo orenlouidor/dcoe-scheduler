@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-22 03:19:19 (Israel time)
+# DCOE sweeps -- status at 2026-12-22 03:20:45 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2112,10 +2112,10 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 622/1024 | 402 | 60/64 | 4 | 0 | 0 |  |
+| athena | a100-public | 8 | 630/1024 | 394 | 60/64 | 4 | 0 | 0 |  |
 | athena | b200-shared | 2 | 226/256 | 30 | 14/16 | 2 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 226/256 | 30 | 14/16 | 2 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 710/1152 | 442 | 68/72 | 4 | 1 | 2 | BeginTime x1, Dependency x1 |
+| athena | cpu-amd | 9 | 718/1152 | 434 | 68/72 | 4 | 1 | 2 | BeginTime x1, Dependency x1 |
 | athena | debug | 1 | 0/128 | 128 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 67/128 | 61 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 67/128 | 61 | 8/8 | 0 | 0 | 0 |  |
@@ -2127,17 +2127,17 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | tzag_elita | compute-gpu | 31 | 3176/4960 | 1784 | 243/248 | 5 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 68/128 | 60 |  |  | 0 | 1 | Priority x1 |
 | tzag_elita | power-gpu | 31 | 3176/4960 | 1784 | 243/248 | 5 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 66/160 | 94 | 3/8 | 5 | 1 | 0 |  |
+| tzag_elita | sandbox | 1 | 68/160 | 92 | 3/8 | 5 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 369618 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h53 | n322 | 6:51 | 2c 8G |
-| athena | 369861 | scheduler | cpu-amd | 4h_0g | PENDING | 53m | Dependency | 4:00:00 | 2c 8G |
-| athena | 369868 | sched_watch | cpu-amd | 4h_0g | PENDING | 10m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 475206 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 1h31 | sandbox | 2:28:59 | 4c 32G |
-| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 17h06 | Priority | 3:00:00 | 24c 96G |
+| athena | 369618 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h54 | n322 | 5:25 | 2c 8G |
+| athena | 369861 | scheduler | cpu-amd | 4h_0g | PENDING | 54m | Dependency | 4:00:00 | 2c 8G |
+| athena | 369873 | sched_watch | cpu-amd | 4h_0g | PENDING | 1m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 475206 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 1h32 | sandbox | 2:27:33 | 4c 32G |
+| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 17h08 | Priority | 3:00:00 | 24c 96G |
 
 ## Failures
 
