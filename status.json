@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22 16:02:40",
+ "generated": "2026-12-22 16:04:27",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -77850,10 +77850,10 @@
     "athena",
     "a100-public",
     "8",
-    "638/1024",
-    "386",
-    "61/64",
-    "3",
+    "663/1024",
+    "361",
+    "63/64",
+    "1",
     "0",
     "0",
     ""
@@ -77886,13 +77886,13 @@
     "athena",
     "cpu-amd",
     "9",
-    "720/1152",
-    "432",
-    "69/72",
-    "3",
+    "745/1152",
+    "407",
+    "71/72",
     "1",
     "1",
-    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1"
+    "1",
+    "QOSGrpCpuLimit x1"
    ],
    [
     "athena",
@@ -77994,10 +77994,10 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "2968/4960",
-    "1992",
-    "243/248",
-    "5",
+    "3008/4960",
+    "1952",
+    "248/248",
+    "0",
     "0",
     "0",
     ""
@@ -78018,10 +78018,10 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "2968/4960",
-    "1992",
-    "243/248",
-    "5",
+    "3008/4960",
+    "1952",
+    "248/248",
+    "0",
     "0",
     "0",
     ""
@@ -78030,10 +78030,10 @@
     "tzag_elita",
     "sandbox",
     "1",
-    "58/160",
-    "102",
-    "3/8",
-    "5",
+    "54/160",
+    "106",
+    "2/8",
+    "6",
     "1",
     "0",
     ""
@@ -78061,9 +78061,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "34m",
+    "36m",
     "n308",
-    "3:25:36",
+    "3:23:49",
     "2c 8G"
    ],
    [
@@ -78073,8 +78073,8 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "22m",
-    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions",
+    "24m",
+    "QOSGrpCpuLimit",
     "10:00",
     "1c 1G"
    ],
@@ -78085,9 +78085,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "2h11",
+    "2h13",
     "sandbox",
-    "1:48:21",
+    "1:46:33",
     "4c 32G"
    ],
    [
@@ -78097,7 +78097,7 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "29h50",
+    "29h51",
     "Priority",
     "3:00:00",
     "24c 96G"
