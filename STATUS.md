@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-22 10:36:18 (Israel time)
+# DCOE sweeps -- status at 2026-12-22 10:40:14 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2124,20 +2124,20 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 191/256 | 65 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 132/256 | 124 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 132/256 | 124 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 2858/4960 | 2102 | 231/248 | 17 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 2826/4960 | 2134 | 228/248 | 20 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 98/128 | 30 |  |  | 0 | 1 | Priority x1 |
-| tzag_elita | power-gpu | 31 | 2858/4960 | 2102 | 231/248 | 17 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 38/160 | 122 | 1/8 | 7 | 1 | 0 |  |
+| tzag_elita | power-gpu | 31 | 2826/4960 | 2134 | 228/248 | 20 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 34/160 | 126 | 1/8 | 7 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 369957 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h08 | n306 | 51:11 | 2c 8G |
-| athena | 370073 | scheduler | cpu-amd | 4h_0g | PENDING | 9m | Dependency | 4:00:00 | 2c 8G |
-| athena | 370074 | sched_watch | cpu-amd | 4h_0g | PENDING | 0m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 476646 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 46m | sandbox | 3:13:26 | 4c 32G |
-| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 24h23 | Priority | 3:00:00 | 24c 96G |
+| athena | 369957 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h12 | n306 | 47:15 | 2c 8G |
+| athena | 370073 | scheduler | cpu-amd | 4h_0g | PENDING | 13m | Dependency | 4:00:00 | 2c 8G |
+| athena | 370074 | sched_watch | cpu-amd | 4h_0g | PENDING | 4m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 476646 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 50m | sandbox | 3:09:30 | 4c 32G |
+| tzag_elita | 472441 | pp_runs_77105bf3 | cpu | spot_720 | PENDING | 24h27 | Priority | 3:00:00 | 24c 96G |
 
 ## Failures
 
