@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 06:26:55",
+ "generated": "2026-12-23 06:28:29",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -77850,10 +77850,10 @@
     "athena",
     "a100-public",
     "8",
-    "646/1024",
-    "378",
-    "64/64",
-    "0",
+    "616/1024",
+    "408",
+    "62/64",
+    "2",
     "0",
     "0",
     ""
@@ -77886,13 +77886,13 @@
     "athena",
     "cpu-amd",
     "9",
-    "731/1152",
-    "421",
-    "72/72",
-    "0",
+    "701/1152",
+    "451",
+    "70/72",
+    "2",
     "1",
     "1",
-    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1"
+    "QOSGrpCpuLimit x1"
    ],
    [
     "athena",
@@ -77994,10 +77994,10 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "3508/4960",
-    "1452",
-    "235/248",
-    "13",
+    "3512/4960",
+    "1448",
+    "236/248",
+    "12",
     "0",
     "0",
     ""
@@ -78018,10 +78018,10 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "3508/4960",
-    "1452",
-    "235/248",
-    "13",
+    "3512/4960",
+    "1448",
+    "236/248",
+    "12",
     "0",
     "0",
     ""
@@ -78061,9 +78061,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "50m",
+    "52m",
     "n311",
-    "3:09:28",
+    "3:07:53",
     "2c 8G"
    ],
    [
@@ -78073,8 +78073,8 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "23m",
-    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions",
+    "24m",
+    "QOSGrpCpuLimit",
     "10:00",
     "1c 1G"
    ],
@@ -78085,9 +78085,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "32m",
+    "34m",
     "sandbox",
-    "3:27:32",
+    "3:25:58",
     "4c 32G"
    ]
   ]
