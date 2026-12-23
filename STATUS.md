@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-23 21:54:15 (Israel time)
+# DCOE sweeps -- status at 2026-12-23 21:55:40 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2124,18 +2124,18 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 151/256 | 105 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 172/256 | 84 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 172/256 | 84 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 4140/4960 | 820 | 244/248 | 4 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 4152/4960 | 808 | 245/248 | 3 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 60/128 | 68 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 4140/4960 | 820 | 244/248 | 4 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 22/160 | 138 | 2/8 | 6 | 1 | 0 |  |
+| tzag_elita | power-gpu | 31 | 4152/4960 | 808 | 245/248 | 3 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 26/160 | 134 | 2/8 | 6 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 373457 | scheduler | cpu-amd | 4h_0g | RUNNING | 15m | n322 | 3:44:22 | 2c 8G |
-| athena | 373520 | sched_watch | cpu-amd | 4h_0g | PENDING | 0m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 484981 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 51m | sandbox | 3:08:58 | 4c 32G |
+| athena | 373457 | scheduler | cpu-amd | 4h_0g | RUNNING | 17m | n322 | 3:42:57 | 2c 8G |
+| athena | 373520 | sched_watch | cpu-amd | 4h_0g | PENDING | 2m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 484981 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 52m | sandbox | 3:07:33 | 4c 32G |
 
 ## Failures
 
