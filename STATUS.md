@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-23 17:44:40 (Israel time)
+# DCOE sweeps -- status at 2026-12-23 17:46:15 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2124,18 +2124,18 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 149/256 | 107 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 172/256 | 84 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 172/256 | 84 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3582/4960 | 1378 | 232/248 | 16 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 66/128 | 62 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3582/4960 | 1378 | 232/248 | 16 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3590/4960 | 1370 | 234/248 | 14 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 74/128 | 54 |  |  | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3590/4960 | 1370 | 234/248 | 14 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 4/160 | 156 | 0/8 | 8 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 372894 | scheduler | cpu-amd | 4h_0g | RUNNING | 6m | n307 | 3:53:20 | 2c 8G |
-| athena | 372988 | sched_watch | cpu-amd | 4h_0g | PENDING | 5m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 483797 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 42m | sandbox | 3:17:52 | 4c 32G |
+| athena | 372894 | scheduler | cpu-amd | 4h_0g | RUNNING | 8m | n307 | 3:51:45 | 2c 8G |
+| athena | 372988 | sched_watch | cpu-amd | 4h_0g | PENDING | 6m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 483797 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 43m | sandbox | 3:16:17 | 4c 32G |
 
 ## Failures
 
