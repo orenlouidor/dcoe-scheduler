@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 05:54:06",
+ "generated": "2026-12-23 05:56:38",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -77892,7 +77892,7 @@
     "0",
     "1",
     "1",
-    "QOSGrpCpuLimit x1"
+    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1"
    ],
    [
     "athena",
@@ -78030,11 +78030,11 @@
     "tzag_elita",
     "sandbox",
     "1",
-    "42/160",
-    "118",
-    "4/8",
-    "4",
-    "0",
+    "22/160",
+    "138",
+    "2/8",
+    "6",
+    "1",
     "0",
     ""
    ]
@@ -78061,9 +78061,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "17m",
+    "20m",
     "n311",
-    "3:42:16",
+    "3:39:44",
     "2c 8G"
    ],
    [
@@ -78073,10 +78073,22 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "24m",
-    "QOSGrpCpuLimit",
+    "26m",
+    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions",
     "10:00",
     "1c 1G"
+   ],
+   [
+    "tzag_elita",
+    "481128",
+    "viewer_8765",
+    "sandbox",
+    "sandbox_spot_720",
+    "RUNNING",
+    "2m",
+    "sandbox",
+    "3:57:49",
+    "4c 32G"
    ]
   ]
  },
