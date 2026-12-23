@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-23 13:06:05 (Israel time)
+# DCOE sweeps -- status at 2026-12-23 13:08:49 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2124,19 +2124,19 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 142/256 | 114 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 170/256 | 86 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 170/256 | 86 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3820/4960 | 1140 | 233/248 | 15 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3744/4960 | 1216 | 230/248 | 18 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 118/128 | 10 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3820/4960 | 1140 | 233/248 | 15 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3744/4960 | 1216 | 230/248 | 18 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 78/160 | 82 | 6/8 | 2 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 372276 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h28 | n308 | 31:04 | 2c 8G |
-| athena | 372520 | scheduler | cpu-amd | 4h_0g | PENDING | 29m | Dependency | 4:00:00 | 2c 8G |
-| athena | 372552 | sched_watch | cpu-amd | 4h_0g | PENDING | 2m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 481704 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 3h10 | sandbox | 49:34 | 4c 32G |
+| athena | 372276 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h31 | n308 | 28:18 | 2c 8G |
+| athena | 372520 | scheduler | cpu-amd | 4h_0g | PENDING | 31m | Dependency | 4:00:00 | 2c 8G |
+| athena | 372552 | sched_watch | cpu-amd | 4h_0g | PENDING | 5m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 481704 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 3h13 | sandbox | 46:49 | 4c 32G |
 
 ## Failures
 
