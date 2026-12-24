@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-24 16:51:21 (Israel time)
+# DCOE sweeps -- status at 2026-12-24 16:53:15 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 121.6 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -1663,9 +1663,9 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | lr_mgh_1min_1800s | f4 | exp/wave-lenient = 0502711 | tzag_elita | Before Training | 12-24 14:55 |  |  |  | 53 / 14 / 13 |  |  | tabular | hr,sbp,dbp,map | co_wave_v3 | abp,ecg | 8 | 22 | hr,sbp,dbp,map | 1800 | -1770 | age,gender | co | 30 | 30 | median |  |  |  | its last training job 490621 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_1800s/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164438_lr_mgh_1min_1800s_f4); nothing is queued for it |  | 12-24 16:42 |  | Done |  | cpu | 12-24 16:44 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | lr_mgh_1min_300s_gbdt | f0 | exp/wave-lenient = 0502711 | tzag_elita | Before Training | 12-24 14:55 |  |  |  | 52 / 13 / 14 |  |  | tabular | hr,sbp,dbp,map | co_wave_v3 | abp,ecg | 8 | 22 | hr,sbp,dbp,map | 300 | -270 | age,gender | co | 30 | 30 | median |  |  |  | its last training job 490622 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_300s_gbdt/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164438_lr_mgh_1min_300s_gbdt_f0); nothing is queued for it |  | 12-24 16:42 |  | Done |  | cpu | 12-24 16:44 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | lr_mgh_1min_300s_gbdt | f2 | exp/wave-lenient = 0502711 | tzag_elita | Before Training | 12-24 14:55 |  |  |  | 53 / 13 / 13 |  |  | tabular | hr,sbp,dbp,map | co_wave_v3 | abp,ecg | 8 | 22 | hr,sbp,dbp,map | 300 | -270 | age,gender | co | 30 | 30 | median |  |  |  | its last training job 490623 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_300s_gbdt/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164437_lr_mgh_1min_300s_gbdt_f2); nothing is queued for it |  | 12-24 16:42 |  | Done |  | cpu | 12-24 16:44 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| lr_mgh_1min_300s_gbdt | f1 | exp/wave-lenient = 0502711 | tzag_elita | Done | 12-24 14:55 |  |  | run_20261224_164736_lr_mgh_1min_300s_gbdt_f1 | 53 / 13 / 13 |  |  | tabular | hr,sbp,dbp,map | co_wave_v3 | abp,ecg | 8 | 22 | hr,sbp,dbp,map | 300 | -270 | age,gender | co | 30 | 30 | median |  |  |  |  |  | 12-24 16:44 |  | Done |  | cpu |  |  |  | Done |  | power-gpu | 49 |  |  |  | 13 |  |  |  | 13 |  |  |  |  |
-| lr_mgh_1min_300s_gbdt | f3 | exp/wave-lenient = 0502711 | tzag_elita | Done | 12-24 14:55 |  |  | run_20261224_164736_lr_mgh_1min_300s_gbdt_f3 | 53 / 13 / 13 |  |  | tabular | hr,sbp,dbp,map | co_wave_v3 | abp,ecg | 8 | 22 | hr,sbp,dbp,map | 300 | -270 | age,gender | co | 30 | 30 | median |  |  |  |  |  | 12-24 16:44 |  | Done |  | cpu |  |  |  | Done |  | power-gpu | 50 |  |  |  | 13 |  |  |  | 12 |  |  |  |  |
-| lr_mgh_1min_300s_gbdt | f4 | exp/wave-lenient = 0502711 | tzag_elita | Done | 12-24 14:55 |  |  | run_20261224_164736_lr_mgh_1min_300s_gbdt_f4 | 53 / 14 / 13 |  |  | tabular | hr,sbp,dbp,map | co_wave_v3 | abp,ecg | 8 | 22 | hr,sbp,dbp,map | 300 | -270 | age,gender | co | 30 | 30 | median |  |  |  |  |  | 12-24 16:44 |  | Done |  | cpu |  |  |  | Done |  | power-gpu | 49 |  |  |  | 11 |  |  |  | 13 |  |  |  |  |
+| lr_mgh_1min_300s_gbdt | f1 | exp/wave-lenient = 0502711 | tzag_elita | Before Training | 12-24 14:55 |  |  |  | 53 / 13 / 13 |  |  | tabular | hr,sbp,dbp,map | co_wave_v3 | abp,ecg | 8 | 22 | hr,sbp,dbp,map | 300 | -270 | age,gender | co | 30 | 30 | median |  |  |  | its last training job 490636 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_300s_gbdt/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164736_lr_mgh_1min_300s_gbdt_f1); nothing is queued for it |  | 12-24 16:44 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| lr_mgh_1min_300s_gbdt | f3 | exp/wave-lenient = 0502711 | tzag_elita | Before Training | 12-24 14:55 |  |  |  | 53 / 13 / 13 |  |  | tabular | hr,sbp,dbp,map | co_wave_v3 | abp,ecg | 8 | 22 | hr,sbp,dbp,map | 300 | -270 | age,gender | co | 30 | 30 | median |  |  |  | its last training job 490637 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_300s_gbdt/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164736_lr_mgh_1min_300s_gbdt_f3); nothing is queued for it |  | 12-24 16:44 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| lr_mgh_1min_300s_gbdt | f4 | exp/wave-lenient = 0502711 | tzag_elita | Before Training | 12-24 14:55 |  |  |  | 53 / 14 / 13 |  |  | tabular | hr,sbp,dbp,map | co_wave_v3 | abp,ecg | 8 | 22 | hr,sbp,dbp,map | 300 | -270 | age,gender | co | 30 | 30 | median |  |  |  | its last training job 490638 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_300s_gbdt/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164736_lr_mgh_1min_300s_gbdt_f4); nothing is queued for it |  | 12-24 16:44 |  | Done |  | cpu |  |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ## Not submitted
 
@@ -2744,6 +2744,9 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | lr_mgh_1min_1800s | f4 | exp/wave-lenient | tzag_elita | Before Training | 12-24 14:55 | its last training job 490621 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_1800s/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164438_lr_mgh_1min_1800s_f4); nothing is queued for it |
 | lr_mgh_1min_300s_gbdt | f0 | exp/wave-lenient | tzag_elita | Before Training | 12-24 14:55 | its last training job 490622 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_300s_gbdt/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164438_lr_mgh_1min_300s_gbdt_f0); nothing is queued for it |
 | lr_mgh_1min_300s_gbdt | f2 | exp/wave-lenient | tzag_elita | Before Training | 12-24 14:55 | its last training job 490623 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_300s_gbdt/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164437_lr_mgh_1min_300s_gbdt_f2); nothing is queued for it |
+| lr_mgh_1min_300s_gbdt | f1 | exp/wave-lenient | tzag_elita | Before Training | 12-24 14:55 | its last training job 490636 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_300s_gbdt/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164736_lr_mgh_1min_300s_gbdt_f1); nothing is queued for it |
+| lr_mgh_1min_300s_gbdt | f3 | exp/wave-lenient | tzag_elita | Before Training | 12-24 14:55 | its last training job 490637 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_300s_gbdt/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164736_lr_mgh_1min_300s_gbdt_f3); nothing is queued for it |
+| lr_mgh_1min_300s_gbdt | f4 | exp/wave-lenient | tzag_elita | Before Training | 12-24 14:55 | its last training job 490638 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/lr_mgh_1min_300s_gbdt/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/co_signals/run_20261224_164736_lr_mgh_1min_300s_gbdt_f4); nothing is queued for it |
 
 ## Compute
 
@@ -2761,19 +2764,19 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 141/256 | 115 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 197/256 | 59 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 197/256 | 59 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3836/4960 | 1124 | 216/248 | 32 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3820/4960 | 1140 | 212/248 | 36 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 44/128 | 84 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3836/4960 | 1124 | 216/248 | 32 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3820/4960 | 1140 | 212/248 | 36 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 52/160 | 108 | 2/8 | 6 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 374468 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h10 | n306 | 49:14 | 2c 8G |
-| athena | 374771 | scheduler | cpu-amd | 4h_0g | PENDING | 11m | Dependency | 4:00:00 | 2c 8G |
-| athena | 374773 | sched_watch | cpu-amd | 4h_0g | PENDING | 10m | QOSGrpCpuLimit | 10:00 | 1c 1G |
-| tzag_elita | 488978 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 3h44 | sandbox | 15:23 | 4c 32G |
+| athena | 374468 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h12 | n306 | 47:20 | 2c 8G |
+| athena | 374771 | scheduler | cpu-amd | 4h_0g | PENDING | 13m | Dependency | 4:00:00 | 2c 8G |
+| athena | 374773 | sched_watch | cpu-amd | 4h_0g | PENDING | 12m | QOSGrpCpuLimit | 10:00 | 1c 1G |
+| tzag_elita | 488978 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 3h46 | sandbox | 13:29 | 4c 32G |
 
 ## Failures
 
