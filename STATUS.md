@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-24 11:22:15 (Israel time)
+# DCOE sweeps -- status at 2026-12-24 11:23:49 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2124,18 +2124,18 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 140/256 | 116 | 15/16 | 1 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 197/256 | 59 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 197/256 | 59 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3944/4960 | 1016 | 236/248 | 12 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3992/4960 | 968 | 241/248 | 7 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 16/128 | 112 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3944/4960 | 1016 | 236/248 | 12 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 58/160 | 102 | 2/8 | 6 | 1 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3992/4960 | 968 | 241/248 | 7 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 42/160 | 118 | 2/8 | 6 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 374263 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h42 | n306 | 2:17:45 | 2c 8G |
-| athena | 374378 | sched_watch | cpu-amd | 4h_0g | PENDING | 6m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 487840 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h16 | sandbox | 1:43:40 | 4c 32G |
+| athena | 374263 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h43 | n306 | 2:16:11 | 2c 8G |
+| athena | 374378 | sched_watch | cpu-amd | 4h_0g | PENDING | 8m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 487840 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h17 | sandbox | 1:42:06 | 4c 32G |
 
 ## Failures
 
