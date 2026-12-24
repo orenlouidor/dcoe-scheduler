@@ -279,3 +279,41 @@ mimic_cc_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/hz1-pre60-lin     # idem
 mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/hz1-pre60-lin    # idem, MIMIC all five units
 mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/rocket-level-median   # 2026-12-21 (Oren): mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel with the CVP waveform replaced by one value, the median of the 1 Hz mCVP over its 60 s; same curation
 mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel @ exp/rocket-level-median                 # idem without the 30 min of mCVP / HR: ECG waveform + that one value + the three static inputs
+# 2026-12-24 (Snir): CO on Joint/co_wave_v3 (MIMIC, VitalDB, MOVER, MGH, pooled), ABP + ECG recipe. *_ref = control; sig_* = one added signal
+# (cvp / ppg / resp / etco2 / spo2 / pap) or all; lr_* = 1 Hz input; win_* = 60 / 300 s waveforms. Pulse-contour benchmark in every run. Data on IUCC only.
+sig_mimic_ref @ exp/wave-lenient
+sig_mimic_all @ exp/wave-lenient
+sig_mimic_cvp @ exp/wave-lenient
+sig_mimic_ppg @ exp/wave-lenient
+sig_mimic_resp @ exp/wave-lenient
+lr_mimic_1hz30 @ exp/wave-lenient
+win_mimic_60 @ exp/wave-lenient
+win_mimic_300 @ exp/wave-lenient
+sig_vdb_ref @ exp/wave-lenient
+sig_vdb_all @ exp/wave-lenient
+sig_vdb_cvp @ exp/wave-lenient
+sig_vdb_etco2 @ exp/wave-lenient
+sig_vdb_spo2 @ exp/wave-lenient
+lr_vdb_1hz30 @ exp/wave-lenient
+win_vdb_60 @ exp/wave-lenient
+win_vdb_300 @ exp/wave-lenient
+sig_mover_ref @ exp/wave-lenient
+sig_mover_all @ exp/wave-lenient
+sig_mover_etco2 @ exp/wave-lenient
+sig_mover_ppg @ exp/wave-lenient
+lr_mover_1hz30 @ exp/wave-lenient
+win_mover_60 @ exp/wave-lenient
+win_mover_300 @ exp/wave-lenient
+sig_mgh_ref @ exp/wave-lenient
+sig_mgh_all @ exp/wave-lenient
+sig_mgh_cvp @ exp/wave-lenient
+sig_mgh_pap @ exp/wave-lenient
+sig_mgh_resp @ exp/wave-lenient
+lr_mgh_1hz30 @ exp/wave-lenient
+win_mgh_60 @ exp/wave-lenient
+win_mgh_300 @ exp/wave-lenient
+sig_all_ref @ exp/wave-lenient
+sig_all_all @ exp/wave-lenient
+sig_all_cvp @ exp/wave-lenient
+sig_all_etco2 @ exp/wave-lenient
+sig_all_ppg @ exp/wave-lenient
