@@ -317,3 +317,33 @@ sig_all_all @ exp/wave-lenient
 sig_all_cvp @ exp/wave-lenient
 sig_all_etco2 @ exp/wave-lenient
 sig_all_ppg @ exp/wave-lenient
+# 2026-12-24 (Snir): CO without waveforms, as pipeline runs: HR, SBP, DBP, MAP one value a second (1hz) or a minute's median (1min) over the
+# window in the name; ridge head (gbdt: trees); control sig_<set>_ref. One CPU-light fit per fold. Data on IUCC only.
+lr_mimic_1hz_8s @ exp/wave-lenient
+lr_mimic_1hz_60s @ exp/wave-lenient
+lr_mimic_1hz_300s @ exp/wave-lenient
+lr_mimic_1min_60s @ exp/wave-lenient
+lr_mimic_1min_300s @ exp/wave-lenient
+lr_mimic_1min_1800s @ exp/wave-lenient
+lr_mimic_1min_300s_gbdt @ exp/wave-lenient
+lr_vdb_1hz_8s @ exp/wave-lenient
+lr_vdb_1hz_60s @ exp/wave-lenient
+lr_vdb_1hz_300s @ exp/wave-lenient
+lr_vdb_1min_60s @ exp/wave-lenient
+lr_vdb_1min_300s @ exp/wave-lenient
+lr_vdb_1min_1800s @ exp/wave-lenient
+lr_vdb_1min_300s_gbdt @ exp/wave-lenient
+lr_mover_1hz_8s @ exp/wave-lenient
+lr_mover_1hz_60s @ exp/wave-lenient
+lr_mover_1hz_300s @ exp/wave-lenient
+lr_mover_1min_60s @ exp/wave-lenient
+lr_mover_1min_300s @ exp/wave-lenient
+lr_mover_1min_1800s @ exp/wave-lenient
+lr_mover_1min_300s_gbdt @ exp/wave-lenient
+lr_mgh_1hz_8s @ exp/wave-lenient
+lr_mgh_1hz_60s @ exp/wave-lenient
+lr_mgh_1hz_300s @ exp/wave-lenient
+lr_mgh_1min_60s @ exp/wave-lenient
+lr_mgh_1min_300s @ exp/wave-lenient
+lr_mgh_1min_1800s @ exp/wave-lenient
+lr_mgh_1min_300s_gbdt @ exp/wave-lenient
