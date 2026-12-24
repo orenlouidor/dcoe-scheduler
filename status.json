@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 17:15:36",
+ "generated": "2026-12-24 17:17:40",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -96452,16 +96452,16 @@
     "0",
     "1",
     "2",
-    "Dependency x1, QOSGrpCpuLimit x1"
+    "Dependency x1, Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1"
    ],
    [
     "athena",
     "debug",
     "1",
-    "67/128",
-    "61",
-    "5/8",
-    "3",
+    "73/128",
+    "55",
+    "6/8",
+    "2",
     "0",
     "0",
     ""
@@ -96530,8 +96530,8 @@
     "athena",
     "rtx6k-shared",
     "2",
-    "219/256",
-    "37",
+    "201/256",
+    "55",
     "16/16",
     "0",
     "0",
@@ -96542,8 +96542,8 @@
     "athena",
     "rtx6k-shocher",
     "2",
-    "219/256",
-    "37",
+    "201/256",
+    "55",
     "16/16",
     "0",
     "0",
@@ -96554,10 +96554,10 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "4048/4960",
-    "912",
-    "242/248",
-    "6",
+    "4072/4960",
+    "888",
+    "248/248",
+    "0",
     "0",
     "0",
     ""
@@ -96578,10 +96578,10 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "4048/4960",
-    "912",
-    "242/248",
-    "6",
+    "4072/4960",
+    "888",
+    "248/248",
+    "0",
     "0",
     "0",
     ""
@@ -96590,8 +96590,8 @@
     "tzag_elita",
     "sandbox",
     "1",
-    "72/160",
-    "88",
+    "76/160",
+    "84",
     "4/8",
     "4",
     "1",
@@ -96621,9 +96621,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "3h35",
+    "3h37",
     "n306",
-    "25:00",
+    "22:56",
     "2c 8G"
    ],
    [
@@ -96633,7 +96633,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "35m",
+    "37m",
     "Dependency",
     "4:00:00",
     "2c 8G"
@@ -96645,8 +96645,8 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "35m",
-    "QOSGrpCpuLimit",
+    "37m",
+    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions",
     "10:00",
     "1c 1G"
    ],
@@ -96657,9 +96657,9 @@
     "sandbox",
     "sandbox_spot_720",
     "RUNNING",
-    "8m",
+    "10m",
     "sandbox",
-    "3:51:50",
+    "3:49:46",
     "4c 32G"
    ]
   ]
