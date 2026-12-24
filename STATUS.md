@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-24 10:25:05 (Israel time)
+# DCOE sweeps -- status at 2026-12-24 10:26:41 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 108.1 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2124,18 +2124,18 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 153/256 | 103 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 204/256 | 52 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 204/256 | 52 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3828/4960 | 1132 | 224/248 | 24 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 14/128 | 114 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3828/4960 | 1132 | 224/248 | 24 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 48/160 | 112 | 4/8 | 4 | 1 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3892/4960 | 1068 | 228/248 | 20 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 12/128 | 116 |  |  | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3892/4960 | 1068 | 228/248 | 20 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 68/160 | 92 | 4/8 | 4 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 374263 | scheduler | cpu-amd | 4h_0g | RUNNING | 45m | n306 | 3:14:55 | 2c 8G |
-| athena | 374353 | sched_watch | cpu-amd | 4h_0g | PENDING | 0m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 487840 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 1h19 | sandbox | 2:40:50 | 4c 32G |
+| athena | 374263 | scheduler | cpu-amd | 4h_0g | RUNNING | 46m | n306 | 3:13:19 | 2c 8G |
+| athena | 374353 | sched_watch | cpu-amd | 4h_0g | PENDING | 2m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 487840 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 1h20 | sandbox | 2:39:14 | 4c 32G |
 
 ## Failures
 
