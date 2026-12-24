@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-24 16:57:13 (Israel time)
+# DCOE sweeps -- status at 2026-12-24 16:59:32 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 121.6 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2764,19 +2764,19 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 137/256 | 119 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 197/256 | 59 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 197/256 | 59 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3916/4960 | 1044 | 236/248 | 12 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3992/4960 | 968 | 248/248 | 0 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 44/128 | 84 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3916/4960 | 1044 | 236/248 | 12 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 52/160 | 108 | 2/8 | 6 | 1 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3992/4960 | 968 | 248/248 | 0 | 0 | 0 |  |
+| tzag_elita | sandbox | 1 | 68/160 | 92 | 4/8 | 4 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 374468 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h16 | n306 | 43:22 | 2c 8G |
-| athena | 374771 | scheduler | cpu-amd | 4h_0g | PENDING | 17m | Dependency | 4:00:00 | 2c 8G |
-| athena | 374773 | sched_watch | cpu-amd | 4h_0g | PENDING | 16m | QOSGrpCpuLimit | 10:00 | 1c 1G |
-| tzag_elita | 488978 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 3h50 | sandbox | 9:31 | 4c 32G |
+| athena | 374468 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h18 | n306 | 41:03 | 2c 8G |
+| athena | 374771 | scheduler | cpu-amd | 4h_0g | PENDING | 19m | Dependency | 4:00:00 | 2c 8G |
+| athena | 374773 | sched_watch | cpu-amd | 4h_0g | PENDING | 19m | QOSGrpCpuLimit | 10:00 | 1c 1G |
+| tzag_elita | 488978 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 3h52 | sandbox | 7:12 | 4c 32G |
 
 ## Failures
 
