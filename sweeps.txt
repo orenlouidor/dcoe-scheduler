@@ -481,3 +481,5 @@ wpap_x_vdb2mimic_cvfix @ exp/wave-lenient
 wpapL_mgh_cvfix @ exp/wave-lenient
 wpapL_mover_cvfix @ exp/wave-lenient
 wpapL_vdb_cvfix @ exp/wave-lenient
+wpapL_all_cvfix @ exp/wave-lenient        # last on purpose: long arms, spot jobs are reclaimable after 4 h
+wpapL_all_abp_cvfix @ exp/wave-lenient    # idem
