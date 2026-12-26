@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-26 04:57:29 (Israel time)
+# DCOE sweeps -- status at 2026-12-26 05:01:14 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2331,12 +2331,12 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | wpapL_vdb_cvfix | f1 | exp/wave-lenient = df2dc51 | tzag_elita | Before Training | 12-25 16:03 |  |  |  | 47 / 16 / 16 |  |  | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  | its last training job 497100 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/wpapL_vdb_cvfix/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/cvfix_pap/run_20261226_035059_wpapL_vdb_cvfix_f1); nothing is queued for it |  | 12-26 03:47 |  | Done |  | cpu | 12-26 03:50 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | wpapL_vdb_cvfix | f3 | exp/wave-lenient = df2dc51 | tzag_elita | Before Training | 12-25 16:03 | 12-26 03:47 |  |  | 48 / 15 / 16 |  |  | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  | its last training job 497103 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/wpapL_vdb_cvfix/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/cvfix_pap/run_20261226_035359_wpapL_vdb_cvfix_f3); nothing is queued for it | 12-26 03:47 | 12-26 03:49 | 1m | Done |  | cpu | 12-26 03:53 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | wpapL_vdb_cvfix | f4 | exp/wave-lenient = df2dc51 | tzag_elita | Before Training | 12-25 16:03 |  |  |  | 48 / 16 / 15 |  |  | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  | its last training job 497104 ended COMPLETED and no completed run with a test result is under /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/wpapL_vdb_cvfix/ (its run was seen at /shared/cycle4_iit_louidor_spot_prj/Runs/DCOE/cvfix_pap/run_20261226_035401_wpapL_vdb_cvfix_f4); nothing is queued for it |  | 12-26 03:50 |  | Done |  | cpu | 12-26 03:53 |  |  |  |  | power-gpu |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| wpapL_all_cvfix | f0 | exp/wave-lenient = df2dc51 | tzag_elita | In Curation | 12-25 16:23 | 12-26 04:51 |  |  | 888 / 305 / 318 | 12-26 04:49 cur 497097 no new patient for 1h01 (memory at the limit); rerun 1 | Curation tzag_elita/cpu job 497097: no new patient for 1h01 (memory at the limit) -> tzag_elita/cpu | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-26 04:51 | (12-26 05:18) | 5m | (12-26 05:18) | train 0/888; validation 168/305 (55%); test 0/318 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| wpapL_all_cvfix | f2 | exp/wave-lenient = df2dc51 | tzag_elita | In Curation | 12-25 16:23 | 12-26 04:54 |  |  | 914 / 300 / 297 | 12-26 04:51 cur 497101 no new patient for 1h01 (memory at the limit); rerun 1 | Curation tzag_elita/cpu job 497101: no new patient for 1h01 (memory at the limit) -> tzag_elita/cpu | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-26 04:54 | (12-26 05:49) | 3m | (12-26 05:49) | train 0/914; validation 58/300 (19%); test 0/297 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| wpapL_all_cvfix | f1 | exp/wave-lenient = df2dc51 | tzag_elita | In Curation | 12-25 16:23 | 12-26 04:54 |  |  | 909 / 297 / 305 |  |  | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-26 04:54 | (12-26 04:59) | 3m | (12-26 04:59) | train 77/909 (8%); validation 0/297; test 0/305 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| wpapL_all_cvfix | f3 | exp/wave-lenient = df2dc51 | tzag_elita | In Curation | 12-25 16:23 | 12-26 04:54 |  |  | 920 / 291 / 300 |  |  | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-26 04:54 | (12-26 04:59) | 3m | (12-26 04:59) | train 107/920 (12%); validation 0/291; test 0/300 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| wpapL_all_cvfix | f4 | exp/wave-lenient = df2dc51 | tzag_elita | Before Curation | 12-25 16:23 |  |  |  | 902 / 318 / 291 |  |  | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | cpu | 1h03 |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| wpapL_all_abp_cvfix | f0 | exp/wave-lenient = df2dc51 | tzag_elita | In Curation | 12-25 16:23 | 12-26 04:01 |  |  | 888 / 305 / 318 |  |  | rocket | cvp,ecg,abp,mcvp,hr,map | pap_wave_v3 | ecg,cvp,abp | 60 | -30 | mcvp,hr,map | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-26 04:01 | (12-26 05:32) | 56m | (12-26 05:32) | train 887/888 (100%); validation 0/305; test 0/318 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| wpapL_all_cvfix | f0 | exp/wave-lenient = df2dc51 | tzag_elita | In Curation | 12-25 16:23 | 12-26 04:51 |  |  | 888 / 305 / 318 | 12-26 04:49 cur 497097 no new patient for 1h01 (memory at the limit); rerun 1 | Curation tzag_elita/cpu job 497097: no new patient for 1h01 (memory at the limit) -> tzag_elita/cpu | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-26 04:51 | (12-26 05:21) | 9m | (12-26 05:21) | train 0/888; validation 303/305 (99%); test 0/318 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| wpapL_all_cvfix | f2 | exp/wave-lenient = df2dc51 | tzag_elita | In Curation | 12-25 16:23 | 12-26 04:54 |  |  | 914 / 300 / 297 | 12-26 04:51 cur 497101 no new patient for 1h01 (memory at the limit); rerun 1 | Curation tzag_elita/cpu job 497101: no new patient for 1h01 (memory at the limit) -> tzag_elita/cpu | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-26 04:54 | (12-26 05:25) | 6m | (12-26 05:25) | train 0/914; validation 162/300 (54%); test 0/297 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| wpapL_all_cvfix | f1 | exp/wave-lenient = df2dc51 | tzag_elita | In Curation | 12-25 16:23 | 12-26 04:54 |  |  | 909 / 297 / 305 |  |  | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-26 04:54 | (12-26 05:23) | 6m | (12-26 05:23) | train 169/909 (19%); validation 0/297; test 0/305 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| wpapL_all_cvfix | f3 | exp/wave-lenient = df2dc51 | tzag_elita | In Curation | 12-25 16:23 | 12-26 04:54 |  |  | 920 / 291 / 300 |  |  | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-26 04:54 | (12-26 05:17) | 6m | (12-26 05:17) | train 217/920 (24%); validation 0/291; test 0/300 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| wpapL_all_cvfix | f4 | exp/wave-lenient = df2dc51 | tzag_elita | Before Curation | 12-25 16:23 |  |  |  | 902 / 318 / 291 |  |  | rocket | cvp,ecg,mcvp,hr | pap_wave_v3 | ecg,cvp | 60 | -30 | mcvp,hr | 1800 | -1770 |  | pap | 30 | 10 | median | cpu | 1h07 |  | Dependency |  |  |  |  |  | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| wpapL_all_abp_cvfix | f0 | exp/wave-lenient = df2dc51 | tzag_elita | In Curation | 12-25 16:23 | 12-26 04:01 |  |  | 888 / 305 / 318 |  |  | rocket | cvp,ecg,abp,mcvp,hr,map | pap_wave_v3 | ecg,cvp,abp | 60 | -30 | mcvp,hr,map | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  |  | 12-26 04:01 | (12-26 05:37) | 1h00 | (12-26 05:37) | train 887/888 (100%); validation 0/305; test 0/318 | cpu |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | wpapL_all_abp_cvfix | f2 | exp/wave-lenient = df2dc51 |  | Before Curation | 12-25 16:23 |  |  |  | 914 / 300 / 297 |  |  | rocket | cvp,ecg,abp,mcvp,hr,map | pap_wave_v3 | ecg,cvp,abp | 60 | -30 | mcvp,hr,map | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  | athena: inputs missing (/rg/louidor_prj/olouidor/Datasets/Joint/pap_wave_v3, /rg/louidor_prj/olouidor/Datasets/Joint/pap_wave_v3/PatientLists/cv5/ALL4cv5_f0_hold, /rg/louidor_prj/olouidor/Datasets/Joint/pap_wave_v3/PatientLists/cv5/ALL4cv5_f0_train, ...); tzag_elita: 6 curations already queued (max_queued 6) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | wpapL_all_abp_cvfix | f1 | exp/wave-lenient = df2dc51 |  | Before Curation | 12-25 16:23 |  |  |  | 909 / 297 / 305 |  |  | rocket | cvp,ecg,abp,mcvp,hr,map | pap_wave_v3 | ecg,cvp,abp | 60 | -30 | mcvp,hr,map | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  | waits for the curation of fold 2 (they share a patient list) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | wpapL_all_abp_cvfix | f3 | exp/wave-lenient = df2dc51 |  | Before Curation | 12-25 16:23 |  |  |  | 920 / 291 / 300 |  |  | rocket | cvp,ecg,abp,mcvp,hr,map | pap_wave_v3 | ecg,cvp,abp | 60 | -30 | mcvp,hr,map | 1800 | -1770 |  | pap | 30 | 10 | median |  |  |  | waits for the curation of fold 2 (they share a patient list) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -4096,36 +4096,36 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 540/1024 | 484 | 62/64 | 2 | 0 | 0 |  |
+| athena | a100-public | 8 | 548/1024 | 476 | 63/64 | 1 | 0 | 0 |  |
 | athena | b200-shared | 2 | 138/256 | 118 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 138/256 | 118 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 619/1152 | 533 | 69/72 | 3 | 1 | 1 | BeginTime x1 |
+| athena | cpu-amd | 9 | 635/1152 | 517 | 71/72 | 1 | 1 | 1 | BeginTime x1 |
 | athena | debug | 1 | 15/128 | 113 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 60/128 | 68 | 7/8 | 1 | 0 | 0 |  |
 | athena | h200-shared | 1 | 60/128 | 68 | 7/8 | 1 | 0 | 0 |  |
 | athena | l40s-benisty | 1 | 74/128 | 54 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-public | 1 | 79/128 | 49 | 7/8 | 1 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 153/256 | 103 | 15/16 | 1 | 0 | 0 |  |
+| athena | l40s-public | 1 | 87/128 | 41 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 161/256 | 95 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 210/256 | 46 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 210/256 | 46 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 4328/4960 | 632 | 232/248 | 15 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 4288/4960 | 672 | 230/248 | 17 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 84/128 | 44 |  |  | 5 | 1 | Dependency x1 |
-| tzag_elita | power-gpu | 31 | 4328/4960 | 632 | 232/248 | 15 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 4288/4960 | 672 | 230/248 | 17 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 100/160 | 60 | 7/8 | 1 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 377321 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h34 | n307 | 1:25:35 | 2c 8G |
-| athena | 377538 | sched_watch | cpu-amd | 4h_0g | PENDING | 1m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 497102 | cur_wpapL_all_cvfix_f1 | cpu | spot_720 | RUNNING | 3m | cpu-node-02 | 7:56:54 | 8c 48G |
-| tzag_elita | 497105 | cur_wpapL_all_cvfix_f3 | cpu | spot_720 | RUNNING | 3m | cpu-node-02 | 7:56:54 | 8c 48G |
-| tzag_elita | 497109 | cur_wpapL_all_abp_cvfix_f0 | cpu | spot_720 | RUNNING | 56m | cpu-node-01 | 7:03:39 | 8c 48G |
-| tzag_elita | 497120 | cur_wpapL_all_cvfix_f0 | cpu | spot_720 | RUNNING | 5m | cpu-node-02 | 7:54:08 | 8c 48G |
-| tzag_elita | 497121 | cur_wpapL_all_cvfix_f2 | cpu | spot_720 | RUNNING | 3m | cpu-node-02 | 7:56:54 | 8c 48G |
-| tzag_elita | 496911 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h51 | sandbox | 1:08:49 | 4c 32G |
-| tzag_elita | 497106 | cur_wpapL_all_cvfix_f4 | cpu | spot_720 | PENDING | 1h03 | Dependency | 8:00:00 | 8c 48G |
+| athena | 377321 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h38 | n307 | 1:21:51 | 2c 8G |
+| athena | 377538 | sched_watch | cpu-amd | 4h_0g | PENDING | 5m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 497102 | cur_wpapL_all_cvfix_f1 | cpu | spot_720 | RUNNING | 6m | cpu-node-02 | 7:53:10 | 8c 48G |
+| tzag_elita | 497105 | cur_wpapL_all_cvfix_f3 | cpu | spot_720 | RUNNING | 6m | cpu-node-02 | 7:53:10 | 8c 48G |
+| tzag_elita | 497109 | cur_wpapL_all_abp_cvfix_f0 | cpu | spot_720 | RUNNING | 1h00 | cpu-node-01 | 6:59:55 | 8c 48G |
+| tzag_elita | 497120 | cur_wpapL_all_cvfix_f0 | cpu | spot_720 | RUNNING | 9m | cpu-node-02 | 7:50:24 | 8c 48G |
+| tzag_elita | 497121 | cur_wpapL_all_cvfix_f2 | cpu | spot_720 | RUNNING | 6m | cpu-node-02 | 7:53:10 | 8c 48G |
+| tzag_elita | 496911 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h54 | sandbox | 1:05:05 | 4c 32G |
+| tzag_elita | 497106 | cur_wpapL_all_cvfix_f4 | cpu | spot_720 | PENDING | 1h07 | Dependency | 8:00:00 | 8c 48G |
 
 ## Failures
 
