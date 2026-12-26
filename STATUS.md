@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-26 17:35:09 (Israel time)
+# DCOE sweeps -- status at 2026-12-26 17:37:32 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -4105,27 +4105,27 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | a100-public | 8 | 567/1024 | 457 | 64/64 | 0 | 0 | 0 |  |
 | athena | b200-shared | 2 | 246/256 | 10 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 246/256 | 10 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 655/1152 | 497 | 72/72 | 0 | 1 | 1 | BeginTime x1 |
-| athena | debug | 1 | 19/128 | 109 | 1/8 | 7 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 655/1152 | 497 | 72/72 | 0 | 1 | 1 | Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1 |
+| athena | debug | 1 | 35/128 | 93 | 3/8 | 5 | 0 | 0 |  |
 | athena | h200-dds | 1 | 86/128 | 42 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 86/128 | 42 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-benisty | 1 | 31/128 | 97 | 3/8 | 5 | 0 | 0 |  |
+| athena | l40s-benisty | 1 | 39/128 | 89 | 4/8 | 4 | 0 | 0 |  |
 | athena | l40s-public | 1 | 88/128 | 40 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 119/256 | 137 | 11/16 | 5 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 127/256 | 129 | 12/16 | 4 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 200/256 | 56 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 200/256 | 56 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 2812/4960 | 2148 | 183/248 | 65 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 2844/4960 | 2116 | 186/248 | 62 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 68/128 | 60 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 31 | 2812/4960 | 2148 | 183/248 | 65 | 0 | 0 |  |
+| tzag_elita | power-gpu | 31 | 2844/4960 | 2116 | 186/248 | 62 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 96/160 | 64 | 8/8 | 0 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 378081 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h03 | n322 | 56:57 | 2c 8G |
-| athena | 378478 | sched_watch | cpu-amd | 4h_0g | PENDING | 7m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 497713 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h53 | sandbox | 1:06:43 | 4c 32G |
+| athena | 378081 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h05 | n322 | 54:33 | 2c 8G |
+| athena | 378478 | sched_watch | cpu-amd | 4h_0g | PENDING | 10m | Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions | 10:00 | 1c 1G |
+| tzag_elita | 497713 | viewer_8765 | sandbox | sandbox_spot_720 | RUNNING | 2h55 | sandbox | 1:04:20 | 4c 32G |
 
 ## Failures
 
