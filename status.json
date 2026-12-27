@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27 17:34:29",
+ "generated": "2026-12-27 17:37:07",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -135572,10 +135572,10 @@
     "athena",
     "b200-shared",
     "2",
-    "246/256",
-    "10",
-    "16/16",
-    "0",
+    "77/256",
+    "179",
+    "9/16",
+    "7",
     "0",
     "0",
     ""
@@ -135584,10 +135584,10 @@
     "athena",
     "b200-sharir",
     "2",
-    "246/256",
-    "10",
-    "16/16",
-    "0",
+    "77/256",
+    "179",
+    "9/16",
+    "7",
     "0",
     "0",
     ""
@@ -135602,7 +135602,7 @@
     "0",
     "1",
     "1",
-    "BeginTime x1"
+    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1"
    ],
    [
     "athena",
@@ -135704,8 +135704,8 @@
     "tzag_elita",
     "compute-gpu",
     "31",
-    "2768/4960",
-    "2192",
+    "2752/4960",
+    "2208",
     "246/248",
     "2",
     "0",
@@ -135716,8 +135716,8 @@
     "tzag_elita",
     "cpu",
     "2",
-    "92/128",
-    "36",
+    "94/128",
+    "34",
     "",
     "",
     "0",
@@ -135728,8 +135728,8 @@
     "tzag_elita",
     "power-gpu",
     "31",
-    "2768/4960",
-    "2192",
+    "2752/4960",
+    "2208",
     "246/248",
     "2",
     "0",
@@ -135771,9 +135771,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "2h40",
+    "2h43",
     "n322",
-    "1:19:15",
+    "1:16:38",
     "2c 8G"
    ],
    [
@@ -135783,8 +135783,8 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "7m",
-    "BeginTime",
+    "10m",
+    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions",
     "10:00",
     "1c 1G"
    ]
