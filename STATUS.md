@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-29 00:39:17 (Israel time)
+# DCOE sweeps -- status at 2026-12-29 00:40:20 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2392,13 +2392,13 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | a100-public | 8 | 522/1024 | 502 | 57/64 | 7 | 0 | 0 |  |
 | athena | b200-shared | 2 | 94/256 | 162 | 10/16 | 6 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 94/256 | 162 | 10/16 | 6 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 605/1152 | 547 | 65/72 | 7 | 1 | 1 | BeginTime x1 |
+| athena | cpu-amd | 9 | 600/1152 | 552 | 65/72 | 7 | 1 | 1 | BeginTime x1 |
 | athena | debug | 1 | 23/128 | 105 | 1/8 | 7 | 0 | 0 |  |
 | athena | h200-dds | 1 | 55/128 | 73 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 55/128 | 73 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-benisty | 1 | 34/128 | 94 | 5/8 | 3 | 0 | 0 |  |
-| athena | l40s-public | 1 | 83/128 | 45 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 117/256 | 139 | 13/16 | 3 | 0 | 0 |  |
+| athena | l40s-public | 1 | 78/128 | 50 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 112/256 | 144 | 13/16 | 3 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 202/256 | 54 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 202/256 | 54 | 16/16 | 0 | 0 | 0 |  |
 | tzag_elita | (unreachable) |  |  |  |  |  |  |  | tzag_elita: cannot read sites/tzag_elita.env (olouidor@slurm-login.iucc.ac.il: P |
@@ -2407,8 +2407,8 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 386137 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h20 | n310 | 2:39:06 | 2c 8G |
-| athena | 387055 | sched_watch | cpu-amd | 4h_0g | PENDING | 5m | BeginTime | 10:00 | 1c 1G |
+| athena | 386137 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h21 | n310 | 2:38:03 | 2c 8G |
+| athena | 387055 | sched_watch | cpu-amd | 4h_0g | PENDING | 6m | BeginTime | 10:00 | 1c 1G |
 
 ## Failures
 
