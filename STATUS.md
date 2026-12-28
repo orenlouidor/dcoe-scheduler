@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-29 01:23:39 (Israel time)
+# DCOE sweeps -- status at 2026-12-29 01:24:38 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2407,8 +2407,8 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 386137 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h05 | n310 | 1:54:45 | 2c 8G |
-| athena | 387234 | sched_watch | cpu-amd | 4h_0g | PENDING | 9m | BeginTime | 10:00 | 1c 1G |
+| athena | 386137 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h06 | n310 | 1:53:45 | 2c 8G |
+| athena | 387251 | sched_watch | cpu-amd | 4h_0g | PENDING | 0m | BeginTime | 10:00 | 1c 1G |
 
 ## Failures
 
