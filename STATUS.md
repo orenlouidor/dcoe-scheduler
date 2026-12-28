@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-28 20:28:05 (Israel time)
+# DCOE sweeps -- status at 2026-12-28 20:29:31 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2389,10 +2389,10 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 620/1024 | 404 | 62/64 | 2 | 0 | 0 |  |
+| athena | a100-public | 8 | 560/1024 | 464 | 58/64 | 4 | 0 | 0 |  |
 | athena | b200-shared | 2 | 136/256 | 120 | 12/16 | 4 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 136/256 | 120 | 12/16 | 4 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 711/1152 | 441 | 70/72 | 2 | 1 | 1 | BeginTime x1 |
+| athena | cpu-amd | 9 | 651/1152 | 501 | 66/72 | 4 | 1 | 1 | BeginTime x1 |
 | athena | debug | 1 | 38/128 | 90 | 4/8 | 4 | 0 | 0 |  |
 | athena | h200-dds | 1 | 67/128 | 61 | 7/8 | 1 | 0 | 0 |  |
 | athena | h200-shared | 1 | 67/128 | 61 | 7/8 | 1 | 0 | 0 |  |
@@ -2407,8 +2407,8 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 384948 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h10 | n322 | 2:49:41 | 2c 8G |
-| athena | 385098 | sched_watch | cpu-amd | 4h_0g | PENDING | 9m | BeginTime | 10:00 | 1c 1G |
+| athena | 384948 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h11 | n322 | 2:48:16 | 2c 8G |
+| athena | 385111 | sched_watch | cpu-amd | 4h_0g | PENDING | 1m | BeginTime | 10:00 | 1c 1G |
 
 ## Failures
 
