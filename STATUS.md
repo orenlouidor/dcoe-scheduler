@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-28 20:06:53 (Israel time)
+# DCOE sweeps -- status at 2026-12-28 20:07:51 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2389,16 +2389,16 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 624/1024 | 400 | 64/64 | 0 | 0 | 0 |  |
-| athena | b200-shared | 2 | 126/256 | 130 | 12/16 | 4 | 0 | 0 |  |
-| athena | b200-sharir | 2 | 126/256 | 130 | 12/16 | 4 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 699/1152 | 453 | 72/72 | 0 | 1 | 1 | BeginTime x1 |
+| athena | a100-public | 8 | 616/1024 | 408 | 63/64 | 1 | 0 | 0 |  |
+| athena | b200-shared | 2 | 154/256 | 102 | 14/16 | 2 | 0 | 0 |  |
+| athena | b200-sharir | 2 | 154/256 | 102 | 14/16 | 2 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 693/1152 | 459 | 71/72 | 1 | 2 | 0 |  |
 | athena | debug | 1 | 32/128 | 96 | 4/8 | 4 | 0 | 0 |  |
 | athena | h200-dds | 1 | 75/128 | 53 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 75/128 | 53 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-benisty | 1 | 59/128 | 69 | 7/8 | 1 | 0 | 0 |  |
-| athena | l40s-public | 1 | 75/128 | 53 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 134/256 | 122 | 15/16 | 1 | 0 | 0 |  |
+| athena | l40s-public | 1 | 77/128 | 51 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 136/256 | 120 | 15/16 | 1 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 204/256 | 52 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 204/256 | 52 | 16/16 | 0 | 0 | 0 |  |
 | tzag_elita | (unreachable) |  |  |  |  |  |  |  | tzag_elita: cannot read sites/tzag_elita.env (olouidor@slurm-login.iucc.ac.il: P |
@@ -2407,8 +2407,8 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 384948 | scheduler | cpu-amd | 4h_0g | RUNNING | 49m | n322 | 3:10:54 | 2c 8G |
-| athena | 385002 | sched_watch | cpu-amd | 4h_0g | PENDING | 9m | BeginTime | 10:00 | 1c 1G |
+| athena | 384948 | scheduler | cpu-amd | 4h_0g | RUNNING | 50m | n322 | 3:09:56 | 2c 8G |
+| athena | 385002 | sched_watch | cpu-amd | 4h_0g | RUNNING | 0m | n322 | 10:00 | 1c 1G |
 
 ## Failures
 
