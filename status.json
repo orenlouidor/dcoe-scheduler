@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29 08:33:16",
+ "generated": "2026-12-29 08:34:20",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -135562,8 +135562,8 @@
     "athena",
     "a100-public",
     "8",
-    "584/1024",
-    "440",
+    "582/1024",
+    "442",
     "61/64",
     "3",
     "0",
@@ -135598,22 +135598,22 @@
     "athena",
     "cpu-amd",
     "9",
-    "683/1152",
-    "469",
+    "681/1152",
+    "471",
     "69/72",
     "3",
     "1",
     "1",
-    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1"
+    "BeginTime x1"
    ],
    [
     "athena",
     "debug",
     "1",
-    "8/128",
-    "120",
+    "23/128",
+    "105",
     "1/8",
-    "0",
+    "7",
     "0",
     "0",
     ""
@@ -135737,20 +135737,20 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "1h13",
+    "1h15",
     "n308",
-    "2:46:01",
+    "2:44:57",
     "2c 8G"
    ],
    [
     "athena",
-    "388895",
+    "388928",
     "sched_watch",
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "10m",
-    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions",
+    "1m",
+    "BeginTime",
     "10:00",
     "1c 1G"
    ]
