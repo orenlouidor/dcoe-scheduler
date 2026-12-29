@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-29 06:28:23 (Israel time)
+# DCOE sweeps -- status at 2026-12-29 06:29:26 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2389,10 +2389,10 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 563/1024 | 461 | 63/64 | 1 | 0 | 0 |  |
+| athena | a100-public | 8 | 555/1024 | 469 | 62/64 | 2 | 0 | 0 |  |
 | athena | b200-shared | 2 | 173/256 | 83 | 14/16 | 2 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 173/256 | 83 | 14/16 | 2 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 609/1152 | 543 | 68/72 | 4 | 1 | 2 | BeginTime x1, Dependency x1 |
+| athena | cpu-amd | 9 | 601/1152 | 551 | 67/72 | 5 | 1 | 2 | BeginTime x1, Dependency x1 |
 | athena | debug | 1 | 15/128 | 113 | 0/8 | 8 | 0 | 0 |  |
 | athena | h200-dds | 1 | 55/128 | 73 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 55/128 | 73 | 8/8 | 0 | 0 | 0 |  |
@@ -2407,9 +2407,9 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 387466 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h09 | n310 | 50:37 | 2c 8G |
-| athena | 388457 | scheduler | cpu-amd | 4h_0g | PENDING | 10m | Dependency | 4:00:00 | 2c 8G |
-| athena | 388461 | sched_watch | cpu-amd | 4h_0g | PENDING | 7m | BeginTime | 10:00 | 1c 1G |
+| athena | 387466 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h10 | n310 | 49:34 | 2c 8G |
+| athena | 388457 | scheduler | cpu-amd | 4h_0g | PENDING | 11m | Dependency | 4:00:00 | 2c 8G |
+| athena | 388461 | sched_watch | cpu-amd | 4h_0g | PENDING | 8m | BeginTime | 10:00 | 1c 1G |
 
 ## Failures
 
