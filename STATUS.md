@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-29 17:25:22 (Israel time)
+# DCOE sweeps -- status at 2026-12-29 17:27:29 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2389,10 +2389,10 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 482/1024 | 542 | 62/64 | 2 | 0 | 0 |  |
+| athena | a100-public | 8 | 474/1024 | 550 | 61/64 | 3 | 0 | 0 |  |
 | athena | b200-shared | 2 | 198/256 | 58 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 198/256 | 58 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 553/1152 | 599 | 70/72 | 2 | 1 | 1 | BeginTime x1 |
+| athena | cpu-amd | 9 | 545/1152 | 607 | 69/72 | 3 | 1 | 1 | BeginTime x1 |
 | athena | debug | 1 | 66/128 | 62 | 5/8 | 3 | 0 | 0 |  |
 | athena | h200-dds | 1 | 72/128 | 56 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 72/128 | 56 | 8/8 | 0 | 0 | 0 |  |
@@ -2407,8 +2407,8 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 390778 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h02 | n306 | 1:57:52 | 2c 8G |
-| athena | 391585 | sched_watch | cpu-amd | 4h_0g | PENDING | 0m | BeginTime | 10:00 | 1c 1G |
+| athena | 390778 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h04 | n306 | 1:55:45 | 2c 8G |
+| athena | 391585 | sched_watch | cpu-amd | 4h_0g | PENDING | 3m | BeginTime | 10:00 | 1c 1G |
 
 ## Failures
 
