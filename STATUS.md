@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-29 23:34:00 (Israel time)
+# DCOE sweeps -- status at 2026-12-29 23:41:45 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2389,16 +2389,16 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 585/1024 | 439 | 64/64 | 0 | 0 | 0 |  |
+| athena | a100-public | 8 | 594/1024 | 430 | 64/64 | 0 | 0 | 0 |  |
 | athena | b200-shared | 2 | 198/256 | 58 | 16/16 | 0 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 198/256 | 58 | 16/16 | 0 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 684/1152 | 468 | 72/72 | 0 | 1 | 1 | BeginTime x1 |
+| athena | cpu-amd | 9 | 702/1152 | 450 | 72/72 | 0 | 1 | 1 | BeginTime x1 |
 | athena | debug | 1 | 24/128 | 104 | 3/8 | 5 | 0 | 0 |  |
 | athena | h200-dds | 1 | 67/128 | 61 | 8/8 | 0 | 0 | 0 |  |
 | athena | h200-shared | 1 | 67/128 | 61 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-benisty | 1 | 113/128 | 15 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-public | 1 | 99/128 | 29 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 212/256 | 44 | 16/16 | 0 | 0 | 0 |  |
+| athena | l40s-public | 1 | 108/128 | 20 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 221/256 | 35 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 226/256 | 30 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 226/256 | 30 | 16/16 | 0 | 0 | 0 |  |
 | tzag_elita | (unreachable) |  |  |  |  |  |  |  | tzag_elita: cannot read sites/tzag_elita.env (olouidor@slurm-login.iucc.ac.il: P |
@@ -2407,8 +2407,8 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 391842 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h42 | n308 | 17:30 | 2c 8G |
-| athena | 392257 | sched_watch | cpu-amd | 4h_0g | PENDING | 8m | BeginTime | 10:00 | 1c 1G |
+| athena | 391842 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h50 | n308 | 9:44 | 2c 8G |
+| athena | 392264 | sched_watch | cpu-amd | 4h_0g | PENDING | 5m | BeginTime | 10:00 | 1c 1G |
 
 ## Failures
 
