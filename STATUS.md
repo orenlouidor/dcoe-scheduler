@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-30 23:18:44 (Israel time)
+# DCOE sweeps -- status at 2026-12-30 23:19:45 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -32,13 +32,13 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 394053 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h18 | n307 | 1:41:12 | 2c 8G |
-| athena | 394370 | sched_watch | cpu-amd | 4h_0g | PENDING | 3m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 518825 | vscode | cpu | spot_720 | RUNNING | 5h10 | cpu-node-02 | 18:49:13 | 4c 32G |
-| tzag_elita | 517908 | viewer_8766 | cpu | spot_720 | RUNNING | 3h49 | cpu-node-02 | 2-20:10:47 | 2c 8G |
-| tzag_elita | 519414 | viewer_8791 | cpu | spot_720 | RUNNING | 3h11 | cpu-node-02 | 2-20:48:25 | 2c 3G |
-| tzag_elita | 519416 | copy_archive_c5 | cpu | spot_720 | RUNNING | 3h10 | cpu-node-02 | 8:49:25 | 8c 8G |
-| tzag_elita | 518247 | dcoe_app | cpu | spot_720 | RUNNING | 2h44 | cpu-node-01 | 9:15:16 | 16c 24G |
+| athena | 394053 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h19 | n307 | 1:40:11 | 2c 8G |
+| athena | 394370 | sched_watch | cpu-amd | 4h_0g | PENDING | 4m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 518825 | vscode | cpu | spot_720 | RUNNING | 5h11 | cpu-node-02 | 18:48:12 | 4c 32G |
+| tzag_elita | 517908 | viewer_8766 | cpu | spot_720 | RUNNING | 3h50 | cpu-node-02 | 2-20:09:46 | 2c 8G |
+| tzag_elita | 519414 | viewer_8791 | cpu | spot_720 | RUNNING | 3h12 | cpu-node-02 | 2-20:47:24 | 2c 3G |
+| tzag_elita | 519416 | copy_archive_c5 | cpu | spot_720 | RUNNING | 3h11 | cpu-node-02 | 8:48:24 | 8c 8G |
+| tzag_elita | 518247 | dcoe_app | cpu | spot_720 | RUNNING | 2h45 | cpu-node-01 | 9:14:15 | 16c 24G |
 
 ## Failures
 
