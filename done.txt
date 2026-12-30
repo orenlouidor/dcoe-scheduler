@@ -1,0 +1,469 @@
+# Sweeps taken out of sweeps.txt: the date, then the line as it was (a '- name' line was a cancellation).
+# The lines of 2026-12-30 19:45 are the whole queue as it stood, emptied by hand before the runs tree was reorganized.
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_cond_any
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_cond_any_units3
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10 @ new-runs   # 2026-11-10 18:12: resumed after one cancelled cycle, so fold 1 (Failed: curation OOM-killed at 16 GB on Athena) is retried
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top15   # 2026-11-10: the top10 recipe with the first fifteen diagnosis columns (main f97a398)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top5 @ new-runs
+2026-12-30 19:45  frames_v3_cv5_cond_any
+2026-12-30 19:45  frames_v3_cv5_ctx_drugs
+2026-12-30 19:45  frames_v3_cv5_cond_known
+2026-12-30 19:45  frames_v3_cv5_echo
+2026-12-30 19:45  frames_v3_cv5_ctx_rhythmvent
+2026-12-30 19:45  frames_v3_cv5_ctx_unithours
+2026-12-30 19:45  frames_v3_cv5_ctx_all
+2026-12-30 19:45  - mover_cv5_mini   # 2026-11-12 10:20: cancelled -- two arms in one spec; the scheduler wants one config per fold (<spec>_f<i>)
+2026-12-30 19:45  mover_cv5_mini_ecg @ mover/pipeline       # 2026-11-12 (Snir): MOVER SIS, the banks_mini_f3 recipe, ECG; data on IUCC only
+2026-12-30 19:45  mover_cv5_mini_ecg_abp @ mover/pipeline   # idem, ECG + ABP
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave @ feat/rnn-council   # 2026-11-12 michael-v: best arm with DC-honest waveform features (valid convs, PPV only on ECG+CVP) -- the jitter fix
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_gru1hz @ feat/rnn-council   # 2026-11-12 michael-v: ppvwave + causal GRU (h32) over the 30 min 1 Hz mCVP/HR
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae @ feat/rnn-council   # 2026-11-12 michael-v: ppvwave + L1 training loss
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_60min @ feat/rnn-council   # 2026-11-12 michael-v: ppvwave + 60 min of 1 Hz mCVP/HR (new curation)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3 @ feat/rnn-council    # 2026-11-12 michael-v: ppvwave + head weight decay 3 (mean in a fixed bias)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd30 @ feat/rnn-council   # 2026-11-12 michael-v: idem, weight decay 30; pick on validation
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd0p4 @ feat/rnn-council   # 2026-11-12 michael-v: L1 + head wd 0.4 (~wd3 under MSE)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_wd4 @ feat/rnn-council     # 2026-11-12 michael-v: L1 + head wd 4 (~wd30 under MSE); pick on validation
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks1 @ feat/rnn-council     # 2026-11-12 michael-v: ppvwave_mae, kernel_seed 1 (equal-weight ensemble)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_ks2 @ feat/rnn-council     # 2026-11-12 michael-v: ppvwave_mae, kernel_seed 2
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ridgecv @ exp/mpap-focus        # 2026-11-12 (Snir, mPAP focus): closed-form ridge head, one penalty per component chosen on validation per-patient MAE
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd1p5 @ exp/mpap-focus          # 2026-11-12 (Snir, mPAP focus): wd3 -> wd 1.5 (at wd3 mPAP is a little and sPAP clearly over-shrunk)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd2_nocw @ exp/mpap-focus       # 2026-11-12 (Snir, mPAP focus): no inverse-variance loss weights + wd 2: one ridge penalty (3) for all three components
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 @ exp/mpap-focus        # 2026-11-12 (Snir, mPAP focus): wd3 with kernel_seed 1: seed noise under weight decay + 3-seed average
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 @ exp/mpap-focus        # 2026-11-12 (Snir, mPAP focus): wd3 with kernel_seed 2
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lvl @ exp/mpap-focus        # 2026-11-12 (Snir, mPAP focus): wd3 + 14 level / slope columns of mCVP, HR and CVP
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_lr3e4 @ exp/mpap-focus      # 2026-11-12 (Snir, mPAP focus): wd3 at lr 3e-4, patience 8 (less optimiser noise)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd9_k1536 @ exp/mpap-focus      # 2026-11-12 (Snir, mPAP focus): 1536 kernels per signal with wd 9 (3x bank, 3x penalty)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_noecg @ exp/mpap-focus      # 2026-11-12 (Snir, mPAP focus): wd3 without the ECG waveform (the other banks keep their kernels)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_trainval @ exp/mpap-focus   # 2026-11-12 (Snir, mPAP focus): wd3 trained on four holds for a fixed 6 epochs; lists on IUCC only (new train curation)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_echo @ exp/mpap-focus       # 2026-11-12 (Snir, mPAP focus): wd3 + the latest echo's PASP / has / age / PH grade (new curation)
+2026-12-30 19:45  frames_v3_cv5_cardiac_mcvp1hz_20min_cond5_ppvwave_wd3 @ exp/cardiac-units-log            # 2026-11-13 (Oren): wd3 with 20 min of 1 Hz, CSRU/CCU/SICU patients without congenital, inputs = tricuspid + AF conditions, IABP on, pacemaker on, vent support; lists on IUCC only
+2026-12-30 19:45  frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3 @ exp/cardiac-units-log            # 2026-11-13 (Oren): idem + the mitral-valve condition
+2026-12-30 19:45  frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_loglabel @ exp/cardiac-units-log   # 2026-11-13 (Oren): cond6 trained on the log label (same curation)
+2026-12-30 19:45  frames_v3_cv5_cardiac_mcvp1hz_20min_cond6_ppvwave_wd3_expout @ exp/cardiac-units-log     # 2026-11-13 (Oren): cond6 with an exponential on the model output, loss in mmHg (same curation)
+2026-12-30 19:45  frames_v3_cv5_cardiac_mcvp1hz_20min_cond4_ppvwave_wd3_loglabel @ exp/cardiac-units-log-c4   # 2026-11-14 (Oren): the cond6 loglabel arm without the tricuspid-valve and mitral-valve conditions (AF, IABP on, pacemaker on, vent support remain); the branch carries the cycle-4 site file; own curation
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3 @ feat/rnn-council   # 2026-11-17 michael-v: ablation: weight decay 3 only
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_abl_mae @ feat/rnn-council   # 2026-11-17 michael-v: ablation: L1 loss only
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ks1 @ feat/rnn-council   # 2026-11-17 michael-v: best arm, kernel seed 1
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks1 @ feat/rnn-council   # 2026-11-17 michael-v: ppvwave, kernel seed 1
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks1 @ feat/rnn-council   # 2026-11-17 michael-v: wd3 only, kernel seed 1
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks1 @ feat/rnn-council   # 2026-11-17 michael-v: ppvwave + wd3, kernel seed 1
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ks2 @ feat/rnn-council   # 2026-11-17 michael-v: best arm, kernel seed 2
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_ks2 @ feat/rnn-council   # 2026-11-17 michael-v: ppvwave, kernel seed 2
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_abl_wd3_ks2 @ feat/rnn-council   # 2026-11-17 michael-v: wd3 only, kernel seed 2
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_wd3_ks2 @ feat/rnn-council   # 2026-11-17 michael-v: ppvwave + wd3, kernel seed 2
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_abl_q40 @ feat/rnn-council   # 2026-11-17 michael-v: ablation: quantile (pinball) loss tau 0.4 only
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_abl_q60 @ feat/rnn-council   # 2026-11-17 michael-v: ablation: quantile loss tau 0.6 only
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_abl_all @ feat/rnn-council   # 2026-11-17 michael-v: ablation: everything together (PPV pooling + quantile 0.5 + weight decay 0.1)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd1 @ feat/rnn-council   # 2026-11-17 michael-v: tuning: PPV + weight decay 1
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd5 @ feat/rnn-council   # 2026-11-17 michael-v: tuning: PPV + weight decay 5
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd10 @ feat/rnn-council   # 2026-11-17 michael-v: tuning: PPV + weight decay 10
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_wd3_invstd @ feat/rnn-council   # 2026-11-17 michael-v: tuning: PPV + wd 3, inverse-std component weights (sPAP)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune_q40_wd0p1 @ feat/rnn-council   # 2026-11-17 michael-v: tuning: PPV + quantile 0.4 + wd 0.1
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_mae_causaldx @ feat/rnn-council   # 2026-11-17 michael-v: PPV + L1 with only the causal diagnosis columns (known_*, echo_*)
+2026-12-30 19:45  mover_pap_ref @ mover/pipeline               # 2026-11-18 (Snir): MOVER SIS PAP (+ EMR CVPm), THE REFERENCE: MIMIC wd3 recipe, ECG+ABP waveforms + 30 min EMR mCVP + HR at 1 Hz; data on IUCC only
+2026-12-30 19:45  mover_pap_ecg_mcvp @ mover/pipeline          # idem: inputs: ECG + mCVP + HR (the MIMIC wd3 analogue, no ABP)
+2026-12-30 19:45  mover_pap_ecgabp @ mover/pipeline            # idem: inputs: ECG + ABP, no 1 Hz
+2026-12-30 19:45  mover_pap_ecg @ mover/pipeline               # idem: inputs: ECG only
+2026-12-30 19:45  mover_pap_abp_mcvp @ mover/pipeline          # idem: inputs: ABP + mCVP + HR, no ECG
+2026-12-30 19:45  mover_pap_mcvp1hz @ mover/pipeline           # idem: inputs: mCVP + HR at 1 Hz only, no waveform
+2026-12-30 19:45  mover_pap_ref_mcvp60 @ mover/pipeline        # idem: the reference with 60 min of mCVP
+2026-12-30 19:45  mover_pap_ref_abp1hz @ mover/pipeline        # idem: the reference + ABP 1 Hz values (map/sbp/dbp/sv/ppv)
+2026-12-30 19:45  mover_pap_ref_all @ mover/pipeline           # idem: the reference + every MOVER extra (ABP 1 Hz, EMR vitals/ventilation, drugs/airway, conditions)
+2026-12-30 19:45  mover_pap_ref_label1min @ mover/pipeline     # idem: the reference with a per-minute label (60 s / 60 s)
+2026-12-30 19:45  mover_pap_m_rocketridge @ mover/pipeline     # idem: model: ROCKET + ridge, penalty chosen on validation
+2026-12-30 19:45  mover_pap_m_gbdt @ mover/pipeline            # idem: model: gradient boosting on the 13 statistics
+2026-12-30 19:45  mover_pap_m_minirocket @ mover/pipeline      # idem: model: MiniRocket (wd 0)
+2026-12-30 19:45  mover_pap_m_featnet @ mover/pipeline         # idem: model: featnet
+2026-12-30 19:45  mover_pap_m_resnet @ mover/pipeline          # idem: model: resnet1d
+2026-12-30 19:45  mover_pap_m_transformer @ mover/pipeline     # idem: model: transformer_ms
+2026-12-30 19:45  mover_pap_m_gru @ mover/pipeline             # idem: model: GRU (rnn1d)
+2026-12-30 19:45  mover_pap_m_inception @ mover/pipeline       # idem: model: inception1d
+2026-12-30 19:45  mover_pap_m_tabular1hz @ mover/pipeline      # idem: model: tabular GBDT on per-minute 1 Hz medians, no waveform
+2026-12-30 19:45  mover_ci_ref @ mover/pipeline                # 2026-11-18 (Snir): MOVER EPIC CI, THE REFERENCE: wd3 recipe (wd 0.03 = wd3 rescaled to CI variance), ABP + ECG waveforms + 30 min HR/MAP at 1 Hz; label = flowsheet CI (l/min/m2, likely device-derived); 104 patients; data on IUCC only
+2026-12-30 19:45  mover_ci_abp @ mover/pipeline                # idem: inputs: ABP only
+2026-12-30 19:45  mover_ci_ref_pleth @ mover/pipeline          # idem: the reference + PLETH waveform
+2026-12-30 19:45  mover_ci_ref_cond @ mover/pipeline           # idem: the reference + 12 EPIC conditions (ICD-10)
+2026-12-30 19:45  mover_ci_ref_demo @ mover/pipeline           # idem: the reference + demographics
+2026-12-30 19:45  mover_ci_m_demographics @ mover/pipeline     # idem: baseline: demographics only (the floor to beat)
+2026-12-30 19:45  mover_ci_m_rocketridge @ mover/pipeline      # idem: model: ROCKET + ridge, penalty chosen on validation
+2026-12-30 19:45  mover_ci_m_gbdt @ mover/pipeline             # idem: model: gradient boosting on the 13 statistics
+2026-12-30 19:45  mover_ci_m_minirocket @ mover/pipeline       # idem: model: MiniRocket
+2026-12-30 19:45  mover_ci_m_resnet @ mover/pipeline           # idem: model: resnet1d
+2026-12-30 19:45  mover_ci_m_transformer @ mover/pipeline      # idem: model: transformer_ms
+2026-12-30 19:45  mover_ci_ref_demo_drop @ mover/pipeline
+2026-12-30 19:45  mover_ci_m_demographics_drop @ mover/pipeline
+2026-12-30 19:45  - mover_ci_mimic_co @ mover/pipeline
+2026-12-30 19:45  mover_ci_mimic_co_drop @ mover/pipeline
+2026-12-30 19:45  frames_v3_cv5_top10
+2026-12-30 19:45  frames_v3_cv5_unitflag
+2026-12-30 19:45  frames_v3_cv5_units3
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz
+2026-12-30 19:45  frames_v3_cv5
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_5min @ main    # re-queued 2026-11-10 11:58 at main (7cf770e, curator releases written pages, #32)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_10min @ main   # idem
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_25min   # 2026-11-10 14:20: 25 min of 1 Hz mCVP + HR (main, curator #33)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min   # idem, 30 min
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_qcomp_wd0p1 @ feat/rnn-council   # 2026-11-19 michael-v: round 2: per-component pinball 0.4/0.5/0.4 (d/s/m), wd 0.1
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p1_ks1 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 2: kernel seed of q40_wd0p1_ks1
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p1_ks2 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 2: kernel seed of q40_wd0p1_ks2
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks1 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 2: kernel seed of wd1_ks1
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd1_ks2 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 2: kernel seed of wd1_ks2
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p03 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 2: pinball 0.4 + wd 0.03
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q40_wd0p3 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 2: pinball 0.4 + wd 0.3
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q35_wd0p1 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 2: pinball 0.35 + wd 0.1
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_q45_wd0p1 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 2: pinball 0.45 + wd 0.1
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2_wd0p3 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 2: MSE + wd 0.3
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_wd1 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 3: decay-exempt mCVP skip (control of rnnA)
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_beatgru_wd1 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 3: RNN B, cross-channel ECG+CVP beat biGRU beside ROCKET
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_gru1hz_sole_skip_wd1 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 3: RNN A, sole 1 Hz GRU (mean, trend, swing) + skip
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_log_wd1 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 3: log label (output_link log_target)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_nocond_wd1 @ feat/rnn-council   # 2026-11-19 michael-v: round 3: robustness, without the cond_* columns
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3_skip_q40_wd0p1 @ feat/rnn-council   # CANCELLED 04:30 (athena ENOSPC), re-run as tune?t; 2026-11-19 michael-v: round 3: pinball 0.4 + mCVP skip
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_wd1 @ feat/rnn-council   # CANCELLED 04:25: its athena curations were filling the full athena disk; 2026-11-19 michael-v: round 4: + optional ABP waveform and 1 Hz MAP (new curation)
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4_abpopt_beatgru_wd1 @ feat/rnn-council   # CANCELLED 04:25: its athena curations were filling the full athena disk; 2026-11-19 michael-v: round 4: idem + beat biGRU on ECG+CVP+ABP (same curation)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd1_ks1 @ feat/rnn-council   # 2026-11-19 michael-v: re-run of tune2_wd1_ks1 on tzag_elita (athena disk full)
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd1_ks2 @ feat/rnn-council   # CANCELLED 04:55 (folds overflowed to the full athena disk), re-run as tune?u; 2026-11-19 michael-v: re-run of tune2_wd1_ks2 on tzag_elita (athena disk full)
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_wd1 @ feat/rnn-council   # CANCELLED 04:55 (folds overflowed to the full athena disk), re-run as tune?u; 2026-11-19 michael-v: re-run of tune3_skip_wd1 on tzag_elita (athena disk full)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_beatgru_wd1 @ feat/rnn-council   # 2026-11-19 michael-v: re-run of tune3_beatgru_wd1 on tzag_elita (athena disk full)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_gru1hz_sole_skip_wd1 @ feat/rnn-council   # 2026-11-19 michael-v: re-run of tune3_gru1hz_sole_skip_wd1 on tzag_elita (athena disk full)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q40_wd0p1_ks1 @ feat/rnn-council   # 2026-11-19 michael-v: re-run of tune2_q40_wd0p1_ks1 on tzag_elita (athena disk full)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q40_wd0p1_ks2 @ feat/rnn-council   # 2026-11-19 michael-v: re-run of tune2_q40_wd0p1_ks2 on tzag_elita (athena disk full)
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_skip_q40_wd0p1 @ feat/rnn-council   # CANCELLED 04:55 (folds overflowed to the full athena disk), re-run as tune?u; 2026-11-19 michael-v: re-run of tune3_skip_q40_wd0p1 on tzag_elita (athena disk full)
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3t_log_wd1 @ feat/rnn-council   # CANCELLED 04:55 (folds overflowed to the full athena disk), re-run as tune?u; 2026-11-19 michael-v: re-run of tune3_log_wd1 on tzag_elita (athena disk full)
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_wd0p3 @ feat/rnn-council   # CANCELLED 04:55 (folds overflowed to the full athena disk), re-run as tune?u; 2026-11-19 michael-v: re-run of tune2_wd0p3 on tzag_elita (athena disk full)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q40_wd0p03 @ feat/rnn-council   # fed 06:48, was parked (fed later when tzag_elita has room, else it overflows to the full athena disk); 2026-11-19 michael-v: re-run of tune2_q40_wd0p03 on tzag_elita (athena disk full)
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q40_wd0p3 @ feat/rnn-council   # CANCELLED 09:25 (folds overflowed to the full athena disk), re-run as tune5r; fed 08:55, was parked; 2026-11-19 michael-v: re-run of tune2_q40_wd0p3 on tzag_elita (athena disk full)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q35_wd0p1 @ feat/rnn-council   # fed 06:58, was parked (fed later when tzag_elita has room, else it overflows to the full athena disk); 2026-11-19 michael-v: re-run of tune2_q35_wd0p1 on tzag_elita (athena disk full)
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2t_q45_wd0p1 @ feat/rnn-council   # CANCELLED 09:25 (folds overflowed to the full athena disk), re-run as tune5r; fed 08:55, was parked; 2026-11-19 michael-v: re-run of tune2_q45_wd0p1 on tzag_elita (athena disk full)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4t_abpopt_wd1 @ feat/rnn-council   # fed 05:12, was parked (fed later when tzag_elita has room, else it overflows to the full athena disk); 2026-11-19 michael-v: re-run of tune4_abpopt_wd1 on tzag_elita (athena disk full)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune4t_abpopt_beatgru_wd1 @ feat/rnn-council   # fed 05:58, was parked (fed later when tzag_elita has room, else it overflows to the full athena disk); 2026-11-19 michael-v: re-run of tune4_abpopt_beatgru_wd1 on tzag_elita (athena disk full)
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3u_skip_wd1 @ feat/rnn-council   # 2026-11-19 michael-v: re-run of tune3_skip_wd1 (control of RNN A); fed when tzag_elita had room
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2u_wd1_ks2 @ feat/rnn-council   # 2026-11-19 michael-v: re-run of tune2_wd1_ks2 (seed ensemble); fed when tzag_elita had room
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3u_log_wd1 @ feat/rnn-council   # 2026-11-19 michael-v: re-run of tune3_log_wd1; fed when tzag_elita had room
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune3u_skip_q40_wd0p1 @ feat/rnn-council   # 2026-11-19 michael-v: re-run of tune3_skip_q40_wd0p1; fed when tzag_elita had room
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune2u_wd0p3 @ feat/rnn-council   # 2026-11-19 michael-v: re-run of tune2_wd0p3; fed when tzag_elita had room
+2026-12-30 19:45  frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctxecho_wd1 @ feat/rnn-council   # 2026-11-19 michael-v: round 5: top10 + bedside context + echo, 42 columns (new curation); fed when tzag_elita had room
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_q40_wd0p03_ks1 @ feat/rnn-council   # CANCELLED 09:25 (folds overflowed to the full athena disk), re-run as tune5r; 2026-11-19 michael-v: round 5: kernel seed 1 of q40_wd0p03; fed when tzag_elita had room
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctx_wd1 @ feat/rnn-council   # CANCELLED 10:50 (overflowed to the full athena disk; runs direct on IUCC instead); 2026-11-19 michael-v: round 5: top10 + bedside context (same curation); fed when tzag_elita had room
+2026-12-30 19:45  - frames_v3_cv5_mcvp1hz_top10_30min_ppvwave_tune5_ctxecho_q40_wd0p03 @ feat/rnn-council   # CANCELLED 10:50 (overflowed to the full athena disk; runs direct on IUCC instead); 2026-11-19 michael-v: round 5: 42 columns + pinball 0.4 + wd 0.03 (same curation); fed when tzag_elita had room
+2026-12-30 19:45  mover_pap_mcvp1hz_w5 @ mover/pipeline   # 2026-11-20 snir: MOVER PAP best arm (mCVP+HR 1 Hz) with 5 min of history instead of 30
+2026-12-30 19:45  mover_pap_mcvp1hz_w10 @ mover/pipeline   # 2026-11-20 snir: same with 10 min
+2026-12-30 19:45  joint_pap_mcvp1hz @ mover/pipeline   # 2026-11-20 snir: mcvp1hz recipe trained on MIMIC (CSRU/CCU stays) + MOVER together; data on IUCC only (Datasets/MOVER/Joint/mimic_cc_v1)
+2026-12-30 19:45  mimiccc_pap_mcvp1hz @ mover/pipeline   # 2026-11-20 snir: its MIMIC-only control (same recipe, MIMIC CSRU/CCU alone)
+2026-12-30 19:45  - frames_v3_cv5_er0_rocket_nohist @ feat/rnn-council   # 2026-11-25 michael-v: cancelled -- athena disk full (ENOSPC), IUCC folds idle since 03:23; all folds run direct on IUCC power-gpu (curation done here 07:44)
+2026-12-30 19:45  - frames_v3_cv5_er1_physio_nohist @ feat/rnn-council   # 2026-11-25 michael-v: cancelled -- athena disk full (ENOSPC), IUCC folds idle since 03:23; all folds run direct on IUCC power-gpu (curation done here 07:44)
+2026-12-30 19:45  - frames_v3_cv5_er2_physionet_nohist @ feat/rnn-council   # 2026-11-25 michael-v: cancelled -- athena disk full (ENOSPC), IUCC folds idle since 03:23; all folds run direct on IUCC power-gpu (curation done here 07:44)
+2026-12-30 19:45  - frames_v3_cv5_er3_rocket_vitals @ feat/rnn-council   # 2026-11-25 michael-v: cancelled -- athena disk full (ENOSPC), IUCC folds idle since 03:23; all folds run direct on IUCC power-gpu (curation done here 07:44)
+2026-12-30 19:45  - frames_v3_cv5_er4_physio_vitals @ feat/rnn-council   # 2026-11-25 michael-v: cancelled -- athena disk full (ENOSPC), IUCC folds idle since 03:23; all folds run direct on IUCC power-gpu (curation done here 07:44)
+2026-12-30 19:45  - co_repro_abp_ecg   # 2026-11-25 snir: cancelled -- curation failed (min_samples_per_patient 100 removed every CO patient); see co_repro2_abp_ecg
+2026-12-30 19:45  co_repro2_abp_ecg @ mover/pipeline   # 2026-11-25 snir: reproduce the MIMIC CO study of 2026-07-31 on today's code, min_samples_per_patient 1 as July
+2026-12-30 19:45  - co_repro_demo_only   # 2026-11-25 snir: cancelled, as above; see co_repro2_demo_only
+2026-12-30 19:45  co_repro2_demo_only @ mover/pipeline   # 2026-11-25 snir: its demographics-only floor
+2026-12-30 19:45  mover_ci_gbdt_physio @ mover/pipeline   # 2026-11-25 snir: MOVER CI, FloTrac-like GBDT (ABP stats + 1 Hz beat values + demographics)
+2026-12-30 19:45  mover_ci_anc_ctl @ mover/pipeline   # 2026-11-25 snir: MOVER CI head-start control (first 10 min withheld)
+2026-12-30 19:45  mover_ci_anc_feat @ mover/pipeline   # 2026-11-25 snir: MOVER CI + first 10 min of CI as input
+2026-12-30 19:45  mover_ci_anc_first @ mover/pipeline   # 2026-11-25 snir: MOVER CI, change since the first 10 min
+2026-12-30 19:45  mover_ci_gbdt_physio_anc @ mover/pipeline   # 2026-11-25 snir: FloTrac-like GBDT, calibrated
+2026-12-30 19:45  mover_pap_mcvp1hz_grad @ mover/pipeline   # 2026-11-25 snir: MOVER PAP mcvp1hz with the gradient label PAP - mCVP
+2026-12-30 19:45  mover_co_demo @ mover/pipeline   # 2026-11-26 snir: MOVER cardiac output = EPIC CI x BSA (label_scale bsa); the demographics floor
+2026-12-30 19:45  mover_co_mimic_co @ mover/pipeline   # 2026-11-26 snir: the MIMIC CO recipe trained on MOVER CO
+2026-12-30 19:45  mover_co_gbdt_physio @ mover/pipeline   # 2026-11-26 snir: the FloTrac-like GBDT on MOVER CO
+2026-12-30 19:45  cox_bsahead @ mover/pipeline
+2026-12-30 19:45  cox_demo_bsa @ mover/pipeline
+2026-12-30 19:45  cox_gbdt @ mover/pipeline
+2026-12-30 19:45  cox_w8 @ mover/pipeline
+2026-12-30 19:45  cox_w32 @ mover/pipeline
+2026-12-30 19:45  cox_w60 @ mover/pipeline
+2026-12-30 19:45  cox_abp_cohort @ mover/pipeline
+2026-12-30 19:45  cox_loose @ mover/pipeline
+2026-12-30 19:45  cox_strict @ mover/pipeline
+2026-12-30 19:45  cox_k512 @ mover/pipeline
+2026-12-30 19:45  mvco_bsahead @ mover/pipeline
+2026-12-30 19:45  mvco_gbdt_cond @ mover/pipeline
+2026-12-30 19:45  mvco_gbdt_pleth @ mover/pipeline
+2026-12-30 19:45  mvco_gbdt_abp20 @ mover/pipeline
+2026-12-30 19:45  mvco_gbdt_abp180 @ mover/pipeline
+2026-12-30 19:45  mvco_gbdt_h5 @ mover/pipeline
+2026-12-30 19:45  mvco_gbdt_h60 @ mover/pipeline
+2026-12-30 19:45  mvco_gbdt_label5m @ mover/pipeline
+2026-12-30 19:45  mvco_gbdt_more @ mover/pipeline
+2026-12-30 19:45  mvco_gbdt_mimic @ mover/pipeline
+2026-12-30 19:45  mvco_rocket_mimic @ mover/pipeline
+2026-12-30 19:45  cox_bsahead_w8 @ mover/pipeline
+2026-12-30 19:45  cox_bsahead_demobsa @ mover/pipeline
+2026-12-30 19:45  cox6_w4 @ mover/pipeline
+2026-12-30 19:45  cox6_k64 @ mover/pipeline
+2026-12-30 19:45  cox6_wd1e2 @ mover/pipeline
+2026-12-30 19:45  cox6_seed1 @ mover/pipeline
+2026-12-30 19:45  cox6_seed2 @ mover/pipeline
+2026-12-30 19:45  mvco6_reg @ mover/pipeline
+2026-12-30 19:45  mvco6_leaf2k @ mover/pipeline
+2026-12-30 19:45  mvco6_sd @ mover/pipeline
+2026-12-30 19:45  cox_lc25 @ mover/pipeline
+2026-12-30 19:45  cox_lc50 @ mover/pipeline
+2026-12-30 19:45  cox_lc75 @ mover/pipeline
+2026-12-30 19:45  mvpap_lc25 @ mover/pipeline
+2026-12-30 19:45  mvpap_lc50 @ mover/pipeline
+2026-12-30 19:45  mvpap_lc75 @ mover/pipeline
+2026-12-30 19:45  mover_pap_mcvp1hz_w1 @ mover/pipeline
+2026-12-30 19:45  mover_pap_mcvp1hz_w20 @ mover/pipeline
+2026-12-30 19:45  mover_pap_mcvp1hz_w40 @ mover/pipeline
+2026-12-30 19:45  mover_pap_mcvp1hz_w60 @ mover/pipeline
+2026-12-30 19:45  cox_trend @ mover/pipeline
+2026-12-30 19:45  cox_ctx @ mover/pipeline
+2026-12-30 19:45  cox_calib @ mover/pipeline
+2026-12-30 19:45  joint_all_pap_mcvp1hz @ mover/pipeline
+2026-12-30 19:45  joint_csru_pap_mcvp1hz @ mover/pipeline
+2026-12-30 19:45  mover_pap_mcvp1hz_wd0p3 @ mover/pipeline
+2026-12-30 19:45  mover_pap_mcvp1hz_wd1 @ mover/pipeline
+2026-12-30 19:45  mover_pap_mcvp1hz_wd10 @ mover/pipeline
+2026-12-30 19:45  mover_pap_mcvp1hz_wd30 @ mover/pipeline
+2026-12-30 19:45  mover_co_bp_demo @ mover/pipeline            # MOVER CO, verified patients only (bypass, 64): the demographics floor
+2026-12-30 19:45  mover_co_bp_gbdt_physio @ mover/pipeline     # idem: the best MOVER CO arm (GBDT)
+2026-12-30 19:45  mover_co_bp_mimic_co @ mover/pipeline        # idem: the MIMIC CO recipe (ROCKET ABP + ECG)
+2026-12-30 19:45  mimicv3cc_pap_mcvp1hz @ mover/pipeline       # MIMIC CSRU+CCU PAP on the v3 marks (the joint arms' MIMIC-side control)
+2026-12-30 19:45  jointv3_pap_cc @ mover/pipeline              # joint MIMIC CSRU+CCU + MOVER PAP, MIMIC on the v3 marks
+2026-12-30 19:45  jointv3_pap_csru @ mover/pipeline            # joint MIMIC CSRU + MOVER PAP
+2026-12-30 19:45  jointv3_pap_all @ mover/pipeline             # joint MIMIC all ICUs + MOVER PAP
+2026-12-30 19:45  xfer_pap_mimic2mover @ mover/pipeline        # PAP transfer: trained on MIMIC, tested on MOVER
+2026-12-30 19:45  xfer_pap_mover2mimic @ mover/pipeline        # PAP transfer: trained on MOVER, tested on MIMIC
+2026-12-30 19:45  mover_pap_mcvp1hz_strict @ mover/pipeline    # MOVER PAP with MIMIC's strict 1 Hz window (0 % instead of 20 % faults filled)
+2026-12-30 19:45  mimic_co_repro @ mover/pipeline          # the raw-path reference recipe (16 s ABP + ECG)
+2026-12-30 19:45  mimic_co_ref @ mover/pipeline            # THE REFERENCE: output x BSA, 8 s window (was cox_bsahead_w8)
+2026-12-30 19:45  mimic_co_demo_only @ mover/pipeline      # demographics alone (the floor)
+2026-12-30 19:45  mimic_co_trend @ mover/pipeline          # + 30 min of the monitor's 1 Hz HR, MAP, SBP, DBP, SpO2, mCVP (was cox_trend)
+2026-12-30 19:45  mimic_co_ctx @ mover/pipeline            # + trends + the bedside context layer (was cox_ctx)
+2026-12-30 19:45  mimic_co_w8 @ mover/pipeline
+2026-12-30 19:45  mimic_co_w32 @ mover/pipeline
+2026-12-30 19:45  mimic_co_w60 @ mover/pipeline
+2026-12-30 19:45  mimic_co_bsahead @ mover/pipeline
+2026-12-30 19:45  mimic_co_demo_bsa @ mover/pipeline
+2026-12-30 19:45  mimic_co_bsahead_demobsa @ mover/pipeline
+2026-12-30 19:45  mimic_co_k512 @ mover/pipeline
+2026-12-30 19:45  mimic_co_abp_only @ mover/pipeline
+2026-12-30 19:45  mimic_co_gbdt @ mover/pipeline
+2026-12-30 19:45  mimic_co_k64 @ mover/pipeline
+2026-12-30 19:45  mimic_co_seed1 @ mover/pipeline
+2026-12-30 19:45  mimic_co_seed2 @ mover/pipeline
+2026-12-30 19:45  mimic_co_w4 @ mover/pipeline
+2026-12-30 19:45  mimic_co_wd1e2 @ mover/pipeline
+2026-12-30 19:45  mimic_co_lc25 @ mover/pipeline
+2026-12-30 19:45  mimic_co_lc50 @ mover/pipeline
+2026-12-30 19:45  mimic_co_lc75 @ mover/pipeline
+2026-12-30 19:45  joint_co_ref @ mover/pipeline            # MIMIC CO + MOVER CO (verified) together
+2026-12-30 19:45  moverco_ref @ mover/pipeline             # MOVER CO (verified) alone, same recipe and data (the joint's MOVER-side control)
+2026-12-30 19:45  xfer_co_mimic2mover @ mover/pipeline     # CO transfer: trained on MIMIC, tested on MOVER
+2026-12-30 19:45  xfer_co_mover2mimic @ mover/pipeline     # CO transfer: trained on MOVER, tested on MIMIC
+2026-12-30 19:45  frames_v3_cv5_hz1_mh_pre60_lin @ exp/hz1-pre60-lin   # 2026-12-17 (Oren): median mCVP + median HR of the 60 s before the label frame, linear regression; MIMIC v3, PAPcv5
+2026-12-30 19:45  frames_v3_cv5_hz1_mh_pre5x60_gbdt @ exp/hz1-pre60-lin   # 2026-12-17 (Oren): five one-minute medians of mCVP and of HR (the 300 s before the label frame), boosted trees; MIMIC v3, PAPcv5
+2026-12-30 19:45  frames_v3_cv5_hz1_mh_pre5x60_lin @ exp/hz1-pre60-lin    # idem, linear regression on the same ten numbers (shares the curation)
+2026-12-30 19:45  joint_csru_hz1_mh_pre60_lin @ exp/hz1-pre60-lin   # 2026-12-17 (Oren): the pre60 linear recipe (median mCVP + median HR of the 60 s before the label) on MOVER/Joint/mimic_csru_v2, MIMIC CSRU + MOVER (JOINTcv5)
+2026-12-30 19:45  mimic_csru_hz1_mh_pre60_lin @ exp/hz1-pre60-lin   # idem, the MIMIC part alone (MIMICcccv5 of the same directory): the paired control
+2026-12-30 19:45  joint_cc_hz1_mh_pre60_lin @ exp/hz1-pre60-lin     # idem on mimic_cc_v2: MIMIC CCU + CSRU + MOVER
+2026-12-30 19:45  mimic_cc_hz1_mh_pre60_lin @ exp/hz1-pre60-lin     # idem, the MIMIC part alone
+2026-12-30 19:45  joint_all_hz1_mh_pre60_lin @ exp/hz1-pre60-lin    # idem on mimic_all_v2: MIMIC all five units + MOVER
+2026-12-30 19:45  mimic_all_hz1_mh_pre60_lin @ exp/hz1-pre60-lin    # idem, the MIMIC part alone
+2026-12-30 19:45  mimic_csru_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/hz1-pre60-lin   # 2026-12-18 (Oren): the cardiac cond4 ppvwave wd3 loglabel recipe with 30 min of mCVP/HR and no cond_afib, on the MIMIC CSRU patients of mimic_csru_hz1_mh_pre60_lin (MIMICcccv5 lists)
+2026-12-30 19:45  mimic_cc_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/hz1-pre60-lin     # idem, MIMIC CCU + CSRU
+2026-12-30 19:45  mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/hz1-pre60-lin    # idem, MIMIC all five units
+2026-12-30 19:45  mimic_all_ecg_mcvpmed60_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel @ exp/rocket-level-median   # 2026-12-21 (Oren): mimic_all_mcvp1hz_30min_cond3_ppvwave_wd3_loglabel with the CVP waveform replaced by one value, the median of the 1 Hz mCVP over its 60 s; same curation
+2026-12-30 19:45  mimic_all_ecg_mcvpmed60_cond3_ppvwave_wd3_loglabel @ exp/rocket-level-median                 # idem without the 30 min of mCVP / HR: ECG waveform + that one value + the three static inputs
+2026-12-30 19:45  sig_mimic_ref @ exp/wave-lenient
+2026-12-30 19:45  sig_mimic_all @ exp/wave-lenient
+2026-12-30 19:45  sig_mimic_cvp @ exp/wave-lenient
+2026-12-30 19:45  sig_mimic_ppg @ exp/wave-lenient
+2026-12-30 19:45  sig_mimic_resp @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1hz30 @ exp/wave-lenient
+2026-12-30 19:45  win_mimic_60 @ exp/wave-lenient
+2026-12-30 19:45  win_mimic_300 @ exp/wave-lenient
+2026-12-30 19:45  sig_vdb_ref @ exp/wave-lenient
+2026-12-30 19:45  sig_vdb_all @ exp/wave-lenient
+2026-12-30 19:45  sig_vdb_cvp @ exp/wave-lenient
+2026-12-30 19:45  sig_vdb_etco2 @ exp/wave-lenient
+2026-12-30 19:45  sig_vdb_spo2 @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1hz30 @ exp/wave-lenient
+2026-12-30 19:45  win_vdb_60 @ exp/wave-lenient
+2026-12-30 19:45  win_vdb_300 @ exp/wave-lenient
+2026-12-30 19:45  sig_mover_ref @ exp/wave-lenient
+2026-12-30 19:45  sig_mover_all @ exp/wave-lenient
+2026-12-30 19:45  sig_mover_etco2 @ exp/wave-lenient
+2026-12-30 19:45  sig_mover_ppg @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1hz30 @ exp/wave-lenient
+2026-12-30 19:45  win_mover_60 @ exp/wave-lenient
+2026-12-30 19:45  win_mover_300 @ exp/wave-lenient
+2026-12-30 19:45  sig_mgh_ref @ exp/wave-lenient
+2026-12-30 19:45  sig_mgh_all @ exp/wave-lenient
+2026-12-30 19:45  sig_mgh_cvp @ exp/wave-lenient
+2026-12-30 19:45  sig_mgh_pap @ exp/wave-lenient
+2026-12-30 19:45  sig_mgh_resp @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1hz30 @ exp/wave-lenient
+2026-12-30 19:45  win_mgh_60 @ exp/wave-lenient
+2026-12-30 19:45  win_mgh_300 @ exp/wave-lenient
+2026-12-30 19:45  sig_all_ref @ exp/wave-lenient
+2026-12-30 19:45  sig_all_all @ exp/wave-lenient
+2026-12-30 19:45  sig_all_cvp @ exp/wave-lenient
+2026-12-30 19:45  sig_all_etco2 @ exp/wave-lenient
+2026-12-30 19:45  sig_all_ppg @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1hz_8s @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1hz_60s @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1hz_300s @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1min_60s @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1min_300s @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1min_1800s @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1min_300s_gbdt @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1hz_8s @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1hz_60s @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1hz_300s @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1min_60s @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1min_300s @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1min_1800s @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1min_300s_gbdt @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1hz_8s @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1hz_60s @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1hz_300s @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1min_60s @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1min_300s @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1min_1800s @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1min_300s_gbdt @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1hz_8s @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1hz_60s @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1hz_300s @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1min_60s @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1min_300s @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1min_1800s @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1min_300s_gbdt @ exp/wave-lenient
+2026-12-30 19:45  wco_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_mimic_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_mover_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_all4_ref_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_all_ref_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mgh_ref_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mimic_ref_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mover_ref_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_vdb_ref_cvfix @ exp/wave-lenient
+2026-12-30 19:45  demo_mimic_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_nc_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_nc_mimic_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_nc_mimic_mover_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_nc_mimic_vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_nc_mover_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_nc_vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_ncw_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_ncw_mimic_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_ncw_mimic_mover_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_ncw_mimic_vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_ncw_mover_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_ncw_vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wcoL2_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wcoL2_mimic_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wcoL2_mimic_nobsa_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wcoL2_mover_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wcoL2_vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wcoL3_all_mgh_nobsa_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wcoL3_mgh_nobsa_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_mimic_mover_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_mimic_vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_sv_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_sv_mimic_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_x_mimic2mover_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_x_mimic2vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_x_mover2mimic_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_x_mover2vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_x_vdb2mimic_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wco_x_vdb2mover_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_all4_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_all4_cvp_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_all4_pap_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_all4_resp_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_all_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_all_cvp_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_all_etco2_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_all_ppg_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_all_spo2_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mgh_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mgh_cvp_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mgh_pap_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mgh_resp_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mimic_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mimic_cvp_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mimic_pap_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mimic_ppg_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mimic_resp_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mimic_spo2_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mover_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mover_etco2_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_mover_ppg_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_vdb_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_vdb_cvp_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_vdb_etco2_cvfix @ exp/wave-lenient
+2026-12-30 19:45  sig_vdb_spo2_cvfix @ exp/wave-lenient
+2026-12-30 19:45  win_all_300_cvfix @ exp/wave-lenient
+2026-12-30 19:45  win_all_60_cvfix @ exp/wave-lenient
+2026-12-30 19:45  win_mgh_300_cvfix @ exp/wave-lenient
+2026-12-30 19:45  win_mgh_60_cvfix @ exp/wave-lenient
+2026-12-30 19:45  win_mimic_300_cvfix @ exp/wave-lenient
+2026-12-30 19:45  win_mimic_60_cvfix @ exp/wave-lenient
+2026-12-30 19:45  win_mover_300_cvfix @ exp/wave-lenient
+2026-12-30 19:45  win_mover_60_cvfix @ exp/wave-lenient
+2026-12-30 19:45  win_vdb_300_cvfix @ exp/wave-lenient
+2026-12-30 19:45  win_vdb_60_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_all_1hz30_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_all_1hz_300s_rocket_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_all_1hz_60s_rocket_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1hz30_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1hz_300s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1hz_300s_rocket_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1hz_60s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1hz_60s_rocket_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1hz_8s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1min_1800s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1min_300s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1min_300s_gbdt_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mgh_1min_60s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1hz30_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1hz_300s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1hz_300s_rocket_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1hz_60s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1hz_60s_rocket_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1hz_8s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1min_1800s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1min_300s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1min_300s_gbdt_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mimic_1min_60s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1hz30_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1hz_300s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1hz_300s_rocket_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1hz_60s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1hz_60s_rocket_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1hz_8s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1min_1800s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1min_300s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1min_300s_gbdt_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_mover_1min_60s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1hz30_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1hz_300s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1hz_300s_rocket_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1hz_60s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1hz_60s_rocket_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1hz_8s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1min_1800s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1min_300s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1min_300s_gbdt_cvfix @ exp/wave-lenient
+2026-12-30 19:45  lr_vdb_1min_60s_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpap_all_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpap_mgh_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpap_vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  mover_pap_mcvp1hz_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpap_mimic_mgh_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpap_mimic_vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpap_x_mgh2mimic_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpap_x_mgh2vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpap_x_mimic2mgh_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpap_x_vdb2mgh_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpap_x_vdb2mimic_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpapL_mgh_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpapL_mover_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpapL_vdb_cvfix @ exp/wave-lenient
+2026-12-30 19:45  wpapL_all_cvfix @ exp/wave-lenient        # last on purpose: long arms, spot jobs are reclaimable after 4 h
+2026-12-30 19:45  wpapL_all_abp_cvfix @ exp/wave-lenient    # idem
