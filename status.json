@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 11:13:22",
+ "generated": "2026-12-30 11:14:26",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -135603,8 +135603,8 @@
     "72/72",
     "0",
     "1",
-    "1",
-    "BeginTime x1"
+    "2",
+    "BeginTime x1, Dependency x1"
    ],
    [
     "athena",
@@ -135737,19 +135737,31 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "2h59",
+    "3h00",
     "n309",
-    "1:00:37",
+    "59:33",
     "2c 8G"
    ],
    [
     "athena",
-    "393182",
+    "393192",
+    "scheduler",
+    "cpu-amd",
+    "4h_0g",
+    "PENDING",
+    "0m",
+    "Dependency",
+    "4:00:00",
+    "2c 8G"
+   ],
+   [
+    "athena",
+    "393194",
     "sched_watch",
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "9m",
+    "0m",
     "BeginTime",
     "10:00",
     "1c 1G"
