@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 05:40:58",
+ "generated": "2026-12-30 05:42:02",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -135737,19 +135737,19 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "1h38",
+    "1h39",
     "n309",
-    "2:21:15",
+    "2:20:10",
     "2c 8G"
    ],
    [
     "athena",
-    "392823",
+    "392863",
     "sched_watch",
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "10m",
+    "0m",
     "BeginTime",
     "10:00",
     "1c 1G"
