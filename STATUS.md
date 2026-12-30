@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-30 02:15:53 (Israel time)
+# DCOE sweeps -- status at 2026-12-30 02:16:57 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -2399,16 +2399,16 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | l40s-benisty | 1 | 113/128 | 15 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-public | 1 | 108/128 | 20 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-shared | 2 | 221/256 | 35 | 16/16 | 0 | 0 | 0 |  |
-| athena | rtx6k-shared | 2 | 222/256 | 34 | 16/16 | 0 | 0 | 0 |  |
-| athena | rtx6k-shocher | 2 | 222/256 | 34 | 16/16 | 0 | 0 | 0 |  |
+| athena | rtx6k-shared | 2 | 216/256 | 40 | 16/16 | 0 | 0 | 0 |  |
+| athena | rtx6k-shocher | 2 | 216/256 | 40 | 16/16 | 0 | 0 | 0 |  |
 | tzag_elita | (unreachable) |  |  |  |  |  |  |  | tzag_elita: cannot read sites/tzag_elita.env (olouidor@slurm-login.iucc.ac.il: P |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 392290 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h17 | n322 | 1:42:50 | 2c 8G |
-| athena | 392673 | sched_watch | cpu-amd | 4h_0g | PENDING | 2m | BeginTime | 10:00 | 1c 1G |
+| athena | 392290 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h18 | n322 | 1:41:47 | 2c 8G |
+| athena | 392673 | sched_watch | cpu-amd | 4h_0g | PENDING | 3m | BeginTime | 10:00 | 1c 1G |
 
 ## Failures
 
