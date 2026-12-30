@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 03:35:32",
+ "generated": "2026-12-30 03:36:26",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -135737,9 +135737,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "3h36",
+    "3h37",
     "n322",
-    "23:11",
+    "22:18",
     "2c 8G"
    ],
    [
@@ -135749,7 +135749,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "37m",
+    "38m",
     "Dependency",
     "4:00:00",
     "2c 8G"
@@ -135761,7 +135761,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "19m",
+    "20m",
     "QOSGrpCpuLimit",
     "10:00",
     "1c 1G"
