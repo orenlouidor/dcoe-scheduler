@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 11:08:34",
+ "generated": "2026-12-31 11:11:48",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -140,10 +140,10 @@
     "athena",
     "b200-shared",
     "2",
-    "117/256",
-    "139",
-    "15/16",
-    "1",
+    "129/256",
+    "127",
+    "16/16",
+    "0",
     "0",
     "0",
     ""
@@ -152,10 +152,10 @@
     "athena",
     "b200-sharir",
     "2",
-    "117/256",
-    "139",
-    "15/16",
-    "1",
+    "129/256",
+    "127",
+    "16/16",
+    "0",
     "0",
     "0",
     ""
@@ -170,7 +170,7 @@
     "2",
     "1",
     "1",
-    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions x1"
+    "BeginTime x1"
    ],
    [
     "athena",
@@ -284,8 +284,8 @@
     "tzag_elita",
     "cpu",
     "2",
-    "80/128",
-    "48",
+    "48/128",
+    "80",
     "",
     "",
     "3",
@@ -339,20 +339,20 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "1h24",
+    "1h27",
     "n306",
-    "2:35:59",
+    "2:32:45",
     "2c 8G"
    ],
    [
     "athena",
-    "395922",
+    "395947",
     "sched_watch",
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "10m",
-    "Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions",
+    "2m",
+    "BeginTime",
     "10:00",
     "1c 1G"
    ],
@@ -363,9 +363,9 @@
     "cpu",
     "spot_720",
     "RUNNING",
-    "15h39",
+    "15h42",
     "cpu-node-02",
-    "2-08:20:57",
+    "2-08:17:43",
     "2c 8G"
    ],
    [
@@ -375,9 +375,9 @@
     "cpu",
     "spot_720",
     "RUNNING",
-    "15h01",
+    "15h04",
     "cpu-node-02",
-    "2-08:58:35",
+    "2-08:55:21",
     "2c 3G"
    ],
    [
@@ -387,9 +387,9 @@
     "cpu",
     "spot_720",
     "RUNNING",
-    "1h36",
+    "1h39",
     "cpu-node-02",
-    "22:23:17",
+    "22:20:03",
     "4c 32G"
    ]
   ]
