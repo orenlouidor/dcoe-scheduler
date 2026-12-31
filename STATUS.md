@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2026-12-31 05:54:17 (Israel time)
+# DCOE sweeps -- status at 2026-12-31 05:55:18 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -23,21 +23,21 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | l40s-shared | 2 | 159/256 | 97 | 14/16 | 2 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 208/256 | 48 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 208/256 | 48 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 31 | 3264/4960 | 1696 | 213/248 | 35 | 0 | 0 |  |
-| tzag_elita | cpu | 2 | 70/128 | 58 |  |  | 4 | 0 |  |
-| tzag_elita | power-gpu | 31 | 3264/4960 | 1696 | 213/248 | 35 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 31 | 3248/4960 | 1712 | 212/248 | 36 | 0 | 0 |  |
+| tzag_elita | cpu | 2 | 72/128 | 56 |  |  | 4 | 0 |  |
+| tzag_elita | power-gpu | 31 | 3248/4960 | 1712 | 212/248 | 36 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 42/160 | 118 | 4/8 | 4 | 0 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 395274 | scheduler | cpu-amd | 4h_0g | RUNNING | 10m | n322 | 3:49:37 | 2c 8G |
-| athena | 395284 | sched_watch | cpu-amd | 4h_0g | PENDING | 0m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 518825 | vscode | cpu | spot_720 | RUNNING | 11h46 | cpu-node-02 | 12:13:40 | 4c 32G |
-| tzag_elita | 517908 | viewer_8766 | cpu | spot_720 | RUNNING | 10h24 | cpu-node-02 | 2-13:35:14 | 2c 8G |
-| tzag_elita | 519414 | viewer_8791 | cpu | spot_720 | RUNNING | 9h47 | cpu-node-02 | 2-14:12:52 | 2c 3G |
-| tzag_elita | 518247 | dcoe_app | cpu | spot_720 | RUNNING | 9h20 | cpu-node-01 | 2:39:43 | 16c 24G |
+| athena | 395274 | scheduler | cpu-amd | 4h_0g | RUNNING | 11m | n322 | 3:48:36 | 2c 8G |
+| athena | 395284 | sched_watch | cpu-amd | 4h_0g | PENDING | 1m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 518825 | vscode | cpu | spot_720 | RUNNING | 11h47 | cpu-node-02 | 12:12:40 | 4c 32G |
+| tzag_elita | 517908 | viewer_8766 | cpu | spot_720 | RUNNING | 10h25 | cpu-node-02 | 2-13:34:14 | 2c 8G |
+| tzag_elita | 519414 | viewer_8791 | cpu | spot_720 | RUNNING | 9h48 | cpu-node-02 | 2-14:11:52 | 2c 3G |
+| tzag_elita | 518247 | dcoe_app | cpu | spot_720 | RUNNING | 9h21 | cpu-node-01 | 2:38:43 | 16c 24G |
 
 ## Failures
 
