@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31 19:37:24",
+ "generated": "2026-12-31 19:38:51",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -290,7 +290,7 @@
     "",
     "2",
     "2",
-    "BeginTime x1, Resources x1"
+    "ReqNodeNotAvail, May be reserved for other job x1, Resources x1"
    ],
    [
     "tzag_elita",
@@ -339,19 +339,19 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "1h42",
+    "1h43",
     "n322",
-    "2:17:28",
+    "2:16:02",
     "2c 8G"
    ],
    [
     "athena",
-    "397507",
+    "397532",
     "sched_watch",
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "9m",
+    "0m",
     "BeginTime",
     "10:00",
     "1c 1G"
@@ -363,9 +363,9 @@
     "cpu",
     "spot_720",
     "RUNNING",
-    "5h09",
+    "5h10",
     "cpu-node-01",
-    "2-18:50:33",
+    "2-18:49:07",
     "2c 8G"
    ],
    [
@@ -375,9 +375,9 @@
     "cpu",
     "spot_720",
     "RUNNING",
-    "0m",
+    "1m",
     "cpu-node-01",
-    "23:59:38",
+    "23:58:12",
     "4c 32G"
    ],
    [
@@ -387,8 +387,8 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "2m",
-    "BeginTime",
+    "3m",
+    "Resources",
     "1-00:00:00",
     "4c 32G"
    ],
@@ -399,8 +399,8 @@
     "cpu",
     "spot_720",
     "PENDING",
-    "1m",
-    "Resources",
+    "3m",
+    "ReqNodeNotAvail, May be reserved for other job",
     "1-00:00:00",
     "4c 32G"
    ]
