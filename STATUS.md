@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2027-01-01 03:33:11 (Israel time)
+# DCOE sweeps -- status at 2027-01-01 03:34:54 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -16,8 +16,8 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | athena | b200-sharir | 2 | 198/256 | 58 | 16/16 | 0 | 0 | 0 |  |
 | athena | cpu-amd | 9 | 525/1152 | 627 | 68/72 | 4 | 1 | 1 | BeginTime x1 |
 | athena | debug | 1 | 8/128 | 120 | 1/8 | 7 | 0 | 0 |  |
-| athena | h200-dds | 1 | 50/128 | 78 | 8/8 | 0 | 0 | 0 |  |
-| athena | h200-shared | 1 | 50/128 | 78 | 8/8 | 0 | 0 | 0 |  |
+| athena | h200-dds | 1 | 46/128 | 82 | 7/8 | 1 | 0 | 0 |  |
+| athena | h200-shared | 1 | 46/128 | 82 | 7/8 | 1 | 0 | 0 |  |
 | athena | l40s-benisty | 1 | 39/128 | 89 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-public | 1 | 86/128 | 42 | 8/8 | 0 | 0 | 0 |  |
 | athena | l40s-shared | 2 | 125/256 | 131 | 16/16 | 0 | 0 | 0 |  |
@@ -32,9 +32,9 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 398205 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h37 | n308 | 2:22:59 | 2c 8G |
-| athena | 398437 | sched_watch | cpu-amd | 4h_0g | PENDING | 7m | BeginTime | 10:00 | 1c 1G |
-| tzag_elita | 523677 | viewer_8765 | cpu | spot_720 | RUNNING | 7h53 | cpu-node-01 | 2-16:06:21 | 2c 8G |
+| athena | 398205 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h38 | n308 | 2:21:17 | 2c 8G |
+| athena | 398437 | sched_watch | cpu-amd | 4h_0g | PENDING | 9m | BeginTime | 10:00 | 1c 1G |
+| tzag_elita | 523677 | viewer_8765 | cpu | spot_720 | RUNNING | 7h55 | cpu-node-01 | 2-16:04:39 | 2c 8G |
 
 ## Failures
 
