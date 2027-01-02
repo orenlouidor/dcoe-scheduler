@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2027-01-02 09:51:02 (Israel time)
+# DCOE sweeps -- status at 2027-01-02 09:52:05 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -26,18 +26,18 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | tzag_elita | compute-gpu | 38 | 3288/6080 | 2792 | 244/304 | 60 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 64/128 | 64 |  |  | 0 | 0 |  |
 | tzag_elita | power-gpu | 38 | 3288/6080 | 2792 | 244/304 | 60 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 22/160 | 138 | 2/8 | 6 | 1 | 0 |  |
+| tzag_elita | sandbox | 1 | 38/160 | 122 | 2/8 | 6 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 401286 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h21 | n322 | 1:38:11 | 2c 8G |
-| athena | 401280 | rsync_runs_all | debug | debug | RUNNING | 49m | n305 | 1:10:52 | 2c 8G |
-| athena | 401349 | wfall_gate | cpu-amd | 4h_0g | PENDING | 5m | BeginTime | 5:00 | 1c 1G |
-| athena | 401350 | sched_watch | cpu-amd | 4h_0g | PENDING | 4m | BeginTime | 10:00 | 1c 1G |
-| athena | 401332 | rsync_runs_all | debug | debug | PENDING | 49m | Dependency | 2:00:00 | 2c 8G |
-| tzag_elita | 531423 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 59m | sandbox | 3:00:04 | 2c 8G |
+| athena | 401286 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h22 | n322 | 1:37:07 | 2c 8G |
+| athena | 401280 | rsync_runs_all | debug | debug | RUNNING | 50m | n305 | 1:09:48 | 2c 8G |
+| athena | 401349 | wfall_gate | cpu-amd | 4h_0g | PENDING | 6m | BeginTime | 5:00 | 1c 1G |
+| athena | 401350 | sched_watch | cpu-amd | 4h_0g | PENDING | 5m | BeginTime | 10:00 | 1c 1G |
+| athena | 401332 | rsync_runs_all | debug | debug | PENDING | 50m | Dependency | 2:00:00 | 2c 8G |
+| tzag_elita | 531423 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 1h01 | sandbox | 2:59:00 | 2c 8G |
 
 ## Failures
 
