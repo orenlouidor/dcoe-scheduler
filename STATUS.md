@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2027-01-02 10:30:59 (Israel time)
+# DCOE sweeps -- status at 2027-01-02 10:32:03 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -32,13 +32,13 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 401286 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h01 | n322 | 58:13 | 2c 8G |
-| athena | 401280 | rsync_runs_all | debug | debug | RUNNING | 1h29 | n305 | 30:54 | 2c 8G |
-| athena | 401354 | wfall_gate | cpu-amd | 4h_0g | PENDING | 15m | BeginTime | 5:00 | 1c 1G |
-| athena | 401402 | sched_watch | cpu-amd | 4h_0g | PENDING | 3m | BeginTime | 10:00 | 1c 1G |
-| athena | 401403 | scheduler | cpu-amd | 4h_0g | PENDING | 2m | Dependency | 4:00:00 | 2c 8G |
-| athena | 401332 | rsync_runs_all | debug | debug | PENDING | 1h29 | Dependency | 2:00:00 | 2c 8G |
-| tzag_elita | 531543 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 11m | sandbox | 3:48:39 | 4c 32G |
+| athena | 401286 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h02 | n322 | 57:10 | 2c 8G |
+| athena | 401280 | rsync_runs_all | debug | debug | RUNNING | 1h30 | n305 | 29:51 | 2c 8G |
+| athena | 401354 | wfall_gate | cpu-amd | 4h_0g | PENDING | 16m | BeginTime | 5:00 | 1c 1G |
+| athena | 401402 | sched_watch | cpu-amd | 4h_0g | PENDING | 4m | BeginTime | 10:00 | 1c 1G |
+| athena | 401403 | scheduler | cpu-amd | 4h_0g | PENDING | 3m | Dependency | 4:00:00 | 2c 8G |
+| athena | 401332 | rsync_runs_all | debug | debug | PENDING | 1h30 | Dependency | 2:00:00 | 2c 8G |
+| tzag_elita | 531543 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 12m | sandbox | 3:47:35 | 4c 32G |
 
 ## Failures
 
