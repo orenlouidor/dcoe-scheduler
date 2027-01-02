@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2027-01-02 11:19:45 (Israel time)
+# DCOE sweeps -- status at 2027-01-02 11:20:46 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -32,14 +32,14 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 401286 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h50 | n322 | 9:28 | 2c 8G |
-| athena | 401487 | viewer_8865 | cpu-amd | 4h_0g | RUNNING | 6m | n322 | 3:54:00 | 2c 8G |
-| athena | 401412 | rsync_wfall | debug | debug | RUNNING | 34m | n305 | 1:25:50 | 2c 8G |
-| athena | 401403 | scheduler | cpu-amd | 4h_0g | PENDING | 51m | Dependency | 4:00:00 | 2c 8G |
-| athena | 401503 | sched_watch | cpu-amd | 4h_0g | PENDING | 1m | BeginTime | 10:00 | 1c 1G |
-| athena | 401413 | rsync_wfall | debug | debug | PENDING | 34m | Dependency | 2:00:00 | 2c 8G |
-| tzag_elita | 531556 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 41m | sandbox | 3:18:26 | 4c 32G |
-| tzag_elita | 531580 | viewer_8770 | sandbox | sandbox_payg_570 | RUNNING | 2m | sandbox | 2:57:03 | 4c 32G |
+| athena | 401286 | scheduler | cpu-amd | 4h_0g | RUNNING | 3h51 | n322 | 8:26 | 2c 8G |
+| athena | 401487 | viewer_8865 | cpu-amd | 4h_0g | RUNNING | 7m | n322 | 3:52:58 | 2c 8G |
+| athena | 401412 | rsync_wfall | debug | debug | RUNNING | 35m | n305 | 1:24:48 | 2c 8G |
+| athena | 401403 | scheduler | cpu-amd | 4h_0g | PENDING | 52m | Dependency | 4:00:00 | 2c 8G |
+| athena | 401503 | sched_watch | cpu-amd | 4h_0g | PENDING | 2m | BeginTime | 10:00 | 1c 1G |
+| athena | 401413 | rsync_wfall | debug | debug | PENDING | 35m | Dependency | 2:00:00 | 2c 8G |
+| tzag_elita | 531556 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 42m | sandbox | 3:17:24 | 4c 32G |
+| tzag_elita | 531582 | viewer_8770 | sandbox | sandbox_payg_570 | RUNNING | 0m | sandbox | 2:59:30 | 4c 32G |
 
 ## Failures
 
