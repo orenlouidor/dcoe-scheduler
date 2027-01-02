@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2027-01-02 08:11:37 (Israel time)
+# DCOE sweeps -- status at 2027-01-02 08:12:42 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -26,20 +26,20 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 | tzag_elita | compute-gpu | 38 | 3352/6080 | 2728 | 247/304 | 57 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 64/128 | 64 |  |  | 0 | 0 |  |
 | tzag_elita | power-gpu | 38 | 3352/6080 | 2728 | 247/304 | 57 | 0 | 0 |  |
-| tzag_elita | sandbox | 1 | 24/160 | 136 | 2/8 | 6 | 1 | 0 |  |
+| tzag_elita | sandbox | 1 | 40/160 | 120 | 2/8 | 6 | 1 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 401286 | scheduler | cpu-amd | 4h_0g | RUNNING | 42m | n322 | 3:17:35 | 2c 8G |
-| athena | 401288 | chmod_group | cpu-amd | 4h_0g | RUNNING | 36m | n322 | 3:23:09 | 2c 4G |
-| athena | 401290 | chgrp_group | cpu-amd | 4h_0g | RUNNING | 28m | n322 | 3:32:00 | 2c 4G |
-| athena | 401250 | rsync_runs_all | debug | debug | RUNNING | 1h02 | n305 | 57:12 | 2c 8G |
-| athena | 401292 | wfall_gate | cpu-amd | 4h_0g | PENDING | 26m | BeginTime | 5:00 | 1c 1G |
-| athena | 401296 | sched_watch | cpu-amd | 4h_0g | PENDING | 5m | BeginTime | 10:00 | 1c 1G |
-| athena | 401280 | rsync_runs_all | debug | debug | PENDING | 1h02 | Dependency | 2:00:00 | 2c 8G |
-| tzag_elita | 531383 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 4m | sandbox | 3:55:31 | 4c 32G |
+| athena | 401286 | scheduler | cpu-amd | 4h_0g | RUNNING | 43m | n322 | 3:16:30 | 2c 8G |
+| athena | 401288 | chmod_group | cpu-amd | 4h_0g | RUNNING | 37m | n322 | 3:22:04 | 2c 4G |
+| athena | 401290 | chgrp_group | cpu-amd | 4h_0g | RUNNING | 29m | n322 | 3:30:55 | 2c 4G |
+| athena | 401250 | rsync_runs_all | debug | debug | RUNNING | 1h03 | n305 | 56:07 | 2c 8G |
+| athena | 401292 | wfall_gate | cpu-amd | 4h_0g | PENDING | 27m | BeginTime | 5:00 | 1c 1G |
+| athena | 401296 | sched_watch | cpu-amd | 4h_0g | PENDING | 7m | BeginTime | 10:00 | 1c 1G |
+| athena | 401280 | rsync_runs_all | debug | debug | PENDING | 1h03 | Dependency | 2:00:00 | 2c 8G |
+| tzag_elita | 531390 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 0m | sandbox | 3:59:29 | 4c 32G |
 
 ## Failures
 
