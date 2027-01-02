@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 09:01:02",
+ "generated": "2027-01-02 09:02:08",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -339,21 +339,21 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "1h31",
+    "1h32",
     "n322",
-    "2:28:10",
+    "2:27:04",
     "2c 8G"
    ],
    [
     "athena",
-    "401250",
+    "401280",
     "rsync_runs_all",
     "debug",
     "debug",
     "RUNNING",
-    "1h52",
+    "0m",
     "n305",
-    "7:47",
+    "1:59:45",
     "2c 8G"
    ],
    [
@@ -363,7 +363,7 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "16m",
+    "17m",
     "BeginTime",
     "5:00",
     "1c 1G"
@@ -375,19 +375,19 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "4m",
+    "5m",
     "BeginTime",
     "10:00",
     "1c 1G"
    ],
    [
     "athena",
-    "401280",
+    "401332",
     "rsync_runs_all",
     "debug",
     "debug",
     "PENDING",
-    "1h52",
+    "0m",
     "Dependency",
     "2:00:00",
     "2c 8G"
@@ -399,9 +399,9 @@
     "sandbox",
     "sandbox_payg_570",
     "RUNNING",
-    "9m",
+    "11m",
     "sandbox",
-    "3:50:03",
+    "3:48:57",
     "2c 8G"
    ]
   ]
