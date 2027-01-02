@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2027-01-02 13:27:09 (Israel time)
+# DCOE sweeps -- status at 2027-01-02 13:29:54 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -11,34 +11,34 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Partition | Nodes | Cores alloc/total | Cores idle | GPUs used/total | GPUs free on usable nodes | My running | My pending | Pending reasons |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | a100-public | 8 | 420/1024 | 604 | 61/64 | 3 | 0 | 0 |  |
+| athena | a100-public | 8 | 436/1024 | 588 | 63/64 | 1 | 0 | 0 |  |
 | athena | b200-shared | 2 | 174/256 | 82 | 14/16 | 2 | 0 | 0 |  |
 | athena | b200-sharir | 2 | 174/256 | 82 | 14/16 | 2 | 0 | 0 |  |
-| athena | cpu-amd | 9 | 511/1152 | 641 | 69/72 | 3 | 2 | 1 | BeginTime x1 |
-| athena | debug | 1 | 14/128 | 114 | 1/8 | 7 | 1 | 1 | Dependency x1 |
-| athena | h200-dds | 1 | 22/128 | 106 | 5/8 | 3 | 0 | 0 |  |
-| athena | h200-shared | 1 | 22/128 | 106 | 5/8 | 3 | 0 | 0 |  |
-| athena | l40s-benisty | 1 | 48/128 | 80 | 7/8 | 1 | 0 | 0 |  |
-| athena | l40s-public | 1 | 91/128 | 37 | 8/8 | 0 | 0 | 0 |  |
-| athena | l40s-shared | 2 | 139/256 | 117 | 15/16 | 1 | 0 | 0 |  |
+| athena | cpu-amd | 9 | 531/1152 | 621 | 71/72 | 1 | 2 | 1 | BeginTime x1 |
+| athena | debug | 1 | 22/128 | 106 | 2/8 | 6 | 1 | 1 | Dependency x1 |
+| athena | h200-dds | 1 | 18/128 | 110 | 4/8 | 4 | 0 | 0 |  |
+| athena | h200-shared | 1 | 18/128 | 110 | 4/8 | 4 | 0 | 0 |  |
+| athena | l40s-benisty | 1 | 56/128 | 72 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-public | 1 | 95/128 | 33 | 8/8 | 0 | 0 | 0 |  |
+| athena | l40s-shared | 2 | 151/256 | 105 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shared | 2 | 198/256 | 58 | 16/16 | 0 | 0 | 0 |  |
 | athena | rtx6k-shocher | 2 | 198/256 | 58 | 16/16 | 0 | 0 | 0 |  |
-| tzag_elita | compute-gpu | 38 | 3456/6080 | 2624 | 246/304 | 58 | 0 | 0 |  |
+| tzag_elita | compute-gpu | 38 | 3020/6080 | 3060 | 224/304 | 80 | 0 | 0 |  |
 | tzag_elita | cpu | 2 | 0/128 | 128 |  |  | 0 | 0 |  |
-| tzag_elita | power-gpu | 38 | 3456/6080 | 2624 | 246/304 | 58 | 0 | 0 |  |
+| tzag_elita | power-gpu | 38 | 3020/6080 | 3060 | 224/304 | 80 | 0 | 0 |  |
 | tzag_elita | sandbox | 1 | 36/160 | 124 | 4/8 | 4 | 2 | 0 |  |
 
 ## My jobs
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 401403 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h57 | n322 | 2:02:18 | 2c 8G |
-| athena | 401487 | viewer_8865 | cpu-amd | 4h_0g | RUNNING | 2h13 | n322 | 1:46:36 | 2c 8G |
-| athena | 401413 | rsync_wfall | debug | debug | RUNNING | 53m | n305 | 1:06:29 | 2c 8G |
-| athena | 401756 | sched_watch | cpu-amd | 4h_0g | PENDING | 7m | BeginTime | 10:00 | 1c 1G |
-| athena | 401635 | rsync_wfall | debug | debug | PENDING | 53m | Dependency | 2:00:00 | 2c 8G |
-| tzag_elita | 531749 | viewer_8770 | sandbox | sandbox_payg_570 | RUNNING | 30m | sandbox | 3:29:53 | 4c 32G |
-| tzag_elita | 531750 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 30m | sandbox | 3:29:55 | 4c 32G |
+| athena | 401403 | scheduler | cpu-amd | 4h_0g | RUNNING | 2h00 | n322 | 1:59:33 | 2c 8G |
+| athena | 401487 | viewer_8865 | cpu-amd | 4h_0g | RUNNING | 2h16 | n322 | 1:43:51 | 2c 8G |
+| athena | 401413 | rsync_wfall | debug | debug | RUNNING | 56m | n305 | 1:03:44 | 2c 8G |
+| athena | 401756 | sched_watch | cpu-amd | 4h_0g | PENDING | 9m | BeginTime | 10:00 | 1c 1G |
+| athena | 401635 | rsync_wfall | debug | debug | PENDING | 56m | Dependency | 2:00:00 | 2c 8G |
+| tzag_elita | 531749 | viewer_8770 | sandbox | sandbox_payg_570 | RUNNING | 32m | sandbox | 3:27:07 | 4c 32G |
+| tzag_elita | 531750 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 32m | sandbox | 3:27:09 | 4c 32G |
 
 ## Failures
 
