@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 10:37:22",
+ "generated": "2027-01-02 10:38:36",
  "clusters": [
   "athena",
   "tzag_elita"
@@ -180,9 +180,9 @@
     "126",
     "0/8",
     "8",
-    "1",
-    "1",
-    "Dependency x1"
+    "0",
+    "0",
+    ""
    ],
    [
     "athena",
@@ -339,21 +339,9 @@
     "cpu-amd",
     "4h_0g",
     "RUNNING",
-    "3h08",
+    "3h09",
     "n322",
-    "51:51",
-    "2c 8G"
-   ],
-   [
-    "athena",
-    "401280",
-    "rsync_runs_all",
-    "debug",
-    "debug",
-    "RUNNING",
-    "1h35",
-    "n305",
-    "24:32",
+    "50:36",
     "2c 8G"
    ],
    [
@@ -363,21 +351,9 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "21m",
+    "23m",
     "BeginTime",
     "5:00",
-    "1c 1G"
-   ],
-   [
-    "athena",
-    "401402",
-    "sched_watch",
-    "cpu-amd",
-    "4h_0g",
-    "PENDING",
-    "9m",
-    "BeginTime",
-    "10:00",
     "1c 1G"
    ],
    [
@@ -387,33 +363,33 @@
     "cpu-amd",
     "4h_0g",
     "PENDING",
-    "9m",
+    "10m",
     "Dependency",
     "4:00:00",
     "2c 8G"
    ],
    [
     "athena",
-    "401332",
-    "rsync_runs_all",
-    "debug",
-    "debug",
+    "401404",
+    "sched_watch",
+    "cpu-amd",
+    "4h_0g",
     "PENDING",
-    "1h35",
-    "Dependency",
-    "2:00:00",
-    "2c 8G"
+    "0m",
+    "BeginTime",
+    "10:00",
+    "1c 1G"
    ],
    [
     "tzag_elita",
-    "531543",
+    "531556",
     "viewer_8765",
     "sandbox",
     "sandbox_payg_570",
     "RUNNING",
-    "17m",
+    "0m",
     "sandbox",
-    "3:42:17",
+    "3:59:34",
     "4c 32G"
    ]
   ]
