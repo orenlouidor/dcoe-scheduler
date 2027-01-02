@@ -1,4 +1,4 @@
-# DCOE sweeps -- status at 2027-01-02 13:11:01 (Israel time)
+# DCOE sweeps -- status at 2027-01-02 13:12:04 (Israel time)
 
 Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.py. The queue: `sweeps.txt` of this repository (https://github.com/orenlouidor/dcoe-scheduler); push a line to schedule a sweep, `- name` to cancel it. 122.3 sandbox GPU-hours used since 2 Nov 2026 (the free 20 are exhausted; the rest is billed)
 
@@ -32,13 +32,13 @@ Clusters: athena, tzag_elita. Updated every 1 minutes by scripts/exec/scheduler.
 
 | Cluster | Job | Name | Partition | QoS | State | Running/waiting for | Node / reason | Time left | Request |
 |---|---|---|---|---|---|---|---|---|---|
-| athena | 401403 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h41 | n322 | 2:18:26 | 2c 8G |
-| athena | 401487 | viewer_8865 | cpu-amd | 4h_0g | RUNNING | 1h57 | n322 | 2:02:44 | 2c 8G |
-| athena | 401413 | rsync_wfall | debug | debug | RUNNING | 37m | n305 | 1:22:37 | 2c 8G |
-| athena | 401711 | sched_watch | cpu-amd | 4h_0g | PENDING | 0m | BeginTime | 10:00 | 1c 1G |
-| athena | 401635 | rsync_wfall | debug | debug | PENDING | 37m | Dependency | 2:00:00 | 2c 8G |
-| tzag_elita | 531749 | viewer_8770 | sandbox | sandbox_payg_570 | RUNNING | 14m | sandbox | 3:46:00 | 4c 32G |
-| tzag_elita | 531750 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 13m | sandbox | 3:46:02 | 4c 32G |
+| athena | 401403 | scheduler | cpu-amd | 4h_0g | RUNNING | 1h42 | n322 | 2:17:23 | 2c 8G |
+| athena | 401487 | viewer_8865 | cpu-amd | 4h_0g | RUNNING | 1h58 | n322 | 2:01:41 | 2c 8G |
+| athena | 401413 | rsync_wfall | debug | debug | RUNNING | 38m | n305 | 1:21:34 | 2c 8G |
+| athena | 401711 | sched_watch | cpu-amd | 4h_0g | PENDING | 1m | BeginTime | 10:00 | 1c 1G |
+| athena | 401635 | rsync_wfall | debug | debug | PENDING | 38m | Dependency | 2:00:00 | 2c 8G |
+| tzag_elita | 531749 | viewer_8770 | sandbox | sandbox_payg_570 | RUNNING | 15m | sandbox | 3:44:57 | 4c 32G |
+| tzag_elita | 531750 | viewer_8765 | sandbox | sandbox_payg_570 | RUNNING | 15m | sandbox | 3:44:59 | 4c 32G |
 
 ## Failures
 
